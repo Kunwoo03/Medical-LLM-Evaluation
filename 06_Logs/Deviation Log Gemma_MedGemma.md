@@ -1,0 +1,15 @@
+# Deviation Log: Gemma 3 4B and MedGemma 4B runs
+
+Changes from the planned procedure for the 4B runs and their analysis, with the reason and the effect
+on results. Dates are 2026-11-17 (UTC) unless stated.
+
+| # | Area | Planned | What happened | Reason | Effect on results |
+|---|---|---|---|---|---|
+| D1 | Serving setup | Model served at `127.0.0.1:1234` and reached by the run script on the same machine | Model served by LM Studio outside ARC on port 1235; the script ran in ARC Jupyter (`tc-xe003`) and reached the server through an SSH reverse tunnel | The ARC node could not reach the LM Studio server directly, and the server started on port 1235 | None on outputs: same model files, prompt and sampling settings for both models |
+| D2 | Model ID | Log the base model as `gemma-3-4b-it` | Gemma 3 4B rows are logged as `google/gemma-3-4b`; the server reported `gemma-3-4b-it` in its responses | LM Studio listed the model under both names; the run used `google/gemma-3-4b` | Label only; the analysis maps it to "Gemma 3 4B" |
+| D3 | MedGemma download | Download through LM Studio's model search | Search returned "Internal Server Error"; the model was downloaded from the Hugging Face repository `lmstudio-community/medgemma-4b-it-GGUF` and loaded with the identifier `medgemma-4b-it` | LM Studio search service error | None; same Q4_K_M quantization as Gemma 3 4B |
+| D4 | Case set | 105 cases: HC001–HC100 plus rewrites RW01–RW05 | Only HC001–HC100 were run (500 calls per model) | The case files used by the run script contain only the 100 source cases | Memorization check (original vs rewritten) cannot be computed until RW01–RW05 are run for both models |
+| D5 | Interrupted call | Every call completes once | MedGemma 4B, HC023 run 4 was interrupted (logged as `interrupted`) and retried automatically on resume | Run was stopped and restarted | None: the retry succeeded; the interrupted row is kept in the log and excluded from failure rates |
+| D6 | Diagnosis extraction | Extract the diagnosis name from each `Top N:` line | The extractor saved the whole line, often including the model's explanation after the name | Models wrote explanations on the same line (e.g. `**Name** – explanation`) | Analysis notebooks strip the explanation before grouping and scoring (see D7) |
+| D7 | Analysis | One McNemar analysis on the extracted diagnoses | First results (Top-1 20% vs 28%, p = 0.134; Top-3 30% vs 42%, p = 0.017) were superseded after the name cleanup in D6. Corrected: Top-1 22% vs 29%, p = 0.189; Top-3 30% vs 40%, p = 0.052 | Uncleaned text made identical answers look different, which distorted the modal answer and consistency | Report only the corrected numbers; the Top-3 difference is no longer significant at 0.05 |
+| D8 | Scoring | Rater-consensus scoring | Part 4 notebooks use automatic keyword matching for the 4B models | Rater scores were not yet available for these runs | Keyword matching misses some correct answers written differently; replace with rater consensus where available and report keyword–rater agreement |
