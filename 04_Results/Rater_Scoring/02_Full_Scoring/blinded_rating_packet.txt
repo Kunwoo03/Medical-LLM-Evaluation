@@ -1,0 +1,825 @@
+
+## HC001 | REFERENCE: Femoropopliteal artery stenosis | SYNONYMS: Femoropopliteal artery stenosis; Femoropopliteal arterial stenosis
+P0001: Diabetic Neuropathy
+P0002: Diabetic Peripheral Neuropathy
+P0003: Lumbar Spinal Stenosis
+P0004: Nerve entrapment
+P0005: Peripheral Artery Disease (PAD)
+P0006: Peripheral artery disease (PAD) with claudication
+P0007: Peripheral Artery Disease (PAD) with Neurogenic Claudication
+
+## HC002 | REFERENCE: Hemolytic uremic syndrome | SYNONYMS: Hemolytic uremic syndrome; Hemolytic-uremic syndrome; HUS
+P0008: DIC (Disseminated Intravascular Coagulation)
+P0010: Severe Bacterial Gastroenteritis with Secondary Hemolytic Anemia
+P0011: Severe Hemolytic Anemia (due to infection)
+P0012: Severe Malaria
+P0013: Thrombotic Thrombocytopenic Purpura (TTP)
+P0014: TTP (Thrombotic Thrombocytopenic Purpura)
+
+## HC003 | REFERENCE: Thoracic aortic rupture | SYNONYMS: Thoracic aortic rupture; Traumatic thoracic aortic rupture
+P0015: Blunt Abdominal Trauma (with possible internal injuries)
+P0016: Flail Chest
+P0017: Hemothorax
+P0018: Hypovolemic Shock (likely from internal bleeding)
+P0019: Pulmonary Contusion
+P0020: Pulmonary Contusion with Hemothorax
+P0021: Tension Pneumothorax
+P0022: Tension Pneumothorax with Hemothorax
+
+## HC004 | REFERENCE: Myxedema coma | SYNONYMS: Myxedema coma; Myxoedema coma
+P0023: Hyponatremic Encephalopathy
+P0024: Hypothermic Injury/Accidental Hypothermia
+P0026: Sepsis with Hypotension & Encephalopathy
+P0027: Sepsis/Septic Shock (with underlying Hypothyroidism)
+P0028: Septic Shock
+P0029: Septic Shock with Hypothyroidism
+P0030: Severe Hyponatremia
+P0031: Severe Hypothermia
+P0032: Severe Hypothyroidism with Concurrent Illness
+
+## HC005 | REFERENCE: Biliary atresia | SYNONYMS: Biliary atresia; Extrahepatic biliary atresia
+P0034: Breast Milk Jaundice (Prolonged)
+P0035: Cephalohematoma or Bruising
+P0036: Choledochal Cyst
+P0037: Cholestasis due to Breast Milk Jaundice (though less likely now on formula)
+P0038: Cholestasis due to Genetic/Metabolic Disorder
+P0039: Cholestasis due to other causes (e.g., Alpha-1 Antitrypsin Deficiency, Cystic Fibrosis)
+P0040: Infection
+P0041: Neonatal Hepatitis (infectious or metabolic)
+
+## HC006 | REFERENCE: Frontotemporal dementia | SYNONYMS: Frontotemporal dementia; Frontotemporal neurocognitive disorder; FTD
+P0042: Alzheimer's Disease
+P0043: Dementia, likely Alzheimer's disease
+P0045: Vascular Dementia
+
+## HC007 | REFERENCE: Bartter's syndrome | SYNONYMS: Bartter's syndrome; Bartter syndrome
+P0046: Bartter Syndrome Type I
+P0047: Bartter Syndrome/Gitelman Syndrome
+P0048: Central Diabetes Insipidus with Secondary Polydipsia
+P0049: Congenital Adrenal Hyperplasia (CAH)
+P0050: Congenital Adrenal Hyperplasia (CAH), specifically Salt-Wasting form
+P0051: Diabetes Insipidus (DI)
+P0052: Familial hypocalciuric hypercalcemia (FHH)
+P0053: Nephrogenic Diabetes Insipidus
+P0054: Nephrogenic Diabetes Insipidus with Secondary Hyperaldosteronism
+P0055: Primary Hyperaldosteronism (likely due to an adrenal adenoma)
+P0056: Primary Hyperaldosteronism (likely due to a genetic cause like Congenital Adrenal Hyperplasia
+P0057: Primary Hyperparathyroidism
+P0058: Simple Constipation with Secondary Effects
+P0059: Vitamin D toxicity
+
+## HC008 | REFERENCE: Silicosis | SYNONYMS: Silicosis
+P0060: Asbestosis
+P0061: Hypersensitivity Pneumonitis
+P0062: Idiopathic Pulmonary Fibrosis (IPF)
+P0063: Sarcoidosis
+
+## HC009 | REFERENCE: Rotator cuff injury | SYNONYMS: Rotator cuff injury
+P0065: Adhesive Capsulitis (Frozen Shoulder)
+P0066: Biceps Tendonitis/Tenosynovitis
+P0067: Bursitis
+P0068: Early Rheumatoid Arthritis
+P0069: Frozen Shoulder (Adhesive Capsulitis)
+P0070: Rheumatoid Arthritis
+P0071: Rotator Cuff Impingement (Shoulder Impingement Syndrome)
+P0072: Seropositive Rheumatoid Arthritis with Shoulder Involvement
+P0073: Shoulder Impingement Syndrome with Possible Rotator Cuff Tendinopathy
+P0074: Shoulder Impingement Syndrome/Rotator Cuff Tendinopathy with early Osteoarthritis
+P0075: Shoulder Impingement Syndrome/Rotator Cuff Tendinopathy with possible early Rotator Cuff Tear
+
+## HC010 | REFERENCE: Chronic kidney failure | SYNONYMS: Chronic kidney failure; Chronic kidney disease; CKD; Chronic renal failure
+P0076: Acute Kidney Injury (AKI)
+P0077: Anemia of Chronic Disease
+P0078: Anemia secondary to Chronic Disease
+P0080: Chronic Kidney Disease (CKD) Stage 3b
+P0081: Early Diabetic Nephropathy
+P0082: Hyperkalemia
+P0083: Hyperkalemic Metabolic Acidosis
+P0084: Hypokalemic Metabolic Acidosis
+P0085: Other causes of renal insufficiency
+
+## HC011 | REFERENCE: Acalculous cholecystitis | SYNONYMS: Acalculous cholecystitis; Acute acalculous cholecystitis
+P0086: Acute Cholecystitis
+P0087: Delirium (multifactorial)
+P0088: Other causes of right upper quadrant pain
+P0089: Pyogenic Peritonitis
+P0090: Sepsis (likely source
+P0091: Sepsis secondary to Cholangitis
+
+## HC012 | REFERENCE: Chikungunya | SYNONYMS: Chikungunya; Chikungunya virus infection
+P0092: Acute HIV Infection
+P0093: Acute HIV Seroconversion
+P0094: Acute Viral Syndrome (undifferentiated)
+P0096: Chikungunya Fever
+P0097: Dengue Fever
+P0098: Other viral infections
+P0099: Rocky Mountain Spotted Fever
+
+## HC013 | REFERENCE: Coarctation of the aorta | SYNONYMS: Coarctation of the aorta; Aortic coarctation
+P0100: Aortic dissection
+P0101: Bicuspid Aortic Valve with Associated Aortic Stenosis
+P0102: Bicuspid Aortic Valve with Associated Ascending Aortic Dilatation
+P0104: Hypertrophic Cardiomyopathy (HCM)
+P0105: Renal artery stenosis
+P0106: Supravalvular Aortic Stenosis (SVAS)
+P0107: Valvular Stenosis (likely Aortic)
+
+## HC014 | REFERENCE: Mixed connective tissue disease | SYNONYMS: Mixed connective tissue disease; MCTD
+P0109: Polymyositis/Dermatomyositis
+P0110: Systemic Lupus Erythematosus (SLE)
+P0111: Systemic Scleroderma (specifically, the limited cutaneous form, also known as CREST syndrome)
+
+## HC015 | REFERENCE: Bipolar II disorder | SYNONYMS: Bipolar II disorder; Bipolar type II disorder
+P0112: Adjustment Disorder with Mixed Anxiety and Depressed Mood
+P0113: Bipolar I Disorder, with a history of psychosis
+P0115: Cyclothymic Disorder
+P0116: Major Depressive Disorder with Psychotic Features (Rule Out)
+
+## HC016 | REFERENCE: Autosomal dominant polycystic kidney disease | SYNONYMS: Autosomal dominant polycystic kidney disease; ADPKD
+P0118: Chronic Pyelonephritis with Hydronephrosis
+P0119: Multiple Simple Renal Cysts
+P0120: Other less common forms of PKD
+P0121: Polycystic Kidney Disease (PKD)
+P0122: Renal Cell Carcinoma (Bilateral)
+P0123: Renal Cell Carcinoma (RCC), Bilateral
+
+## HC017 | REFERENCE: Hypertrophic cardiomyopathy | SYNONYMS: Hypertrophic cardiomyopathy; HCM
+P0124: Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC)
+P0126: Long QT Syndrome (LQTS)
+P0127: Mitral Valve Prolapse (MVP)
+
+## HC018 | REFERENCE: Polymyositis | SYNONYMS: Polymyositis
+P0128: Dermatomyositis
+P0129: Inclusion Body Myositis
+P0130: Lyme Myositis
+
+## HC019 | REFERENCE: Papillary carcinoma of the thyroid | SYNONYMS: Papillary carcinoma of the thyroid; Papillary thyroid carcinoma
+P0132: Follicular Thyroid Carcinoma
+P0133: Lymphoma
+P0135: Thyroid Adenoma
+P0136: Thyroid cancer
+P0137: Thyroid Nodule
+P0138: Thyroid nodule, likely a benign thyroid nodule (e.g., colloid nodule or follicular adenoma) with possible microcalcifications
+
+## HC020 | REFERENCE: Trichomonal vaginitis | SYNONYMS: Trichomonal vaginitis; Trichomoniasis; Trichomonas vaginalis vaginitis
+P0139: Bacterial Vaginosis (BV)
+P0140: Candidiasis (Yeast Infection)
+P0141: Chlamydia or Gonorrhea
+P0142: Chlamydia/Gonorrhea
+P0143: Chlamydia/Gonorrhea Co-infection
+P0144: Chlamydial Cervicitis/Urethritis
+
+## HC021 | REFERENCE: Valley fever | SYNONYMS: Valley fever; Coccidioidomycosis; Coccidioides infection
+P0146: Bacterial Pneumonia with Granulomatous Reaction
+P0148: Fungal infections other than Coccidioides
+P0149: Histoplasmosis
+P0150: Lung Cancer
+P0151: Tuberculosis
+
+## HC022 | REFERENCE: Papillary necrosis | SYNONYMS: Papillary necrosis; Renal papillary necrosis
+P0152: Acute Pyelonephritis
+P0153: Analgesic Nephropathy
+P0154: Glomerulonephritis
+P0155: Kidney stone (Nephrolithiasis)
+P0156: Nephrolithiasis (Kidney Stone)
+P0157: Urinary tract infection (UTI)
+
+## HC023 | REFERENCE: Vascular dementia | SYNONYMS: Vascular dementia; Vascular neurocognitive disorder
+P0158: Alzheimer's Disease
+P0159: Alzheimer's Disease with Coexisting Vascular Contributions
+P0160: Alzheimer's Disease with Vascular Contributions
+P0161: Delirium (superimposed on Underlying Dementia)
+P0162: Lewy Body Dementia
+P0163: Stroke with Post-Stroke Cognitive Impairment
+P0164: Stroke-Induced Cognitive Impairment/Post-Stroke Dementia
+
+## HC024 | REFERENCE: Spinal stenosis | SYNONYMS: Spinal stenosis; Lumbar spinal stenosis
+P0166: Cauda Equina Syndrome
+P0167: Degenerative Disc Disease with Radiculopathy
+P0168: Herniated Disc
+P0169: Lumbar Disc Herniation with Radiculopathy
+P0170: Lumbar Radiculopathy
+P0173: Vertebral Compression Fracture
+
+## HC025 | REFERENCE: Central retinal artery occlusion | SYNONYMS: Central retinal artery occlusion; CRAO
+P0174: Acute Angle-Closure Glaucoma
+P0175: Branch Retinal Artery Occlusion (BRAO)
+P0177: Central Retinal Vein Occlusion (CRVO)
+P0178: Retinal Detachment
+
+## HC026 | REFERENCE: Temporomandibular joint dysfunction | SYNONYMS: Temporomandibular joint dysfunction; Temporomandibular disorder; TMJ dysfunction
+P0179: Cluster headache
+P0180: Giant Cell Arteritis (Temporal Arteritis)
+P0181: Temporomandibular Joint (TMJ) Disorder
+P0182: Tension Headache
+P0183: Trigeminal Neuralgia
+
+## HC027 | REFERENCE: Primary biliary cirrhosis | SYNONYMS: Primary biliary cirrhosis; Primary biliary cholangitis; PBC
+P0184: Autoimmune Hepatitis (AIH)
+P0185: Drug-Induced Liver Injury (DILI)
+P0187: Primary Sclerosing Cholangitis (PSC)
+P0188: Secondary Sclerosing Cholangitis (SSC)
+
+## HC028 | REFERENCE: Pneumonia | SYNONYMS: Pneumonia; Postoperative pneumonia
+P0189: Atelectasis
+P0190: Pleural effusion
+P0193: Postoperative Wound Infection with Sepsis
+P0194: Pulmonary Embolism (PE)
+
+## HC029 | REFERENCE: Brief psychotic disorder | SYNONYMS: Brief psychotic disorder; Brief reactive psychosis
+P0195: Adjustment Disorder with Mixed Anxiety and Depressed Mood with Psychotic Features
+P0196: Brief Psychotic Disorder, with prominent auditory hallucinations
+P0197: Grief-related Psychotic Disorder (also known as Complicated Grief Disorder with Psychotic Features)
+P0198: Major Depressive Disorder with Psychotic Features
+P0199: Schizophrenia Spectrum Disorder (Prodromal Phase)
+P0200: Schizophreniform Disorder
+
+## HC030 | REFERENCE: Tracheobronchial rupture | SYNONYMS: Tracheobronchial rupture; Traumatic tracheobronchial rupture; Tracheobronchial injury
+P0201: Bronchopleural Fistula
+P0202: Continued Lung Injury
+P0203: Persistent Pneumothorax
+P0204: Persistent/Recurrent Pneumothorax secondary to Trauma
+P0205: Pulmonary Contusion
+P0206: Pulmonary Contusion with Air Leak
+P0207: Pulmonary Contusion with Bronchopleural Fistula
+P0208: Rib Fractures with Lung Contusion
+P0209: Tension Pneumothorax (recurrent)
+P0211: Traumatic Brain Injury (TBI), Severe
+
+## HC031 | REFERENCE: Cardiac tamponade | SYNONYMS: Cardiac tamponade; Pericardial tamponade
+P0212: Acute pericarditis
+P0213: Acute Pericarditis with Effusion
+P0214: Myocardial infarction
+P0216: Pneumonia
+P0217: Pneumonia with Possible Cardiac Involvement
+P0218: Pulmonary Embolism (PE)
+P0219: Pulmonary Embolism (PE) with Right Heart Strain
+P0220: Pulmonary Embolism with Right Heart Strain
+
+## HC032 | REFERENCE: Pseudocyesis | SYNONYMS: Pseudocyesis; False pregnancy
+P0221: Chemical pregnancy
+P0222: Early Normal Pregnancy
+P0223: Early Pregnancy (likely ectopic)
+P0224: Early Pregnancy Loss (Miscarriage)
+P0225: Ectopic Pregnancy
+P0226: False positive pregnancy test
+P0228: Functional Ovarian Cyst
+
+## HC033 | REFERENCE: Atrial myxoma | SYNONYMS: Atrial myxoma; Left atrial myxoma
+P0230: Cardiac tumor (likely a myxoma)
+P0231: Congestive Heart Failure (CHF)
+P0232: Constrictive Pericarditis
+P0234: Mitral regurgitation
+P0235: Mitral Stenosis
+
+## HC034 | REFERENCE: Acute hepatitis B | SYNONYMS: Acute hepatitis B; Acute HBV infection; Acute hepatitis B virus infection
+P0236: Acute Hepatitis A with Superinfection by Hepatitis B
+P0237: Acute Hepatitis B Infection
+P0238: Acute Hepatitis B Infection with possible co-infection
+P0239: Acute Hepatitis B Infection with possible Drug-Induced Liver Injury
+P0240: Acute on Chronic Hepatitis B Infection
+P0241: Autoimmune hepatitis
+P0242: Drug-Induced Liver Injury (DILI)
+P0243: Early Stage Chronic Hepatitis B Infection (with acute flare)
+
+## HC035 | REFERENCE: Major depressive disorder | SYNONYMS: Major depressive disorder; Major depression; MDD
+P0244: Adjustment Disorder with Depressed Mood
+P0245: Anxiety Disorder
+P0246: Hypothyroidism
+P0248: Posttraumatic Stress Disorder (PTSD)
+
+## HC036 | REFERENCE: Crohn’s disease | SYNONYMS: Crohn’s disease; Crohn disease
+P0250: Infectious Colitis
+P0251: Inflammatory Bowel Disease (IBD)
+P0252: Ulcerative Colitis
+
+## HC037 | REFERENCE: Waldenstrom’s macroglobulinemia | SYNONYMS: Waldenstrom’s macroglobulinemia; Waldenstrom macroglobulinemia; Waldenström macroglobulinemia
+P0253: Lymphoma (specifically a B-cell lymphoma)
+P0254: MGUS (Monoclonal Gammopathy of Undetermined Significance)
+P0255: Multiple Myeloma
+P0256: Primary Amyloidosis (AL Amyloidosis)
+
+## HC038 | REFERENCE: Histoplasmosis | SYNONYMS: Histoplasmosis; Histoplasma capsulatum infection
+P0258: Blastomycosis
+P0259: Fungal infections (e.g., Aspergillosis, Coccidioidomycosis)
+P0261: Lung Cancer
+P0262: Tuberculosis (TB)
+
+## HC039 | REFERENCE: Neuroleptic malignant syndrome | SYNONYMS: Neuroleptic malignant syndrome; NMS
+P0264: Serotonin Syndrome
+P0265: Severe Dehydration/Heatstroke with Psychosis
+P0266: Severe Dehydration/Heatstroke with Psychotic Feature
+P0267: Severe Infection
+
+## HC040 | REFERENCE: Ulcerative colitis | SYNONYMS: Ulcerative colitis
+P0268: Crohn's Disease
+P0269: Ischemic Colitis
+P0270: Rectal Cancer
+
+## HC041 | REFERENCE: Chronic, non-bacterial prostatitis | SYNONYMS: Chronic, non-bacterial prostatitis; Inflammatory chronic pelvic pain syndrome; NIH category IIIA prostatitis; Chronic nonbacterial prostatitis
+P0272: Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS)
+P0273: Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS)
+P0274: Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS) with referred pain
+P0275: Pelvic Floor Dysfunction
+P0276: Prostatodynia
+P0277: Urethral Stricture (mild/intermittent)
+P0278: Urethritis
+P0279: Urological malignancy
+
+## HC042 | REFERENCE: Schizophrenia | SYNONYMS: Schizophrenia
+P0280: Bipolar Disorder with Psychotic Features
+P0281: Delusional Disorder
+P0282: Delusional Disorder, Persecutory Type
+P0283: Major Depressive Disorder with Psychotic Features
+P0284: Schizoaffective Disorder
+
+## HC043 | REFERENCE: Plummer-Vinson syndrome | SYNONYMS: Plummer-Vinson syndrome; Plummer Vinson syndrome; Paterson-Brown-Kelly syndrome
+P0286: Achalasia
+P0287: Esophageal Cancer
+P0288: Esophageal stricture
+P0289: Iron Deficiency Anemia (secondary to other cause)
+
+## HC044 | REFERENCE: Chediak-Higashi syndrome | SYNONYMS: Chediak-Higashi syndrome; Chediak Higashi syndrome; Chédiak-Higashi syndrome
+P0292: Chronic Granulomatous Disease (CGD)
+P0293: Leukocyte Adhesion Deficiency (LAD)
+P0294: Other immunodeficiencies
+P0295: Other peroxisomal disorders
+P0296: Severe Combined Immunodeficiency (SCID)
+P0297: X-linked Adrenoleukodystrophy (X-ALD)
+
+## HC045 | REFERENCE: Adhesive capsulitis | SYNONYMS: Adhesive capsulitis; Frozen shoulder
+P0299: Osteoarthritis
+P0300: Osteoarthritis of the Glenohumeral Joint
+P0301: Rotator Cuff Tendinitis/Tears
+P0302: Rotator Cuff Tendinopathy/Impingement
+P0303: Shoulder Impingement Syndrome
+
+## HC046 | REFERENCE: Chronic lymphocytic leukemia (CLL) | SYNONYMS: Chronic lymphocytic leukemia (CLL); Chronic lymphocytic leukemia; CLL
+P0305: Essential Thrombocythemia
+P0306: Lymphocytic Leukemia, Not Otherwise Specified (NOS)
+P0307: Lymphocytosis (Reactive)
+P0308: Lymphocytosis due to Infection
+P0309: Lymphocytosis due to Infection/Inflammation
+P0310: Myeloproliferative Neoplasm (less likely)
+P0311: Other Lymphoproliferative Disorders
+P0312: Reactive Lymphocytosis
+
+## HC047 | REFERENCE: Ewing sarcoma | SYNONYMS: Ewing sarcoma; Ewing's sarcoma
+P0314: Metastatic disease
+P0315: Osteomyelitis
+P0316: Osteosarcoma
+
+## HC048 | REFERENCE: Tetralogy of Fallot | SYNONYMS: Tetralogy of Fallot; TOF
+P0317: Pulmonary Atresia
+P0318: Pulmonary Stenosis
+P0320: Ventricular Septal Defect (VSD)
+P0321: Ventricular Septal Defect (VSD) with Pulmonary Hypertension
+
+## HC049 | REFERENCE: Yolk sac tumor | SYNONYMS: Yolk sac tumor; Endodermal sinus tumor
+P0322: Embryonal Carcinoma
+P0323: Mixed Germ Cell Tumor
+P0324: Nonseminomatous germ cell tumor (specifically, a yolk sac tumor)
+P0325: Seminoma
+P0326: Teratoma (with malignant transformation)
+
+## HC050 | REFERENCE: Phyllodes tumor | SYNONYMS: Phyllodes tumor; Phyllodes tumour
+P0328: Atypical Ductal Hyperplasia (ADH)
+P0329: Atypical Ductal Hyperplasia (ADH) with Papillary Features
+P0330: Atypical Papilloma
+P0331: Ductal Carcinoma In Situ (DCIS)
+P0332: Fibroadenoma
+P0333: Fibroadenoma with Atypical Features
+P0334: Intraductal Papilloma
+P0335: Intraductal Papilloma with Atypical Changes
+P0336: Intraductal Papilloma with Atypical Features
+P0337: Intraductal Papilloma with Atypical Hyperplasia
+P0338: Papillary Breast Cancer
+
+## HC051 | REFERENCE: Lambert-Eaton syndrome | SYNONYMS: Lambert-Eaton syndrome; Lambert-Eaton myasthenic syndrome; LEMS
+P0339: Amyotrophic Lateral Sclerosis (ALS)
+P0340: Chronic Obstructive Pulmonary Disease (COPD)
+P0341: Chronic Obstructive Pulmonary Disease (COPD) with Muscle Weakness
+P0342: Chronic Obstructive Pulmonary Disease (COPD) with Muscle Weakness/Cachexia
+P0343: Lung Cancer (with paraneoplastic syndrome)
+P0344: Myasthenia Gravis
+P0345: Polymyopathy (Inflammatory or Drug-Induced)
+P0346: Polymyositis/Dermatomyositis
+P0347: Spinal Muscular Atrophy (SMA)
+
+## HC052 | REFERENCE: Bullous pemphigoid | SYNONYMS: Bullous pemphigoid
+P0349: Dermatitis Herpetiformis
+P0350: Drug Eruption (Bullous)
+P0351: Drug-Induced Bullous Dermatosis
+P0352: Pemphigus Vulgaris
+
+## HC053 | REFERENCE: Advanced sleep phase disorder | SYNONYMS: Advanced sleep phase disorder; Advanced sleep-wake phase disorder; Advanced sleep phase syndrome
+P0353: Age-Related Changes in Sleep Architecture
+P0354: Age-Related Changes in Sleep/Circadian Rhythm
+P0355: Circadian Rhythm Sleep Disorder (specifically, Delayed Sleep Phase Syndrome)
+P0356: Circadian Rhythm Sleep-Wake Disorder, unspecified
+P0357: Delayed Sleep Phase Syndrome (DSPS)
+P0358: Depression
+P0359: Insomnia
+
+## HC054 | REFERENCE: Minimal change disease | SYNONYMS: Minimal change disease; Minimal-change disease; MCD
+P0360: Amyloidosis
+P0361: Focal Segmental Glomerulosclerosis (FSGS)
+P0363: Nephrotic Syndrome (secondary to Hodgkin's Lymphoma)
+P0364: Nephrotic Syndrome secondary to Focal Segmental Glomerulosclerosis (FSGS)
+P0365: Nephrotic syndrome secondary to Hodgkin's lymphoma
+P0366: Nephrotic Syndrome secondary to Minimal Change Disease
+
+## HC055 | REFERENCE: Pes anserine bursitis | SYNONYMS: Pes anserine bursitis; Anserine bursitis
+P0367: Chondromalacia patella
+P0368: Medial Collateral Ligament (MCL) Sprain/Strain (Grade I-II)
+P0369: Medial Compartment Osteoarthritis
+P0370: Medial Knee Osteoarthritis
+P0371: Osteoarthritis (OA)
+P0372: Osteochondromatosis (Osgood-Schlatter disease) of the tibial tuberosity
+P0373: Patellofemoral Pain Syndrome (PFPS)
+P0374: Pes Anserinus Bursitis
+
+## HC056 | REFERENCE: Exertional heat stroke | SYNONYMS: Exertional heat stroke; Exertional heatstroke
+P0375: Central Anticholinergic Toxicity
+P0376: Malignant Hyperthermia (MH)
+P0377: Neuroleptic Malignant Syndrome (NMS)
+P0378: Serotonin Syndrome
+P0379: Thyroid Storm
+
+## HC057 | REFERENCE: Syringomyelia | SYNONYMS: Syringomyelia; Post-traumatic syringomyelia
+P0380: Brachial Plexus Injury
+P0381: Cervical Spinal Cord Injury (Delayed Presentation)
+P0382: Conversion Disorder (Functional Neurological Symptom Disorder)
+P0383: Guillain-Barré Syndrome (GBS)
+P0384: Peripheral Neuropathy
+P0385: Spinal Cord Injury (likely cervical)
+P0386: Stroke
+
+## HC058 | REFERENCE: Posttraumatic stress disorder | SYNONYMS: Posttraumatic stress disorder; Post-traumatic stress disorder; PTSD
+P0387: Acute Stress Disorder
+P0388: Anxiety Disorder (Generalized Anxiety Disorder or Panic Disorder)
+P0389: Generalized Anxiety Disorder (GAD)
+P0390: Major Depressive Disorder (MDD)
+
+## HC059 | REFERENCE: Craniopharyngioma | SYNONYMS: Craniopharyngioma
+P0392: Central Diabetes Insipidus (DI)
+P0393: Central Hypothyroidism (though less likely)
+P0394: Constitutional delay of growth and puberty
+P0395: Constitutional Growth Delay
+P0396: Growth Hormone Deficiency (GHD)
+P0397: Pseudohypoparathyroidism
+
+## HC060 | REFERENCE: Multiple endocrine neoplasia (MEN) 2A | SYNONYMS: Multiple endocrine neoplasia (MEN) 2A; MEN2A; MEN 2A; Multiple endocrine neoplasia type 2A; Sipple syndrome
+P0398: Hyperparathyroidism
+P0399: Hyperthyroidism
+P0400: Pheochromocytoma
+P0401: Primary Hyperparathyroidism
+
+## HC061 | REFERENCE: Scalded skin syndrome | SYNONYMS: Scalded skin syndrome; Staphylococcal scalded skin syndrome; SSSS
+P0402: Bullous Impetigo
+P0403: Herpes Simplex Virus (HSV) Infection
+P0404: Impetigo
+P0405: Neonatal Herpes Simplex Virus (HSV) Infection
+P0407: Toxic Shock Syndrome (TSS)
+P0408: Viral Exanthem (e.g., Herpes Simplex Virus)
+
+## HC062 | REFERENCE: Lichen sclerosus | SYNONYMS: Lichen sclerosus; Vulvar lichen sclerosus
+P0409: Allergic Contact Dermatitis
+P0410: Genital Warts (Condylomata Acuminata)
+P0411: Genitourinary Syndrome of Menopause (GSM)
+P0413: Vulvar Cancer
+P0414: Vulvar Dermatitis (Irritant or Allergic)
+
+## HC063 | REFERENCE: Vasovagal syncope | SYNONYMS: Vasovagal syncope; Vasovagal faint; Reflex syncope
+P0416: Cardiac Arrhythmia (Benign)
+P0417: Carotid Sinus Hypersensitivity
+P0418: Orthostatic Hypotension
+P0419: Seizure (Simple Focal/Generalized)
+P0420: Simple Partial Seizure evolving to Secondary Generalized Tonic-Clonic Seizure
+P0421: Situational Seizure
+P0422: Syncope (fainting) likely due to vasovagal response
+
+## HC064 | REFERENCE: Delirium | SYNONYMS: Delirium; Acute confusional state
+P0424: Delirium secondary to alcohol withdrawal and/or medication side effects
+P0425: Delirium superimposed on Dementia
+P0426: Delirium superimposed on Underlying Dementia
+P0427: Dementia (likely Alzheimer’s Disease)
+P0428: Dementia due to Alzheimer’s Disease
+P0429: Dementia due to Mixed Etiology (Alzheimer's & Vascular)
+P0430: Infection
+P0431: Major Depressive Disorder with Cognitive Disturbances
+P0432: Major Depressive Disorder with Cognitive Symptoms/Pseudodementia
+P0433: Major Neurocognitive Disorder due to Multiple Etiologies (including substance-induced)
+P0434: Medication-Induced Delirium
+P0435: Normal Pressure Hydrocephalus (NPH)
+
+## HC065 | REFERENCE: Schizotypal personality disorder | SYNONYMS: Schizotypal personality disorder; Schizotypal disorder
+P0436: Autism Spectrum Disorder
+P0437: Early Psychosis (Prodromal Phase of Schizophrenia/Schizoaffective Disorder)
+P0438: Early Schizophrenia Spectrum Disorder (Prodromal Phase)
+P0439: Obsessive-Compulsive Disorder (OCD)
+P0440: Schizophrenia (Prodromal Phase/Early Stage)
+P0441: Schizophrenia Spectrum Disorders
+P0443: Social Anxiety Disorder (with maladaptive coping mechanisms)
+
+## HC066 | REFERENCE: Cyclic vomiting syndrome | SYNONYMS: Cyclic vomiting syndrome; CVS
+P0445: Functional Abdominal Pain Disorder
+P0446: Functional Abdominal Pain Syndrome
+P0447: Gastroparesis
+P0448: Infections
+P0449: Intestinal Obstruction (Partial/Intermittent)
+P0450: Intussusception
+P0451: Malabsorption syndrome, likely due to chronic intestinal inflammation (e.g., Crohn's disease or celiac disease)
+
+## HC067 | REFERENCE: Cerebral venous thrombosis | SYNONYMS: Cerebral venous thrombosis; Cerebral venous sinus thrombosis; CVST; Cerebral sinovenous thrombosis
+P0452: Brain Abscess
+P0453: Cavernous Sinus Thrombosis
+P0454: Encephalitis
+P0455: Intracranial Abscess
+P0456: Meningitis
+P0457: Meningitis, specifically, likely bacterial meningitis, complicated by orbital cellulitis and possible cavernous sinus thrombosis
+
+## HC068 | REFERENCE: Hypertensive emergency | SYNONYMS: Hypertensive emergency; Hypertensive crisis with acute target-organ damage
+P0458: Acute Coronary Syndrome (ACS)
+P0459: Acute ST-elevation myocardial infarction (STEMI)
+P0460: Aortic dissection
+P0462: Hypertensive Emergency with Acute Cardiac Ischemia
+P0463: Hypertensive Emergency with Acute Coronary Syndrome
+P0464: Unstable Angina
+
+## HC069 | REFERENCE: Fat embolism | SYNONYMS: Fat embolism; Fat embolism syndrome
+P0465: Acute Respiratory Distress Syndrome (ARDS)
+P0466: Anaphylactic Reaction/Severe Allergic Reaction
+P0467: Aspiration Pneumonitis
+P0468: Aspiration Pneumonitis/Pneumonia
+P0469: Atelectasis
+P0470: Pneumonia
+P0471: Pneumothorax
+P0472: Pulmonary Embolism (PE)
+
+## HC070 | REFERENCE: Neuroblastoma | SYNONYMS: Neuroblastoma
+P0473: Constipation with Abdominal Mass (rule out other causes)
+P0474: Constipation with Secondary Abdominal Distention
+P0475: Constipation/Intussusception
+P0476: Intussusception
+P0478: Wilms' Tumor
+
+## HC071 | REFERENCE: Transplantation-related osteoporosis | SYNONYMS: Transplantation-related osteoporosis; Post-transplant osteoporosis; Transplantation-associated osteoporosis
+P0479: Glucocorticoid-induced Osteoporosis with Vertebral Compression Fracture
+P0480: Osteomalacia
+P0481: Osteoporosis with compression fracture secondary to glucocorticoid use
+P0482: Osteoporotic Vertebral Compression Fracture (Idiopathic)
+P0483: Pathologic fracture
+P0484: Post-Transplant Osteoporosis with Vertebral Compression Fracture
+P0485: Secondary Osteoporosis (due to underlying liver disease & post-transplant state) with Vertebral Compression Fracture
+P0486: Secondary Osteoporosis from Unknown Etiology with Vertebral Compression Fracture
+
+## HC072 | REFERENCE: Sympathetic ophthalmia | SYNONYMS: Sympathetic ophthalmia
+P0487: Central Retinal Vein Occlusion (CRVO)
+P0488: Diabetic Retinopathy (Proliferative or Macular Edema)
+P0489: Ischemic Optic Neuropathy (ION)
+P0490: Non-Proliferative Diabetic Retinopathy (NPDR)
+P0491: Postoperative Endophthalmitis
+P0492: Post-Traumatic Uveitis
+P0493: Retinal detachment
+P0494: Vitreous hemorrhage
+
+## HC073 | REFERENCE: Alpha-thalassemia trait | SYNONYMS: Alpha-thalassemia trait; Alpha thalassemia trait; Alpha-thalassaemia trait
+P0495: Anemia of chronic disease
+P0496: Anemia of Chronic Disease/Inflammation (potentially related to early pregnancy changes)
+P0497: Early Iron Deficiency (Atypical Presentation)
+P0498: Early Iron Deficiency Anemia
+P0499: Folate deficiency
+P0500: Folate Deficiency Anemia
+P0501: Folate or Vitamin B12 Deficiency
+P0502: Iron Deficiency Anemia
+P0503: Thalassemia Minor
+
+## HC074 | REFERENCE: Angiosarcoma | SYNONYMS: Angiosarcoma; Hepatic angiosarcoma
+P0504: Angiosarcoma of the Liver
+P0505: Cholangiocarcinoma
+P0506: Hepatocellular Carcinoma (HCC)
+
+## HC075 | REFERENCE: Kawasaki disease | SYNONYMS: Kawasaki disease; Mucocutaneous lymph node syndrome
+P0508: Rocky Mountain Spotted Fever (RMSF)
+P0509: Scarlet fever
+P0510: Viral Exanthem with Reactive Arthritis
+P0511: Viral exanthems
+P0512: Viral Polyarthitis/Post-infectious Arthritis
+P0513: Viral Polyarthritis/Post-infectious Arthritis
+
+## HC076 | REFERENCE: Obsessive-compulsive personality disorder | SYNONYMS: Obsessive-compulsive personality disorder; OCPD
+P0514: Adjustment Disorder with Anxiety
+P0515: Adjustment Disorder with Anxious Mood
+P0516: Anxiety Disorder (Generalized Anxiety Disorder)
+P0517: Generalized Anxiety Disorder (GAD)
+P0518: Obsessive-Compulsive Disorder (OCD)
+P0520: Perfectionism
+
+## HC077 | REFERENCE: Branchial cleft cyst | SYNONYMS: Branchial cleft cyst; Branchial cyst
+P0522: Lymphatic Malformation (formerly Lymphangioma)
+P0523: Metastatic Lymphadenopathy (consider Leukemia relapse)
+P0524: Reactive Lymph Node (with Cystic Changes)
+P0525: Reactive Lymph Node/Lymphadenitis
+P0526: Reactive Lymph Node/Lymphadenopathy
+P0527: Simple lipoma
+P0528: Thyroglossal duct cyst
+
+## HC078 | REFERENCE: Femoral artery pseudoaneurysm | SYNONYMS: Femoral artery pseudoaneurysm; Femoral pseudoaneurysm
+P0529: External iliac artery aneurysm
+P0530: Febrile iliac artery pseudoaneurysm
+P0531: Femoral artery aneurysm
+P0534: Hematoma/Seroma with Secondary Inflammation
+P0535: Inguinal hernia
+P0536: Inguinal lymphadenopathy (reactive or neoplastic)
+P0537: Popliteal artery aneurysm
+
+## HC079 | REFERENCE: Chromoblastomycosis | SYNONYMS: Chromoblastomycosis; Chromomycosis
+P0539: Cutaneous Leishmaniasis
+P0540: Mycetoma
+P0541: Other fungal infections
+P0542: Other skin conditions
+P0543: Sporothrix schenckii infection (Sporotrichosis)
+P0544: Sporotrichosis
+
+## HC080 | REFERENCE: Corpus luteum cyst | SYNONYMS: Corpus luteum cyst; Corpus luteal cyst
+P0545: Ectopic Pregnancy
+P0546: Hemorrhagic Ovarian Cyst
+P0547: Ovarian Torsion
+P0548: Ovarian Torsion with Hemorrhage/Rupture
+P0549: Ovarian Torsion with Ruptured Cyst
+P0550: Polycystic Ovary Syndrome (PCOS) with Complicated Cyst
+P0551: Ruptured Ovarian Cyst (likely hemorrhagic)
+P0552: Torsion of an ovarian cyst
+
+## HC081 | REFERENCE: Drug-induced angioedema | SYNONYMS: Drug-induced angioedema; ACE inhibitor-induced angioedema; ACE-inhibitor angioedema; Lisinopril-induced angioedema
+P0554: ACE-inhibitor induced angioedema
+P0555: Allergic Angioedema
+P0556: Allergic Reaction
+P0557: Angioedema
+P0558: Hereditary Angioedema (HAE)
+P0559: Idiopathic Angioedema
+P0560: Upper Airway Obstruction (non-angioedema related)
+
+## HC082 | REFERENCE: Trigeminal neuralgia | SYNONYMS: Trigeminal neuralgia; Tic douloureux
+P0561: Dental Issues
+P0562: Postherpetic Neuralgia
+P0563: Sinusitis
+P0564: Temporomandibular Joint (TMJ) Disorder
+
+## HC083 | REFERENCE: Zollinger-Ellison syndrome | SYNONYMS: Zollinger-Ellison syndrome; Zollinger Ellison syndrome; ZES
+P0566: Gastritis
+P0567: Gastritis/Duodenitis
+P0568: Irritable Bowel Syndrome (IBS)
+P0569: Pancreatitis (Chronic)
+P0570: Peptic Ulcer Disease
+
+## HC084 | REFERENCE: Rett syndrome | SYNONYMS: Rett syndrome
+P0571: Autism Spectrum Disorder (ASD)
+P0572: Autism Spectrum Disorder (ASD) with Regression
+P0573: Childhood Disintegrative Disorder (CDD)
+P0574: Global Developmental Delay
+P0575: Global Developmental Delay with possible neurological insult
+P0576: Intellectual Disability
+P0577: Landau-Kleffner Syndrome
+P0578: Regression in Autism Spectrum Disorder (ASD)
+P0579: Regression in development consistent with Rett Syndrome
+P0580: Selective Mutism with underlying Anxiety
+
+## HC085 | REFERENCE: Placenta accreta | SYNONYMS: Placenta accreta; Placenta accreta spectrum
+P0581: Placental Abruption
+P0582: Postpartum Hemorrhage (PPH) due to Placenta Accreta Spectrum (PAS)
+P0583: Retained Placenta
+P0584: Retained Placental Fragments
+P0585: Uterine Atony
+
+## HC086 | REFERENCE: Rectovaginal fistula | SYNONYMS: Rectovaginal fistula
+P0586: Bacterial Vaginosis (BV)
+P0587: Postpartum Endometritis
+P0588: Postpartum Laceration Infection (PPLI)
+P0589: Recurrent Vaginal Candidiasis
+P0590: Recurrent Vulvovaginal Candidiasis
+P0591: Vaginal Candidiasis
+P0592: Vaginal Cuff Granulation (though less likely given no history of hysterectomy)
+P0593: Vaginal Cuff Granulation (if applicable
+P0594: Vaginal Cuff Granulation Tissue
+P0595: Vaginal Hematoma
+
+## HC087 | REFERENCE: Schizoaffective disorder | SYNONYMS: Schizoaffective disorder
+P0596: Bipolar I Disorder, current manic episode
+P0597: Bipolar I Disorder with Psychotic Features
+P0598: Major Depressive Disorder with Psychotic Features
+P0599: Schizoaffective Disorder, Bipolar Type
+P0600: Schizophrenia
+
+## HC088 | REFERENCE: Chondrosarcoma | SYNONYMS: Chondrosarcoma; Chondrosarcoma of the pelvis
+P0601: Giant Cell Tumor
+P0602: Giant Cell Tumor of Bone
+P0603: Metastatic Bone Disease
+P0604: Metastatic cancer
+P0605: Multiple Myeloma
+P0606: Osteosarcoma
+P0607: Paget's Disease of Bone
+P0608: Plasmacytoma
+
+## HC089 | REFERENCE: Wernicke aphasia | SYNONYMS: Wernicke aphasia; Wernicke's aphasia; Receptive aphasia
+P0609: Acute ischemic stroke affecting the left hemisphere
+P0610: Hemorrhagic Stroke
+P0611: Ischemic Stroke
+P0612: Transient Ischemic Attack (TIA)
+
+## HC090 | REFERENCE: Vitamin B12 deficiency | SYNONYMS: Vitamin B12 deficiency; Cobalamin deficiency; B12 deficiency
+P0614: Anemia of Chronic Disease/Inflammation
+P0615: Drug-induced macrocytosis
+P0616: Folate Deficiency (likely secondary to alcohol use)
+P0617: Iron Deficiency Anemia (complicated by other factors)
+P0618: Myelodysplastic Syndrome (MDS)
+P0620: Vitamin B12 deficiency with possible folate deficiency and/or macrocytosis
+
+## HC091 | REFERENCE: Cholangiocarcinoma | SYNONYMS: Cholangiocarcinoma; Bile duct carcinoma
+P0621: Autoimmune Hepatitis (AIH)
+P0622: Autoimmune Hepatitis (AIH) with Biliary Involvement
+P0623: Biliary Atresia
+P0625: Primary Sclerosing Cholangitis (PSC)
+
+## HC092 | REFERENCE: Wernicke's encephalopathy | SYNONYMS: Wernicke's encephalopathy; Wernicke encephalopathy
+P0626: Alcoholic Encephalopathy
+P0627: Hepatic Encephalopathy
+P0628: Sepsis with Encephalopathy
+P0629: Sepsis/Encephalitis (rule out)
+
+## HC093 | REFERENCE: Acute lymphoblastic leukemia | SYNONYMS: Acute lymphoblastic leukemia; B-lymphoblastic leukemia; B-cell acute lymphoblastic leukemia; B-ALL
+P0632: Infectious Mononucleosis
+P0633: Juvenile Idiopathic Arthritis (JIA)
+P0634: Lymphoma
+P0635: Other types of Leukemia
+
+## HC094 | REFERENCE: Bicuspid aortic valve | SYNONYMS: Bicuspid aortic valve; Bicuspid aortic valve disease
+P0636: Angina (Stable or Variant)
+P0637: Angina/Coronary Artery Disease
+P0638: Aortic Stenosis
+P0639: Coronary Artery Disease (CAD)
+P0640: Hypertrophic Cardiomyopathy (HCM)
+
+## HC095 | REFERENCE: Escherichia-induced hemolytic uremic syndrome | SYNONYMS: Escherichia-induced hemolytic uremic syndrome; Shiga toxin-associated hemolytic uremic syndrome; STEC-HUS; Diarrhea-associated hemolytic uremic syndrome
+P0641: Hemolytic Uremic Syndrome (HUS)
+P0642: Infectious causes of diarrhea
+P0643: Severe Bacterial Gastroenteritis with Dehydration & Secondary Complications
+P0644: Severe Gastroenteritis with Dehydration & Secondary Complications
+P0645: Severe Gastroenteritis with Dehydration & Secondary Kidney Injury
+P0646: Shiga toxin-producing E
+P0647: Shiga toxin-producing Escherichia coli (STEC) Infection
+P0648: Thrombotic Thrombocytopenic Purpura (TTP)
+P0649: Toxins
+
+## HC096 | REFERENCE: Pineal tumor | SYNONYMS: Pineal tumor; Pineal region tumor; Pineal tumour
+P0650: Brain Tumor
+P0651: Multiple Sclerosis (MS)
+P0652: Myasthenia Gravis (MG)
+P0653: Paraneoplastic Cerebellar Degeneration
+P0654: Paraneoplastic Syndrome (specifically associated with anti-Yo antibodies)
+P0655: Wernicke's Encephalopathy
+
+## HC097 | REFERENCE: Febrile nonhemolytic reaction | SYNONYMS: Febrile nonhemolytic reaction; Febrile nonhemolytic transfusion reaction; Febrile non-haemolytic transfusion reaction; FNHTR
+P0656: Acute cholangitis
+P0657: Acute Gastritis with Severe Bleeding & Possible Secondary Infection
+P0658: Pancreatitis
+P0659: Perforated peptic ulcer
+P0660: Perforated Peptic Ulcer Disease with Subsequent Sepsis
+P0661: Perforated Peptic Ulcer with Subsequent Sepsis
+P0662: Severe Peptic Ulcer Disease with Hemorrhage & Post-Procedure Inflammatory Response
+P0663: Severe Peptic Ulcer Disease with Ongoing Bleeding & Secondary Infection
+P0664: Severe Peptic Ulcer Disease with Ongoing Bleeding & Transfusion Reaction
+P0665: Stress Gastritis/Duodenitis with Hemorrhage
+P0666: Stress Gastritis/Duodenitis with Severe Bleeding
+P0667: Stress Gastritis/Duodenitis with Severe Bleeding & Possible Aspiration Pneumonia
+P0668: Stress Gastropathy/Ulcer with Bleeding & Early Sepsis
+
+## HC098 | REFERENCE: Emphysematous cholecystitis | SYNONYMS: Emphysematous cholecystitis
+P0669: Acute Cholecystitis (with possible perforation)
+P0670: Acute Pancreatitis
+P0672: Gallstone Pancreatitis
+P0673: Peptic Ulcer Disease (PUD) with Perforation
+P0674: Perforated Peptic Ulcer
+P0675: Perforated Viscus (specifically duodenal ulcer)
+
+## HC099 | REFERENCE: Primary Sjogren’s syndrome | SYNONYMS: Primary Sjogren’s syndrome; Primary Sjögren syndrome; Primary Sjogren syndrome
+P0676: Autoimmune Disorder
+P0677: Autoimmune-related Xerostomia/Keratoconjunctivitis Sicca
+P0678: Dehydration
+P0679: Medication side effects
+P0680: Rheumatoid Arthritis (with secondary Sjogren’s)
+P0681: Rheumatoid Arthritis with Secondary Sjögren’s
+P0682: Rheumatoid Arthritis with Secondary Sjögren’s Syndrome
+P0683: Secondary Sjögren's Syndrome
+P0684: Sjögren’s Syndrome
+P0685: Systemic Lupus Erythematosus (SLE)
+
+## HC100 | REFERENCE: Wiskott-Aldrich syndrome | SYNONYMS: Wiskott-Aldrich syndrome; Wiskott Aldrich syndrome; WAS
+P0686: Disseminated Intravascular Coagulation (DIC)
+P0687: Hemolytic Uremic Syndrome (HUS)
+P0688: Hemophilia
+P0689: Henoch-Schönlein Purpura (HSP)
+P0690: Immune Thrombocytopenic Purpura (ITP)
+P0691: Leukemia
+P0692: Severe Eczema with Excoriations/Secondary Infection

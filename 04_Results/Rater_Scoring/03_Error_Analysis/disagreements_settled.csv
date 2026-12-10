@@ -1,0 +1,3 @@
+item,case_id,rater_A,rater_B,settled_as,reason
+2,HC012,PA,MD,MD,"Dengue is a reasonable competing diagnosis, but the response notices the joint pain in the hands and wrists and dismisses it as ""atypical."" That finding is what points to chikungunya. Settled as MD because the error comes from misreading a key finding, not just picking a close alternative."
+5,HC067,PA,PW,PW,"Cavernous sinus thrombosis is one type of cerebral venous thrombosis. The model named a single sinus instead of the overall diagnosis. Both labels fit, so the tie-break order (PW before PA) decides it."

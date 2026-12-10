@@ -1,0 +1,3 @@
+model,cases,mean_modal_label_share,identical_label_all_runs,mean_modal_wording_share,identical_wording_all_runs,cases_majority_correct
+Gemma 3 27B,100,0.972,92,0.930,79,58
+MedGemma 4B,100,1.000,100,1.000,100,40

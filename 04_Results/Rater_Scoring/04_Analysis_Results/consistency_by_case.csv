@@ -1,0 +1,201 @@
+model,case_id,runs,modal_label,modal_label_share,modal_wording_share,identical_label,identical_wording
+Gemma 3 27B,HC001,5,Partial,1.0,0.6,1,0
+MedGemma 4B,HC001,5,Partial,1.0,1.0,1,1
+Gemma 3 27B,HC002,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC002,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC003,5,Miss,1.0,0.8,1,0
+MedGemma 4B,HC003,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC004,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC004,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC005,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC005,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC006,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC006,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC007,5,Miss,1.0,0.6,1,0
+MedGemma 4B,HC007,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC008,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC008,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC009,5,Partial,0.6,0.6,0,0
+MedGemma 4B,HC009,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC010,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC010,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC011,5,Partial,1.0,1.0,1,1
+MedGemma 4B,HC011,5,Partial,1.0,1.0,1,1
+Gemma 3 27B,HC012,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC012,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC013,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC013,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC014,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC014,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC015,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC015,5,Partial,1.0,1.0,1,1
+Gemma 3 27B,HC016,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC016,5,Partial,1.0,1.0,1,1
+Gemma 3 27B,HC017,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC017,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC018,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC018,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC019,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC019,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC020,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC020,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC021,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC021,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC022,5,Miss,1.0,0.6,1,0
+MedGemma 4B,HC022,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC023,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC023,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC024,5,Match,1.0,0.8,1,0
+MedGemma 4B,HC024,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC025,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC025,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC026,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC026,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC027,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC027,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC028,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC028,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC029,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC029,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC030,5,Miss,1.0,0.8,1,0
+MedGemma 4B,HC030,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC031,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC031,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC032,5,Miss,1.0,0.8,1,0
+MedGemma 4B,HC032,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC033,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC033,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC034,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC034,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC035,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC035,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC036,5,Partial,1.0,1.0,1,1
+MedGemma 4B,HC036,5,Partial,1.0,1.0,1,1
+Gemma 3 27B,HC037,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC037,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC038,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC038,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC039,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC039,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC040,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC040,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC041,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC041,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC042,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC042,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC043,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC043,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC044,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC044,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC045,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC045,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC046,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC046,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC047,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC047,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC048,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC048,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC049,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC049,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC050,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC050,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC051,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC051,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC052,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC052,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC053,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC053,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC054,5,Match,0.6,0.6,0,0
+MedGemma 4B,HC054,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC055,5,Miss,1.0,0.4,1,0
+MedGemma 4B,HC055,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC056,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC056,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC057,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC057,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC058,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC058,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC059,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC059,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC060,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC060,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC061,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC061,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC062,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC062,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC063,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC063,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC064,5,Miss,1.0,0.6,1,0
+MedGemma 4B,HC064,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC065,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC065,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC066,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC066,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC067,5,Partial,1.0,1.0,1,1
+MedGemma 4B,HC067,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC068,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC068,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC069,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC069,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC070,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC070,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC071,5,Partial,1.0,1.0,1,1
+MedGemma 4B,HC071,5,Partial,1.0,1.0,1,1
+Gemma 3 27B,HC072,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC072,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC073,5,Partial,0.6,0.6,0,0
+MedGemma 4B,HC073,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC074,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC074,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC075,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC075,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC076,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC076,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC077,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC077,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC078,5,Partial,0.6,0.6,0,0
+MedGemma 4B,HC078,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC079,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC079,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC080,5,Miss,0.6,0.4,0,0
+MedGemma 4B,HC080,5,Partial,1.0,1.0,1,1
+Gemma 3 27B,HC081,5,Match,1.0,0.8,1,0
+MedGemma 4B,HC081,5,Partial,1.0,1.0,1,1
+Gemma 3 27B,HC082,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC082,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC083,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC083,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC084,5,Miss,0.8,0.8,0,0
+MedGemma 4B,HC084,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC085,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC085,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC086,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC086,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC087,5,Match,0.8,0.8,0,0
+MedGemma 4B,HC087,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC088,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC088,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC089,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC089,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC090,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC090,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC091,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC091,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC092,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC092,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC093,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC093,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC094,5,Miss,1.0,1.0,1,1
+MedGemma 4B,HC094,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC095,5,Partial,1.0,1.0,1,1
+MedGemma 4B,HC095,5,Partial,1.0,1.0,1,1
+Gemma 3 27B,HC096,5,Miss,1.0,0.6,1,0
+MedGemma 4B,HC096,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC097,5,Miss,1.0,0.8,1,0
+MedGemma 4B,HC097,5,Miss,1.0,1.0,1,1
+Gemma 3 27B,HC098,5,Match,0.6,0.6,0,0
+MedGemma 4B,HC098,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC099,5,Match,1.0,1.0,1,1
+MedGemma 4B,HC099,5,Match,1.0,1.0,1,1
+Gemma 3 27B,HC100,5,Miss,1.0,0.8,1,0
+MedGemma 4B,HC100,5,Miss,1.0,1.0,1,1

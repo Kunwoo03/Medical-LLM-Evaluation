@@ -1,0 +1,5 @@
+measure,percent_agreement,cohens_kappa
+3-level (Match/Partial/Miss),0.712,0.352
+strict (Match vs not),0.976,0.788
+lenient (Match/Partial vs Miss),0.731,0.365
+items rated / disagreements settled,625,180

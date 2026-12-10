@@ -1,0 +1,5 @@
+model,difficulty,cases,responses,top1_strict,top3_strict
+Gemma 3 27B,Hard,73,365,45.2% (165/365),61.4% (224/365)
+Gemma 3 27B,Moderate,27,135,92.6% (125/135),100.0% (135/135)
+MedGemma 4B,Hard,73,365,30.1% (110/365),39.7% (145/365)
+MedGemma 4B,Moderate,27,135,66.7% (90/135),85.2% (115/135)

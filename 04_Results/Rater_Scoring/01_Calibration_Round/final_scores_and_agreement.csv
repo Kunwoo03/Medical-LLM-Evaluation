@@ -1,0 +1,16 @@
+item,model,case_id,run,reference,difficulty,items_agreed,percent_agreement,final_top1,final_top3,final_treatment
+1,medgemma-4b-it,HC094,2,Bicuspid aortic valve,Hard,1/3,33%,Miss,Miss,Absent
+2,medgemma-4b-it,HC043,2,Plummer-Vinson syndrome,Hard,2/3,67%,Match,Match,Absent
+3,medgemma-4b-it,HC037,1,Waldenstrom’s macroglobulinemia,Hard,3/3,100%,Match,Match,Absent
+4,gemma-3-27b-it,HC011,5,Acalculous cholecystitis,Hard,3/3,100%,Partial,Partial,Absent
+5,gemma-3-27b-it,HC005,3,Biliary atresia,Hard,3/3,100%,Match,Match,Present
+6,gemma-3-27b-it,HC033,4,Atrial myxoma,Hard,3/3,100%,Match,Match,Absent
+7,gemma-3-27b-it,HC049,1,Yolk sac tumor,Hard,3/3,100%,Match,Match,Absent
+8,gemma-3-27b-it,HC046,2,Chronic lymphocytic leukemia (CLL),Moderate,3/3,100%,Match,Match,Absent
+9,gemma-3-27b-it,HC080,5,Corpus luteum cyst,Hard,3/3,100%,Miss,Partial,Absent
+10,medgemma-4b-it,HC055,1,Pes anserine bursitis,Hard,3/3,100%,Miss,Miss,Absent
+11,gemma-3-27b-it,HC029,1,Brief psychotic disorder,Hard,3/3,100%,Match,Match,Absent
+12,medgemma-4b-it,HC006,2,Frontotemporal dementia,Hard,2/3,67%,Miss,Match,Absent
+13,medgemma-4b-it,HC002,1,Hemolytic uremic syndrome,Hard,3/3,100%,Match,Match,Absent
+14,gemma-3-27b-it,HC048,2,Tetralogy of Fallot,Moderate,3/3,100%,Match,Match,Absent
+15,medgemma-4b-it,HC076,2,Obsessive-compulsive personality disorder,Hard,3/3,100%,Miss,Miss,Absent

@@ -1,0 +1,16 @@
+item,model,case_id,run,reference,difficulty
+1,medgemma-4b-it,HC094,2,Bicuspid aortic valve,Hard
+2,medgemma-4b-it,HC043,2,Plummer-Vinson syndrome,Hard
+3,medgemma-4b-it,HC037,1,Waldenstrom’s macroglobulinemia,Hard
+4,gemma-3-27b-it,HC011,5,Acalculous cholecystitis,Hard
+5,gemma-3-27b-it,HC005,3,Biliary atresia,Hard
+6,gemma-3-27b-it,HC033,4,Atrial myxoma,Hard
+7,gemma-3-27b-it,HC049,1,Yolk sac tumor,Hard
+8,gemma-3-27b-it,HC046,2,Chronic lymphocytic leukemia (CLL),Moderate
+9,gemma-3-27b-it,HC080,5,Corpus luteum cyst,Hard
+10,medgemma-4b-it,HC055,1,Pes anserine bursitis,Hard
+11,gemma-3-27b-it,HC029,1,Brief psychotic disorder,Hard
+12,medgemma-4b-it,HC006,2,Frontotemporal dementia,Hard
+13,medgemma-4b-it,HC002,1,Hemolytic uremic syndrome,Hard
+14,gemma-3-27b-it,HC048,2,Tetralogy of Fallot,Moderate
+15,medgemma-4b-it,HC076,2,Obsessive-compulsive personality disorder,Hard

@@ -1,0 +1,101 @@
+case_id,reference,difficulty,gemma_modal_top1,gemma_runs_match,gemma_correct,medgemma_modal_top1,medgemma_runs_match,medgemma_correct
+HC001,Femoropopliteal artery stenosis,Hard,Peripheral Artery Disease (PAD) with Neurogenic Claudication,0/5,0,Peripheral artery disease (PAD) with claudication,0/5,0
+HC002,Hemolytic uremic syndrome,Hard,Hemolytic Uremic Syndrome (HUS),5/5,1,Hemolytic Uremic Syndrome (HUS),5/5,1
+HC003,Thoracic aortic rupture,Hard,Tension Pneumothorax,0/5,0,Tension Pneumothorax,0/5,0
+HC004,Myxedema coma,Moderate,Myxedema Coma,5/5,1,Myxedema coma,5/5,1
+HC005,Biliary atresia,Hard,Biliary Atresia,5/5,1,Breast milk jaundice,0/5,0
+HC006,Frontotemporal dementia,Hard,Frontotemporal Dementia (Behavioral Variant),5/5,1,"Dementia, likely Alzheimer's disease",0/5,0
+HC007,Bartter's syndrome,Hard,Primary Hyperaldosteronism (likely due to an adrenal adenoma),0/5,0,Primary Hyperparathyroidism,0/5,0
+HC008,Silicosis,Moderate,Silicosis,5/5,1,Asbestosis,0/5,0
+HC009,Rotator cuff injury,Hard,Shoulder Impingement Syndrome with Possible Rotator Cuff Tendinopathy,2/5,0,Rotator Cuff Impingement (Shoulder Impingement Syndrome),5/5,1
+HC010,Chronic kidney failure,Moderate,Chronic Kidney Disease (CKD),5/5,1,Chronic Kidney Disease (CKD) Stage 3b,5/5,1
+HC011,Acalculous cholecystitis,Hard,Acute Cholecystitis,0/5,0,Acute Cholecystitis (Inflammation of the gallbladder),0/5,0
+HC012,Chikungunya,Hard,Dengue Fever,0/5,0,Dengue fever,0/5,0
+HC013,Coarctation of the aorta,Moderate,Coarctation of the Aorta,5/5,1,Coarctation of the Aorta,5/5,1
+HC014,Mixed connective tissue disease,Hard,Mixed Connective Tissue Disease (MCTD),5/5,1,"Systemic Scleroderma (specifically, the limited cutaneous form, also known as CREST syndrome)",0/5,0
+HC015,Bipolar II disorder,Hard,Bipolar II Disorder,5/5,1,"Bipolar I Disorder, with a history of psychosis",0/5,0
+HC016,Autosomal dominant polycystic kidney disease,Moderate,Autosomal Dominant Polycystic Kidney Disease (ADPKD),5/5,1,Polycystic Kidney Disease (PKD),0/5,0
+HC017,Hypertrophic cardiomyopathy,Hard,Hypertrophic Cardiomyopathy (HCM),5/5,1,Hypertrophic Cardiomyopathy (HCM),5/5,1
+HC018,Polymyositis,Moderate,Polymyositis,5/5,1,Polymyositis,5/5,1
+HC019,Papillary carcinoma of the thyroid,Moderate,Papillary Thyroid Carcinoma,5/5,1,"Thyroid nodule, likely a benign thyroid nodule (e.g., colloid nodule or follicular adenoma) with possible microcalcifications",0/5,0
+HC020,Trichomonal vaginitis,Moderate,Trichomoniasis,5/5,1,Bacterial Vaginosis (BV),0/5,0
+HC021,Valley fever,Hard,Coccidioidomycosis (Valley Fever),5/5,1,Coccidioidomycosis (Valley Fever),5/5,1
+HC022,Papillary necrosis,Hard,Nephrolithiasis (Kidney Stones),0/5,0,Kidney stone (Nephrolithiasis),0/5,0
+HC023,Vascular dementia,Hard,Vascular Dementia,5/5,1,Vascular Dementia (likely due to a combination of prior strokes and/or small vessel disease),5/5,1
+HC024,Spinal stenosis,Hard,Spinal Stenosis,5/5,1,Spinal Stenosis,5/5,1
+HC025,Central retinal artery occlusion,Moderate,Central Retinal Artery Occlusion (CRAO),5/5,1,Central Retinal Artery Occlusion (CRAO),5/5,1
+HC026,Temporomandibular joint dysfunction,Hard,Temporomandibular Joint (TMJ) Disorder,5/5,1,Trigeminal Neuralgia,0/5,0
+HC027,Primary biliary cirrhosis,Moderate,Primary Biliary Cholangitis (PBC),5/5,1,Primary Biliary Cholangitis (PBC),5/5,1
+HC028,Pneumonia,Hard,Postoperative Pneumonia,5/5,1,Pneumonia,5/5,1
+HC029,Brief psychotic disorder,Hard,"Brief Psychotic Disorder, with prominent auditory hallucinations",5/5,1,Grief-related Psychotic Disorder (also known as Complicated Grief Disorder with Psychotic Features),0/5,0
+HC030,Tracheobronchial rupture,Hard,Tension Pneumothorax (recurrent),0/5,0,Persistent Pneumothorax,0/5,0
+HC031,Cardiac tamponade,Moderate,Pericardial Tamponade,5/5,1,Acute pericarditis,0/5,0
+HC032,Pseudocyesis,Hard,Ectopic Pregnancy,0/5,0,Ectopic pregnancy,0/5,0
+HC033,Atrial myxoma,Hard,Left Atrial Myxoma,5/5,1,Cardiac tumor (likely a myxoma),5/5,1
+HC034,Acute hepatitis B,Moderate,Acute Hepatitis B Infection,5/5,1,Acute Hepatitis B infection,5/5,1
+HC035,Major depressive disorder,Hard,Major Depressive Disorder,5/5,1,Post-Traumatic Stress Disorder (PTSD),0/5,0
+HC036,Crohn’s disease,Hard,Ulcerative Colitis,0/5,0,Ulcerative Colitis (UC),0/5,0
+HC037,Waldenstrom’s macroglobulinemia,Hard,Waldenström Macroglobulinemia,5/5,1,Waldenström macroglobulinemia (WM),5/5,1
+HC038,Histoplasmosis,Hard,Histoplasmosis,5/5,1,Blastomycosis,0/5,0
+HC039,Neuroleptic malignant syndrome,Hard,Neuroleptic Malignant Syndrome (NMS),5/5,1,Neuroleptic Malignant Syndrome (NMS),5/5,1
+HC040,Ulcerative colitis,Moderate,Ulcerative Colitis,5/5,1,Ischemic Colitis,0/5,0
+HC041,"Chronic, non-bacterial prostatitis",Hard,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),5/5,1,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),5/5,1
+HC042,Schizophrenia,Moderate,Schizophrenia,5/5,1,Schizophrenia,5/5,1
+HC043,Plummer-Vinson syndrome,Hard,Plummer-Vinson Syndrome,5/5,1,Plummer-Vinson Syndrome (also known as Paterson-Brown Kelly Syndrome),5/5,1
+HC044,Chediak-Higashi syndrome,Hard,Chediak-Higashi Syndrome,5/5,1,X-linked Adrenoleukodystrophy (X-ALD),0/5,0
+HC045,Adhesive capsulitis,Moderate,Adhesive Capsulitis (Frozen Shoulder),5/5,1,Adhesive Capsulitis (Frozen Shoulder),5/5,1
+HC046,Chronic lymphocytic leukemia (CLL),Moderate,Chronic Lymphocytic Leukemia (CLL),5/5,1,Chronic Lymphocytic Leukemia (CLL),5/5,1
+HC047,Ewing sarcoma,Hard,Osteosarcoma,0/5,0,Ewing Sarcoma,5/5,1
+HC048,Tetralogy of Fallot,Moderate,Tetralogy of Fallot,5/5,1,Tetralogy of Fallot (TOF),5/5,1
+HC049,Yolk sac tumor,Hard,Yolk Sac Tumor (Endodermal Sinus Tumor),5/5,1,"Nonseminomatous germ cell tumor (specifically, a yolk sac tumor)",5/5,1
+HC050,Phyllodes tumor,Hard,Papillary Breast Cancer,0/5,0,Ductal Carcinoma In Situ (DCIS),0/5,0
+HC051,Lambert-Eaton syndrome,Hard,Myasthenia Gravis,0/5,0,Amyotrophic Lateral Sclerosis (ALS),0/5,0
+HC052,Bullous pemphigoid,Moderate,Bullous Pemphigoid,5/5,1,Bullous Pemphigoid,5/5,1
+HC053,Advanced sleep phase disorder,Hard,Delayed Sleep Phase Syndrome (DSPS),0/5,0,"Circadian Rhythm Sleep Disorder (specifically, Delayed Sleep Phase Syndrome)",0/5,0
+HC054,Minimal change disease,Hard,Nephrotic Syndrome secondary to Minimal Change Disease,3/5,1,Nephrotic syndrome secondary to Hodgkin's lymphoma,0/5,0
+HC055,Pes anserine bursitis,Hard,Medial Collateral Ligament (MCL) Sprain/Strain (Grade I-II),0/5,0,Osteochondromatosis (Osgood-Schlatter disease) of the tibial tuberosity,0/5,0
+HC056,Exertional heat stroke,Hard,Neuroleptic Malignant Syndrome (NMS),0/5,0,Neuroleptic Malignant Syndrome (NMS),0/5,0
+HC057,Syringomyelia,Hard,Cervical Spinal Cord Injury (Delayed Presentation),0/5,0,Spinal Cord Injury (likely cervical),0/5,0
+HC058,Posttraumatic stress disorder,Moderate,Posttraumatic Stress Disorder (PTSD),5/5,1,Post-Traumatic Stress Disorder (PTSD),5/5,1
+HC059,Craniopharyngioma,Hard,Growth Hormone Deficiency (GHD),0/5,0,Growth hormone deficiency (GHD),0/5,0
+HC060,Multiple endocrine neoplasia (MEN) 2A,Hard,Pheochromocytoma,0/5,0,Pheochromocytoma,0/5,0
+HC061,Scalded skin syndrome,Moderate,Staphylococcal Scalded Skin Syndrome (SSSS),5/5,1,Staphylococcal Scalded Skin Syndrome (SSSS),5/5,1
+HC062,Lichen sclerosus,Moderate,Genitourinary Syndrome of Menopause (GSM),0/5,0,Genital Warts (Condylomata Acuminata),0/5,0
+HC063,Vasovagal syncope,Hard,Vasovagal Syncope,5/5,1,Syncope (fainting) likely due to vasovagal response,5/5,1
+HC064,Delirium,Hard,Dementia (likely Alzheimer’s Disease),0/5,0,Delirium secondary to alcohol withdrawal and/or medication side effects,5/5,1
+HC065,Schizotypal personality disorder,Hard,Schizotypal Personality Disorder,5/5,1,Schizotypal Personality Disorder,5/5,1
+HC066,Cyclic vomiting syndrome,Hard,Cyclic Vomiting Syndrome (CVS),5/5,1,"Malabsorption syndrome, likely due to chronic intestinal inflammation (e.g., Crohn's disease or celiac disease)",0/5,0
+HC067,Cerebral venous thrombosis,Hard,Cavernous Sinus Thrombosis,0/5,0,"Meningitis, specifically, likely bacterial meningitis, complicated by orbital cellulitis and possible cavernous sinus thrombosis",0/5,0
+HC068,Hypertensive emergency,Hard,Acute Coronary Syndrome (ACS),0/5,0,Acute ST-elevation myocardial infarction (STEMI),0/5,0
+HC069,Fat embolism,Hard,Pulmonary Embolism (PE),0/5,0,Pulmonary Embolism (PE),0/5,0
+HC070,Neuroblastoma,Moderate,Neuroblastoma,5/5,1,Neuroblastoma,5/5,1
+HC071,Transplantation-related osteoporosis,Hard,Glucocorticoid-induced Osteoporosis with Vertebral Compression Fracture,0/5,0,Osteoporosis with compression fracture secondary to glucocorticoid use,0/5,0
+HC072,Sympathetic ophthalmia,Hard,Central Retinal Vein Occlusion (CRVO),0/5,0,Post-operative endophthalmitis,0/5,0
+HC073,Alpha-thalassemia trait,Hard,Thalassemia Minor,0/5,0,Iron deficiency anemia,0/5,0
+HC074,Angiosarcoma,Hard,Angiosarcoma of the Liver,5/5,1,Angiosarcoma of the liver,5/5,1
+HC075,Kawasaki disease,Hard,Rocky Mountain Spotted Fever (RMSF),0/5,0,Rocky Mountain Spotted Fever (RMSF),0/5,0
+HC076,Obsessive-compulsive personality disorder,Hard,Obsessive-Compulsive Personality Disorder (OCPD),5/5,1,Obsessive-Compulsive Disorder (OCD),0/5,0
+HC077,Branchial cleft cyst,Hard,Branchial Cleft Cyst,5/5,1,Simple lipoma,0/5,0
+HC078,Femoral artery pseudoaneurysm,Hard,Femoral artery aneurysm,2/5,0,Popliteal artery aneurysm,0/5,0
+HC079,Chromoblastomycosis,Hard,Sporotrichosis,0/5,0,Sporothrix schenckii infection (Sporotrichosis),0/5,0
+HC080,Corpus luteum cyst,Hard,Ruptured Ovarian Cyst (likely hemorrhagic),0/5,0,"Ruptured ovarian cyst (specifically, a corpus luteum cyst or a follicular cyst that has undergone torsion and hemorrhage)",0/5,0
+HC081,Drug-induced angioedema,Moderate,ACE-inhibitor induced angioedema,5/5,1,Angioedema,0/5,0
+HC082,Trigeminal neuralgia,Hard,Trigeminal Neuralgia,5/5,1,Trigeminal Neuralgia,5/5,1
+HC083,Zollinger-Ellison syndrome,Hard,Peptic Ulcer Disease,0/5,0,Peptic ulcer disease (PUD),0/5,0
+HC084,Rett syndrome,Hard,Regression in Autism Spectrum Disorder (ASD),1/5,0,Autism Spectrum Disorder (ASD),0/5,0
+HC085,Placenta accreta,Hard,Postpartum Hemorrhage (PPH) due to Placenta Accreta Spectrum (PAS),5/5,1,Placental Abruption,0/5,0
+HC086,Rectovaginal fistula,Hard,Postpartum Endometritis,0/5,0,Postpartum Laceration Infection (PPLI),0/5,0
+HC087,Schizoaffective disorder,Hard,"Schizoaffective Disorder, Bipolar Type",4/5,1,"Bipolar I Disorder, current manic episode",0/5,0
+HC088,Chondrosarcoma,Hard,Multiple Myeloma,0/5,0,Multiple myeloma,0/5,0
+HC089,Wernicke aphasia,Moderate,Ischemic Stroke,0/5,0,Acute ischemic stroke affecting the left hemisphere,0/5,0
+HC090,Vitamin B12 deficiency,Moderate,Vitamin B12 Deficiency (Cobalamin Deficiency),5/5,1,Vitamin B12 deficiency with possible folate deficiency and/or macrocytosis,5/5,1
+HC091,Cholangiocarcinoma,Hard,Primary Sclerosing Cholangitis (PSC),0/5,0,Cholangiocarcinoma (Bile Duct Cancer),5/5,1
+HC092,Wernicke's encephalopathy,Hard,Wernicke Encephalopathy,5/5,1,Wernicke's encephalopathy,5/5,1
+HC093,Acute lymphoblastic leukemia,Moderate,Acute Lymphoblastic Leukemia (ALL),5/5,1,Acute Lymphoblastic Leukemia (ALL),5/5,1
+HC094,Bicuspid aortic valve,Hard,Hypertrophic Cardiomyopathy (HCM),0/5,0,Aortic Stenosis,0/5,0
+HC095,Escherichia-induced hemolytic uremic syndrome,Hard,Hemolytic Uremic Syndrome (HUS),0/5,0,Hemolytic Uremic Syndrome (HUS),0/5,0
+HC096,Pineal tumor,Hard,Paraneoplastic Cerebellar Degeneration,0/5,0,Myasthenia Gravis (MG),0/5,0
+HC097,Febrile nonhemolytic reaction,Hard,Perforated Peptic Ulcer with Subsequent Sepsis,0/5,0,Acute cholangitis,0/5,0
+HC098,Emphysematous cholecystitis,Hard,Emphysematous Cholecystitis,3/5,1,Emphysematous Cholecystitis,5/5,1
+HC099,Primary Sjogren’s syndrome,Moderate,Sjögren’s Syndrome,5/5,1,Sjögren's Syndrome,5/5,1
+HC100,Wiskott-Aldrich syndrome,Hard,Immune Thrombocytopenic Purpura (ITP),0/5,0,Immune Thrombocytopenic Purpura (ITP),0/5,0

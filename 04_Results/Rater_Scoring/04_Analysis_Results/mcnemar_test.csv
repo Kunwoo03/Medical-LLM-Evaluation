@@ -1,0 +1,2 @@
+both_correct,gemma_only,medgemma_only,neither,discordant,exact_p_two_sided,between_model_kappa,same_correctness
+36,22,4,38,26,0.000534,0.496,0.74

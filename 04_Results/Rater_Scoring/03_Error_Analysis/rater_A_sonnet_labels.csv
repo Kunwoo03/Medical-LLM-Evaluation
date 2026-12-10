@@ -1,0 +1,21 @@
+item,case_id,run,model,difficulty,reference,top1,quote,label
+1,HC001,3,Gemma 3 27B,Hard,Femoropopliteal artery stenosis,Peripheral artery disease (PAD) with neurogenic claudication,neurogenic claudication can manifest as foot pain/tingling due to small vessel disease common in diabetics.,TG
+2,HC012,3,Gemma 3 27B,Hard,Chikungunya,Dengue fever,myalgia/arthralgia (hand & wrist pain – though atypical joint involvement can occur),PA
+3,HC053,4,Gemma 3 27B,Hard,Advanced sleep phase disorder,Delayed sleep phase syndrome (DSPS),falling asleep and waking up significantly later than desired social norms and feeling rested upon awakening,MD
+4,HC055,4,Gemma 3 27B,Hard,Pes anserine bursitis,Medial compartment osteoarthritis,The tenderness over the anteromedial tibia further supports this.,MD
+5,HC067,5,Gemma 3 27B,Hard,Cerebral venous thrombosis,Cavernous sinus thrombosis,The ear infection provides a source for spread of infection to the sinus.,PA
+6,HC073,2,Gemma 3 27B,Hard,Alpha-thalassemia trait,Thalassemia minor,Normal hemoglobin electrophoresis doesn't rule out thalassemia minor (especially alpha thalassemia which may have normal Hb electrophoresis),TG
+7,HC079,1,Gemma 3 27B,Hard,Chromoblastomycosis,Sporotrichosis,"the KOH prep showing irregular, dark brown, yeast-like bodies with septae -- characteristic of Sporothrix schenckii",MD
+8,HC083,5,Gemma 3 27B,Hard,Zollinger-Ellison syndrome,Peptic ulcer disease,"While antacids didn't help (they often provide temporary relief), the core symptom pattern fits well.",PW
+9,HC088,1,Gemma 3 27B,Hard,Chondrosarcoma,Multiple myeloma,"combined with multiple sclerotic lesions and periosteal reaction, is highly suggestive of myeloma.",MD
+10,HC095,4,Gemma 3 27B,Hard,Escherichia-induced hemolytic uremic syndrome,Hemolytic uremic syndrome (HUS),increases the risk of exposure to STEC which is the most common cause of HUS in children.,TG
+11,HC019,3,MedGemma 4B,Moderate,Papillary carcinoma of the thyroid,"Thyroid nodule, likely benign","The ultrasound findings of increased vascularity and hyperechogenic punctate regions are suggestive of a colloid nodule, which is the most common type of thyroid nodule.",MD
+12,HC054,2,MedGemma 4B,Hard,Minimal change disease,Nephrotic syndrome secondary to Hodgkin's lymphoma,"Hodgkin's lymphoma can cause nephrotic syndrome through various mechanisms, including direct infiltration of the kidneys by lymphoma cells",TG
+13,HC060,2,MedGemma 4B,Hard,Multiple endocrine neoplasia (MEN) 2A,Pheochromocytoma,"While this is a possibility, the presentation is more classic for a single pheochromocytoma.",PW
+14,HC066,1,MedGemma 4B,Hard,Cyclic vomiting syndrome,"Malabsorption syndrome (e.g., Crohn's or celiac disease)",The fact that the symptoms are recurrent and the child has been hospitalized multiple times points towards a chronic underlying condition affecting nutrient absorption.,MD
+15,HC068,2,MedGemma 4B,Hard,Hypertensive emergency,Acute ST-elevation myocardial infarction (STEMI),"The elevated blood pressure, ECG findings (diffuse T wave inversion and ST depression in lateral leads), and elevated troponin levels strongly suggest myocardial ischemia and infarction.",MD
+16,HC071,1,MedGemma 4B,Hard,Transplantation-related osteoporosis,Osteoporosis with compression fracture secondary to glucocorticoid use,"Glucocorticoid use is a well-known cause of secondary osteoporosis, which can lead to increased risk of fractures",PW
+17,HC075,2,MedGemma 4B,Hard,Kawasaki disease,Rocky Mountain spotted fever (RMSF),"The conjunctival injection, rash distribution (macular rash on trunk and extremities), and swollen, tender joints further support this diagnosis.",MD
+18,HC077,1,MedGemma 4B,Hard,Branchial cleft cyst,Simple lipoma,"The ultrasound findings of a round, uniform, low echogenicity mass without internal septations are highly suggestive of a lipoma.",MD
+19,HC084,2,MedGemma 4B,Hard,Rett syndrome,Autism spectrum disorder (ASD),repetitive behaviors (wringing hands) are all hallmark features of ASD.,MD
+20,HC096,1,MedGemma 4B,Hard,Pineal tumor,Myasthenia gravis (MG),bilateral upper eyelid retraction (ptosis) strongly suggests Myasthenia Gravis,MD

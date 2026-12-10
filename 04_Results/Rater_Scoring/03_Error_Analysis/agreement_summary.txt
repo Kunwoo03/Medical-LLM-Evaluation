@@ -1,0 +1,4 @@
+Items: 20
+Agreed: 18/20 (90%)
+Chance agreement pe: 0.40
+Cohen kappa: 0.833

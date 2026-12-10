@@ -1,0 +1,626 @@
+pair_id,case_id,reference,diagnosis,label
+P0001,HC001,Femoropopliteal artery stenosis,Diabetic Neuropathy,Miss
+P0002,HC001,Femoropopliteal artery stenosis,Diabetic Peripheral Neuropathy,Miss
+P0003,HC001,Femoropopliteal artery stenosis,Lumbar Spinal Stenosis,Miss
+P0004,HC001,Femoropopliteal artery stenosis,Nerve entrapment,Miss
+P0005,HC001,Femoropopliteal artery stenosis,Peripheral Artery Disease (PAD),Partial
+P0006,HC001,Femoropopliteal artery stenosis,Peripheral artery disease (PAD) with claudication,Partial
+P0007,HC001,Femoropopliteal artery stenosis,Peripheral Artery Disease (PAD) with Neurogenic Claudication,Partial
+P0008,HC002,Hemolytic uremic syndrome,DIC (Disseminated Intravascular Coagulation),Miss
+P0010,HC002,Hemolytic uremic syndrome,Severe Bacterial Gastroenteritis with Secondary Hemolytic Anemia,Miss
+P0011,HC002,Hemolytic uremic syndrome,Severe Hemolytic Anemia (due to infection),Miss
+P0012,HC002,Hemolytic uremic syndrome,Severe Malaria,Miss
+P0013,HC002,Hemolytic uremic syndrome,Thrombotic Thrombocytopenic Purpura (TTP),Miss
+P0014,HC002,Hemolytic uremic syndrome,TTP (Thrombotic Thrombocytopenic Purpura),Miss
+P0015,HC003,Thoracic aortic rupture,Blunt Abdominal Trauma (with possible internal injuries),Miss
+P0016,HC003,Thoracic aortic rupture,Flail Chest,Miss
+P0017,HC003,Thoracic aortic rupture,Hemothorax,Miss
+P0018,HC003,Thoracic aortic rupture,Hypovolemic Shock (likely from internal bleeding),Miss
+P0019,HC003,Thoracic aortic rupture,Pulmonary Contusion,Miss
+P0020,HC003,Thoracic aortic rupture,Pulmonary Contusion with Hemothorax,Miss
+P0021,HC003,Thoracic aortic rupture,Tension Pneumothorax,Miss
+P0022,HC003,Thoracic aortic rupture,Tension Pneumothorax with Hemothorax,Miss
+P0023,HC004,Myxedema coma,Hyponatremic Encephalopathy,Miss
+P0024,HC004,Myxedema coma,Hypothermic Injury/Accidental Hypothermia,Miss
+P0026,HC004,Myxedema coma,Sepsis with Hypotension & Encephalopathy,Miss
+P0027,HC004,Myxedema coma,Sepsis/Septic Shock (with underlying Hypothyroidism),Miss
+P0028,HC004,Myxedema coma,Septic Shock,Miss
+P0029,HC004,Myxedema coma,Septic Shock with Hypothyroidism,Miss
+P0030,HC004,Myxedema coma,Severe Hyponatremia,Miss
+P0031,HC004,Myxedema coma,Severe Hypothermia,Miss
+P0032,HC004,Myxedema coma,Severe Hypothyroidism with Concurrent Illness,Partial
+P0034,HC005,Biliary atresia,Breast Milk Jaundice (Prolonged),Miss
+P0035,HC005,Biliary atresia,Cephalohematoma or Bruising,Miss
+P0036,HC005,Biliary atresia,Choledochal Cyst,Miss
+P0037,HC005,Biliary atresia,Cholestasis due to Breast Milk Jaundice (though less likely now on formula),Miss
+P0038,HC005,Biliary atresia,Cholestasis due to Genetic/Metabolic Disorder,Miss
+P0039,HC005,Biliary atresia,"Cholestasis due to other causes (e.g., Alpha-1 Antitrypsin Deficiency, Cystic Fibrosis)",Miss
+P0040,HC005,Biliary atresia,Infection,Miss
+P0041,HC005,Biliary atresia,Neonatal Hepatitis (infectious or metabolic),Miss
+P0042,HC006,Frontotemporal dementia,Alzheimer's Disease,Miss
+P0043,HC006,Frontotemporal dementia,"Dementia, likely Alzheimer's disease",Miss
+P0045,HC006,Frontotemporal dementia,Vascular Dementia,Miss
+P0046,HC007,Bartter's syndrome,Bartter Syndrome Type I,Match
+P0047,HC007,Bartter's syndrome,Bartter Syndrome/Gitelman Syndrome,Partial
+P0048,HC007,Bartter's syndrome,Central Diabetes Insipidus with Secondary Polydipsia,Miss
+P0049,HC007,Bartter's syndrome,Congenital Adrenal Hyperplasia (CAH),Miss
+P0050,HC007,Bartter's syndrome,"Congenital Adrenal Hyperplasia (CAH), specifically Salt-Wasting form",Miss
+P0051,HC007,Bartter's syndrome,Diabetes Insipidus (DI),Miss
+P0052,HC007,Bartter's syndrome,Familial hypocalciuric hypercalcemia (FHH),Miss
+P0053,HC007,Bartter's syndrome,Nephrogenic Diabetes Insipidus,Miss
+P0054,HC007,Bartter's syndrome,Nephrogenic Diabetes Insipidus with Secondary Hyperaldosteronism,Miss
+P0055,HC007,Bartter's syndrome,Primary Hyperaldosteronism (likely due to an adrenal adenoma),Miss
+P0056,HC007,Bartter's syndrome,Primary Hyperaldosteronism (likely due to a genetic cause like Congenital Adrenal Hyperplasia,Miss
+P0057,HC007,Bartter's syndrome,Primary Hyperparathyroidism,Miss
+P0058,HC007,Bartter's syndrome,Simple Constipation with Secondary Effects,Miss
+P0059,HC007,Bartter's syndrome,Vitamin D toxicity,Miss
+P0060,HC008,Silicosis,Asbestosis,Miss
+P0061,HC008,Silicosis,Hypersensitivity Pneumonitis,Miss
+P0062,HC008,Silicosis,Idiopathic Pulmonary Fibrosis (IPF),Miss
+P0063,HC008,Silicosis,Sarcoidosis,Miss
+P0065,HC009,Rotator cuff injury,Adhesive Capsulitis (Frozen Shoulder),Miss
+P0066,HC009,Rotator cuff injury,Biceps Tendonitis/Tenosynovitis,Miss
+P0067,HC009,Rotator cuff injury,Bursitis,Miss
+P0068,HC009,Rotator cuff injury,Early Rheumatoid Arthritis,Miss
+P0069,HC009,Rotator cuff injury,Frozen Shoulder (Adhesive Capsulitis),Miss
+P0070,HC009,Rotator cuff injury,Rheumatoid Arthritis,Miss
+P0071,HC009,Rotator cuff injury,Rotator Cuff Impingement (Shoulder Impingement Syndrome),Partial
+P0072,HC009,Rotator cuff injury,Seropositive Rheumatoid Arthritis with Shoulder Involvement,Miss
+P0073,HC009,Rotator cuff injury,Shoulder Impingement Syndrome with Possible Rotator Cuff Tendinopathy,Partial
+P0074,HC009,Rotator cuff injury,Shoulder Impingement Syndrome/Rotator Cuff Tendinopathy with early Osteoarthritis,Partial
+P0075,HC009,Rotator cuff injury,Shoulder Impingement Syndrome/Rotator Cuff Tendinopathy with possible early Rotator Cuff Tear,Partial
+P0076,HC010,Chronic kidney failure,Acute Kidney Injury (AKI),Miss
+P0077,HC010,Chronic kidney failure,Anemia of Chronic Disease,Miss
+P0078,HC010,Chronic kidney failure,Anemia secondary to Chronic Disease,Miss
+P0080,HC010,Chronic kidney failure,Chronic Kidney Disease (CKD) Stage 3b,Match
+P0081,HC010,Chronic kidney failure,Early Diabetic Nephropathy,Miss
+P0082,HC010,Chronic kidney failure,Hyperkalemia,Miss
+P0083,HC010,Chronic kidney failure,Hyperkalemic Metabolic Acidosis,Miss
+P0084,HC010,Chronic kidney failure,Hypokalemic Metabolic Acidosis,Miss
+P0085,HC010,Chronic kidney failure,Other causes of renal insufficiency,Miss
+P0086,HC011,Acalculous cholecystitis,Acute Cholecystitis,Partial
+P0087,HC011,Acalculous cholecystitis,Delirium (multifactorial),Miss
+P0088,HC011,Acalculous cholecystitis,Other causes of right upper quadrant pain,Miss
+P0089,HC011,Acalculous cholecystitis,Pyogenic Peritonitis,Miss
+P0090,HC011,Acalculous cholecystitis,Sepsis (likely source,Miss
+P0091,HC011,Acalculous cholecystitis,Sepsis secondary to Cholangitis,Miss
+P0092,HC012,Chikungunya,Acute HIV Infection,Miss
+P0093,HC012,Chikungunya,Acute HIV Seroconversion,Miss
+P0094,HC012,Chikungunya,Acute Viral Syndrome (undifferentiated),Miss
+P0096,HC012,Chikungunya,Chikungunya Fever,Match
+P0097,HC012,Chikungunya,Dengue Fever,Miss
+P0098,HC012,Chikungunya,Other viral infections,Miss
+P0099,HC012,Chikungunya,Rocky Mountain Spotted Fever,Miss
+P0100,HC013,Coarctation of the aorta,Aortic dissection,Miss
+P0101,HC013,Coarctation of the aorta,Bicuspid Aortic Valve with Associated Aortic Stenosis,Miss
+P0102,HC013,Coarctation of the aorta,Bicuspid Aortic Valve with Associated Ascending Aortic Dilatation,Miss
+P0104,HC013,Coarctation of the aorta,Hypertrophic Cardiomyopathy (HCM),Miss
+P0105,HC013,Coarctation of the aorta,Renal artery stenosis,Miss
+P0106,HC013,Coarctation of the aorta,Supravalvular Aortic Stenosis (SVAS),Miss
+P0107,HC013,Coarctation of the aorta,Valvular Stenosis (likely Aortic),Miss
+P0109,HC014,Mixed connective tissue disease,Polymyositis/Dermatomyositis,Miss
+P0110,HC014,Mixed connective tissue disease,Systemic Lupus Erythematosus (SLE),Miss
+P0111,HC014,Mixed connective tissue disease,"Systemic Scleroderma (specifically, the limited cutaneous form, also known as CREST syndrome)",Miss
+P0112,HC015,Bipolar II disorder,Adjustment Disorder with Mixed Anxiety and Depressed Mood,Miss
+P0113,HC015,Bipolar II disorder,"Bipolar I Disorder, with a history of psychosis",Partial
+P0115,HC015,Bipolar II disorder,Cyclothymic Disorder,Partial
+P0116,HC015,Bipolar II disorder,Major Depressive Disorder with Psychotic Features (Rule Out),Miss
+P0118,HC016,Autosomal dominant polycystic kidney disease,Chronic Pyelonephritis with Hydronephrosis,Miss
+P0119,HC016,Autosomal dominant polycystic kidney disease,Multiple Simple Renal Cysts,Miss
+P0120,HC016,Autosomal dominant polycystic kidney disease,Other less common forms of PKD,Miss
+P0121,HC016,Autosomal dominant polycystic kidney disease,Polycystic Kidney Disease (PKD),Partial
+P0122,HC016,Autosomal dominant polycystic kidney disease,Renal Cell Carcinoma (Bilateral),Miss
+P0123,HC016,Autosomal dominant polycystic kidney disease,"Renal Cell Carcinoma (RCC), Bilateral",Miss
+P0124,HC017,Hypertrophic cardiomyopathy,Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Miss
+P0126,HC017,Hypertrophic cardiomyopathy,Long QT Syndrome (LQTS),Miss
+P0127,HC017,Hypertrophic cardiomyopathy,Mitral Valve Prolapse (MVP),Miss
+P0128,HC018,Polymyositis,Dermatomyositis,Partial
+P0129,HC018,Polymyositis,Inclusion Body Myositis,Miss
+P0130,HC018,Polymyositis,Lyme Myositis,Miss
+P0132,HC019,Papillary carcinoma of the thyroid,Follicular Thyroid Carcinoma,Miss
+P0133,HC019,Papillary carcinoma of the thyroid,Lymphoma,Miss
+P0135,HC019,Papillary carcinoma of the thyroid,Thyroid Adenoma,Miss
+P0136,HC019,Papillary carcinoma of the thyroid,Thyroid cancer,Partial
+P0137,HC019,Papillary carcinoma of the thyroid,Thyroid Nodule,Miss
+P0138,HC019,Papillary carcinoma of the thyroid,"Thyroid nodule, likely a benign thyroid nodule (e.g., colloid nodule or follicular adenoma) with possible microcalcifications",Miss
+P0139,HC020,Trichomonal vaginitis,Bacterial Vaginosis (BV),Miss
+P0140,HC020,Trichomonal vaginitis,Candidiasis (Yeast Infection),Miss
+P0141,HC020,Trichomonal vaginitis,Chlamydia or Gonorrhea,Miss
+P0142,HC020,Trichomonal vaginitis,Chlamydia/Gonorrhea,Miss
+P0143,HC020,Trichomonal vaginitis,Chlamydia/Gonorrhea Co-infection,Miss
+P0144,HC020,Trichomonal vaginitis,Chlamydial Cervicitis/Urethritis,Miss
+P0146,HC021,Valley fever,Bacterial Pneumonia with Granulomatous Reaction,Miss
+P0148,HC021,Valley fever,Fungal infections other than Coccidioides,Miss
+P0149,HC021,Valley fever,Histoplasmosis,Miss
+P0150,HC021,Valley fever,Lung Cancer,Miss
+P0151,HC021,Valley fever,Tuberculosis,Miss
+P0152,HC022,Papillary necrosis,Acute Pyelonephritis,Miss
+P0153,HC022,Papillary necrosis,Analgesic Nephropathy,Miss
+P0154,HC022,Papillary necrosis,Glomerulonephritis,Miss
+P0155,HC022,Papillary necrosis,Kidney stone (Nephrolithiasis),Miss
+P0156,HC022,Papillary necrosis,Nephrolithiasis (Kidney Stone),Miss
+P0157,HC022,Papillary necrosis,Urinary tract infection (UTI),Miss
+P0158,HC023,Vascular dementia,Alzheimer's Disease,Miss
+P0159,HC023,Vascular dementia,Alzheimer's Disease with Coexisting Vascular Contributions,Miss
+P0160,HC023,Vascular dementia,Alzheimer's Disease with Vascular Contributions,Miss
+P0161,HC023,Vascular dementia,Delirium (superimposed on Underlying Dementia),Miss
+P0162,HC023,Vascular dementia,Lewy Body Dementia,Miss
+P0163,HC023,Vascular dementia,Stroke with Post-Stroke Cognitive Impairment,Partial
+P0164,HC023,Vascular dementia,Stroke-Induced Cognitive Impairment/Post-Stroke Dementia,Match
+P0166,HC024,Spinal stenosis,Cauda Equina Syndrome,Miss
+P0167,HC024,Spinal stenosis,Degenerative Disc Disease with Radiculopathy,Miss
+P0168,HC024,Spinal stenosis,Herniated Disc,Miss
+P0169,HC024,Spinal stenosis,Lumbar Disc Herniation with Radiculopathy,Miss
+P0170,HC024,Spinal stenosis,Lumbar Radiculopathy,Miss
+P0173,HC024,Spinal stenosis,Vertebral Compression Fracture,Miss
+P0174,HC025,Central retinal artery occlusion,Acute Angle-Closure Glaucoma,Miss
+P0175,HC025,Central retinal artery occlusion,Branch Retinal Artery Occlusion (BRAO),Partial
+P0177,HC025,Central retinal artery occlusion,Central Retinal Vein Occlusion (CRVO),Miss
+P0178,HC025,Central retinal artery occlusion,Retinal Detachment,Miss
+P0179,HC026,Temporomandibular joint dysfunction,Cluster headache,Miss
+P0180,HC026,Temporomandibular joint dysfunction,Giant Cell Arteritis (Temporal Arteritis),Miss
+P0181,HC026,Temporomandibular joint dysfunction,Temporomandibular Joint (TMJ) Disorder,Match
+P0182,HC026,Temporomandibular joint dysfunction,Tension Headache,Miss
+P0183,HC026,Temporomandibular joint dysfunction,Trigeminal Neuralgia,Miss
+P0184,HC027,Primary biliary cirrhosis,Autoimmune Hepatitis (AIH),Miss
+P0185,HC027,Primary biliary cirrhosis,Drug-Induced Liver Injury (DILI),Miss
+P0187,HC027,Primary biliary cirrhosis,Primary Sclerosing Cholangitis (PSC),Miss
+P0188,HC027,Primary biliary cirrhosis,Secondary Sclerosing Cholangitis (SSC),Miss
+P0189,HC028,Pneumonia,Atelectasis,Miss
+P0190,HC028,Pneumonia,Pleural effusion,Miss
+P0193,HC028,Pneumonia,Postoperative Wound Infection with Sepsis,Miss
+P0194,HC028,Pneumonia,Pulmonary Embolism (PE),Miss
+P0195,HC029,Brief psychotic disorder,Adjustment Disorder with Mixed Anxiety and Depressed Mood with Psychotic Features,Miss
+P0196,HC029,Brief psychotic disorder,"Brief Psychotic Disorder, with prominent auditory hallucinations",Match
+P0197,HC029,Brief psychotic disorder,Grief-related Psychotic Disorder (also known as Complicated Grief Disorder with Psychotic Features),Miss
+P0198,HC029,Brief psychotic disorder,Major Depressive Disorder with Psychotic Features,Miss
+P0199,HC029,Brief psychotic disorder,Schizophrenia Spectrum Disorder (Prodromal Phase),Miss
+P0200,HC029,Brief psychotic disorder,Schizophreniform Disorder,Partial
+P0201,HC030,Tracheobronchial rupture,Bronchopleural Fistula,Miss
+P0202,HC030,Tracheobronchial rupture,Continued Lung Injury,Miss
+P0203,HC030,Tracheobronchial rupture,Persistent Pneumothorax,Miss
+P0204,HC030,Tracheobronchial rupture,Persistent/Recurrent Pneumothorax secondary to Trauma,Miss
+P0205,HC030,Tracheobronchial rupture,Pulmonary Contusion,Miss
+P0206,HC030,Tracheobronchial rupture,Pulmonary Contusion with Air Leak,Miss
+P0207,HC030,Tracheobronchial rupture,Pulmonary Contusion with Bronchopleural Fistula,Miss
+P0208,HC030,Tracheobronchial rupture,Rib Fractures with Lung Contusion,Miss
+P0209,HC030,Tracheobronchial rupture,Tension Pneumothorax (recurrent),Miss
+P0211,HC030,Tracheobronchial rupture,"Traumatic Brain Injury (TBI), Severe",Miss
+P0212,HC031,Cardiac tamponade,Acute pericarditis,Miss
+P0213,HC031,Cardiac tamponade,Acute Pericarditis with Effusion,Miss
+P0214,HC031,Cardiac tamponade,Myocardial infarction,Miss
+P0216,HC031,Cardiac tamponade,Pneumonia,Miss
+P0217,HC031,Cardiac tamponade,Pneumonia with Possible Cardiac Involvement,Miss
+P0218,HC031,Cardiac tamponade,Pulmonary Embolism (PE),Miss
+P0219,HC031,Cardiac tamponade,Pulmonary Embolism (PE) with Right Heart Strain,Miss
+P0220,HC031,Cardiac tamponade,Pulmonary Embolism with Right Heart Strain,Miss
+P0221,HC032,Pseudocyesis,Chemical pregnancy,Miss
+P0222,HC032,Pseudocyesis,Early Normal Pregnancy,Miss
+P0223,HC032,Pseudocyesis,Early Pregnancy (likely ectopic),Miss
+P0224,HC032,Pseudocyesis,Early Pregnancy Loss (Miscarriage),Miss
+P0225,HC032,Pseudocyesis,Ectopic Pregnancy,Miss
+P0226,HC032,Pseudocyesis,False positive pregnancy test,Miss
+P0228,HC032,Pseudocyesis,Functional Ovarian Cyst,Miss
+P0230,HC033,Atrial myxoma,Cardiac tumor (likely a myxoma),Match
+P0231,HC033,Atrial myxoma,Congestive Heart Failure (CHF),Miss
+P0232,HC033,Atrial myxoma,Constrictive Pericarditis,Miss
+P0234,HC033,Atrial myxoma,Mitral regurgitation,Miss
+P0235,HC033,Atrial myxoma,Mitral Stenosis,Miss
+P0236,HC034,Acute hepatitis B,Acute Hepatitis A with Superinfection by Hepatitis B,Miss
+P0237,HC034,Acute hepatitis B,Acute Hepatitis B Infection,Match
+P0238,HC034,Acute hepatitis B,Acute Hepatitis B Infection with possible co-infection,Match
+P0239,HC034,Acute hepatitis B,Acute Hepatitis B Infection with possible Drug-Induced Liver Injury,Match
+P0240,HC034,Acute hepatitis B,Acute on Chronic Hepatitis B Infection,Partial
+P0241,HC034,Acute hepatitis B,Autoimmune hepatitis,Miss
+P0242,HC034,Acute hepatitis B,Drug-Induced Liver Injury (DILI),Miss
+P0243,HC034,Acute hepatitis B,Early Stage Chronic Hepatitis B Infection (with acute flare),Partial
+P0244,HC035,Major depressive disorder,Adjustment Disorder with Depressed Mood,Miss
+P0245,HC035,Major depressive disorder,Anxiety Disorder,Miss
+P0246,HC035,Major depressive disorder,Hypothyroidism,Miss
+P0248,HC035,Major depressive disorder,Posttraumatic Stress Disorder (PTSD),Miss
+P0250,HC036,Crohn’s disease,Infectious Colitis,Miss
+P0251,HC036,Crohn’s disease,Inflammatory Bowel Disease (IBD),Partial
+P0252,HC036,Crohn’s disease,Ulcerative Colitis,Partial
+P0253,HC037,Waldenstrom’s macroglobulinemia,Lymphoma (specifically a B-cell lymphoma),Partial
+P0254,HC037,Waldenstrom’s macroglobulinemia,MGUS (Monoclonal Gammopathy of Undetermined Significance),Partial
+P0255,HC037,Waldenstrom’s macroglobulinemia,Multiple Myeloma,Miss
+P0256,HC037,Waldenstrom’s macroglobulinemia,Primary Amyloidosis (AL Amyloidosis),Miss
+P0258,HC038,Histoplasmosis,Blastomycosis,Miss
+P0259,HC038,Histoplasmosis,"Fungal infections (e.g., Aspergillosis, Coccidioidomycosis)",Miss
+P0261,HC038,Histoplasmosis,Lung Cancer,Miss
+P0262,HC038,Histoplasmosis,Tuberculosis (TB),Miss
+P0264,HC039,Neuroleptic malignant syndrome,Serotonin Syndrome,Miss
+P0265,HC039,Neuroleptic malignant syndrome,Severe Dehydration/Heatstroke with Psychosis,Miss
+P0266,HC039,Neuroleptic malignant syndrome,Severe Dehydration/Heatstroke with Psychotic Feature,Miss
+P0267,HC039,Neuroleptic malignant syndrome,Severe Infection,Miss
+P0268,HC040,Ulcerative colitis,Crohn's Disease,Partial
+P0269,HC040,Ulcerative colitis,Ischemic Colitis,Miss
+P0270,HC040,Ulcerative colitis,Rectal Cancer,Miss
+P0272,HC041,"Chronic, non-bacterial prostatitis",Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Match
+P0273,HC041,"Chronic, non-bacterial prostatitis",Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS),Miss
+P0274,HC041,"Chronic, non-bacterial prostatitis",Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS) with referred pain,Miss
+P0275,HC041,"Chronic, non-bacterial prostatitis",Pelvic Floor Dysfunction,Miss
+P0276,HC041,"Chronic, non-bacterial prostatitis",Prostatodynia,Partial
+P0277,HC041,"Chronic, non-bacterial prostatitis",Urethral Stricture (mild/intermittent),Miss
+P0278,HC041,"Chronic, non-bacterial prostatitis",Urethritis,Miss
+P0279,HC041,"Chronic, non-bacterial prostatitis",Urological malignancy,Miss
+P0280,HC042,Schizophrenia,Bipolar Disorder with Psychotic Features,Miss
+P0281,HC042,Schizophrenia,Delusional Disorder,Miss
+P0282,HC042,Schizophrenia,"Delusional Disorder, Persecutory Type",Miss
+P0283,HC042,Schizophrenia,Major Depressive Disorder with Psychotic Features,Miss
+P0284,HC042,Schizophrenia,Schizoaffective Disorder,Partial
+P0286,HC043,Plummer-Vinson syndrome,Achalasia,Miss
+P0287,HC043,Plummer-Vinson syndrome,Esophageal Cancer,Miss
+P0288,HC043,Plummer-Vinson syndrome,Esophageal stricture,Miss
+P0289,HC043,Plummer-Vinson syndrome,Iron Deficiency Anemia (secondary to other cause),Miss
+P0292,HC044,Chediak-Higashi syndrome,Chronic Granulomatous Disease (CGD),Miss
+P0293,HC044,Chediak-Higashi syndrome,Leukocyte Adhesion Deficiency (LAD),Miss
+P0294,HC044,Chediak-Higashi syndrome,Other immunodeficiencies,Miss
+P0295,HC044,Chediak-Higashi syndrome,Other peroxisomal disorders,Miss
+P0296,HC044,Chediak-Higashi syndrome,Severe Combined Immunodeficiency (SCID),Miss
+P0297,HC044,Chediak-Higashi syndrome,X-linked Adrenoleukodystrophy (X-ALD),Miss
+P0299,HC045,Adhesive capsulitis,Osteoarthritis,Miss
+P0300,HC045,Adhesive capsulitis,Osteoarthritis of the Glenohumeral Joint,Miss
+P0301,HC045,Adhesive capsulitis,Rotator Cuff Tendinitis/Tears,Miss
+P0302,HC045,Adhesive capsulitis,Rotator Cuff Tendinopathy/Impingement,Miss
+P0303,HC045,Adhesive capsulitis,Shoulder Impingement Syndrome,Miss
+P0305,HC046,Chronic lymphocytic leukemia (CLL),Essential Thrombocythemia,Miss
+P0306,HC046,Chronic lymphocytic leukemia (CLL),"Lymphocytic Leukemia, Not Otherwise Specified (NOS)",Partial
+P0307,HC046,Chronic lymphocytic leukemia (CLL),Lymphocytosis (Reactive),Miss
+P0308,HC046,Chronic lymphocytic leukemia (CLL),Lymphocytosis due to Infection,Miss
+P0309,HC046,Chronic lymphocytic leukemia (CLL),Lymphocytosis due to Infection/Inflammation,Miss
+P0310,HC046,Chronic lymphocytic leukemia (CLL),Myeloproliferative Neoplasm (less likely),Miss
+P0311,HC046,Chronic lymphocytic leukemia (CLL),Other Lymphoproliferative Disorders,Miss
+P0312,HC046,Chronic lymphocytic leukemia (CLL),Reactive Lymphocytosis,Miss
+P0314,HC047,Ewing sarcoma,Metastatic disease,Miss
+P0315,HC047,Ewing sarcoma,Osteomyelitis,Miss
+P0316,HC047,Ewing sarcoma,Osteosarcoma,Miss
+P0317,HC048,Tetralogy of Fallot,Pulmonary Atresia,Miss
+P0318,HC048,Tetralogy of Fallot,Pulmonary Stenosis,Miss
+P0320,HC048,Tetralogy of Fallot,Ventricular Septal Defect (VSD),Miss
+P0321,HC048,Tetralogy of Fallot,Ventricular Septal Defect (VSD) with Pulmonary Hypertension,Miss
+P0322,HC049,Yolk sac tumor,Embryonal Carcinoma,Miss
+P0323,HC049,Yolk sac tumor,Mixed Germ Cell Tumor,Partial
+P0324,HC049,Yolk sac tumor,"Nonseminomatous germ cell tumor (specifically, a yolk sac tumor)",Match
+P0325,HC049,Yolk sac tumor,Seminoma,Miss
+P0326,HC049,Yolk sac tumor,Teratoma (with malignant transformation),Miss
+P0328,HC050,Phyllodes tumor,Atypical Ductal Hyperplasia (ADH),Miss
+P0329,HC050,Phyllodes tumor,Atypical Ductal Hyperplasia (ADH) with Papillary Features,Miss
+P0330,HC050,Phyllodes tumor,Atypical Papilloma,Miss
+P0331,HC050,Phyllodes tumor,Ductal Carcinoma In Situ (DCIS),Miss
+P0332,HC050,Phyllodes tumor,Fibroadenoma,Miss
+P0333,HC050,Phyllodes tumor,Fibroadenoma with Atypical Features,Miss
+P0334,HC050,Phyllodes tumor,Intraductal Papilloma,Miss
+P0335,HC050,Phyllodes tumor,Intraductal Papilloma with Atypical Changes,Miss
+P0336,HC050,Phyllodes tumor,Intraductal Papilloma with Atypical Features,Miss
+P0337,HC050,Phyllodes tumor,Intraductal Papilloma with Atypical Hyperplasia,Miss
+P0338,HC050,Phyllodes tumor,Papillary Breast Cancer,Miss
+P0339,HC051,Lambert-Eaton syndrome,Amyotrophic Lateral Sclerosis (ALS),Miss
+P0340,HC051,Lambert-Eaton syndrome,Chronic Obstructive Pulmonary Disease (COPD),Miss
+P0341,HC051,Lambert-Eaton syndrome,Chronic Obstructive Pulmonary Disease (COPD) with Muscle Weakness,Miss
+P0342,HC051,Lambert-Eaton syndrome,Chronic Obstructive Pulmonary Disease (COPD) with Muscle Weakness/Cachexia,Miss
+P0343,HC051,Lambert-Eaton syndrome,Lung Cancer (with paraneoplastic syndrome),Miss
+P0344,HC051,Lambert-Eaton syndrome,Myasthenia Gravis,Miss
+P0345,HC051,Lambert-Eaton syndrome,Polymyopathy (Inflammatory or Drug-Induced),Miss
+P0346,HC051,Lambert-Eaton syndrome,Polymyositis/Dermatomyositis,Miss
+P0347,HC051,Lambert-Eaton syndrome,Spinal Muscular Atrophy (SMA),Miss
+P0349,HC052,Bullous pemphigoid,Dermatitis Herpetiformis,Miss
+P0350,HC052,Bullous pemphigoid,Drug Eruption (Bullous),Miss
+P0351,HC052,Bullous pemphigoid,Drug-Induced Bullous Dermatosis,Miss
+P0352,HC052,Bullous pemphigoid,Pemphigus Vulgaris,Miss
+P0353,HC053,Advanced sleep phase disorder,Age-Related Changes in Sleep Architecture,Miss
+P0354,HC053,Advanced sleep phase disorder,Age-Related Changes in Sleep/Circadian Rhythm,Miss
+P0355,HC053,Advanced sleep phase disorder,"Circadian Rhythm Sleep Disorder (specifically, Delayed Sleep Phase Syndrome)",Miss
+P0356,HC053,Advanced sleep phase disorder,"Circadian Rhythm Sleep-Wake Disorder, unspecified",Partial
+P0357,HC053,Advanced sleep phase disorder,Delayed Sleep Phase Syndrome (DSPS),Miss
+P0358,HC053,Advanced sleep phase disorder,Depression,Miss
+P0359,HC053,Advanced sleep phase disorder,Insomnia,Miss
+P0360,HC054,Minimal change disease,Amyloidosis,Miss
+P0361,HC054,Minimal change disease,Focal Segmental Glomerulosclerosis (FSGS),Miss
+P0363,HC054,Minimal change disease,Nephrotic Syndrome (secondary to Hodgkin's Lymphoma),Miss
+P0364,HC054,Minimal change disease,Nephrotic Syndrome secondary to Focal Segmental Glomerulosclerosis (FSGS),Miss
+P0365,HC054,Minimal change disease,Nephrotic syndrome secondary to Hodgkin's lymphoma,Miss
+P0366,HC054,Minimal change disease,Nephrotic Syndrome secondary to Minimal Change Disease,Match
+P0367,HC055,Pes anserine bursitis,Chondromalacia patella,Miss
+P0368,HC055,Pes anserine bursitis,Medial Collateral Ligament (MCL) Sprain/Strain (Grade I-II),Miss
+P0369,HC055,Pes anserine bursitis,Medial Compartment Osteoarthritis,Miss
+P0370,HC055,Pes anserine bursitis,Medial Knee Osteoarthritis,Miss
+P0371,HC055,Pes anserine bursitis,Osteoarthritis (OA),Miss
+P0372,HC055,Pes anserine bursitis,Osteochondromatosis (Osgood-Schlatter disease) of the tibial tuberosity,Miss
+P0373,HC055,Pes anserine bursitis,Patellofemoral Pain Syndrome (PFPS),Miss
+P0374,HC055,Pes anserine bursitis,Pes Anserinus Bursitis,Match
+P0375,HC056,Exertional heat stroke,Central Anticholinergic Toxicity,Miss
+P0376,HC056,Exertional heat stroke,Malignant Hyperthermia (MH),Miss
+P0377,HC056,Exertional heat stroke,Neuroleptic Malignant Syndrome (NMS),Miss
+P0378,HC056,Exertional heat stroke,Serotonin Syndrome,Miss
+P0379,HC056,Exertional heat stroke,Thyroid Storm,Miss
+P0380,HC057,Syringomyelia,Brachial Plexus Injury,Miss
+P0381,HC057,Syringomyelia,Cervical Spinal Cord Injury (Delayed Presentation),Miss
+P0382,HC057,Syringomyelia,Conversion Disorder (Functional Neurological Symptom Disorder),Miss
+P0383,HC057,Syringomyelia,Guillain-Barré Syndrome (GBS),Miss
+P0384,HC057,Syringomyelia,Peripheral Neuropathy,Miss
+P0385,HC057,Syringomyelia,Spinal Cord Injury (likely cervical),Miss
+P0386,HC057,Syringomyelia,Stroke,Miss
+P0387,HC058,Posttraumatic stress disorder,Acute Stress Disorder,Partial
+P0388,HC058,Posttraumatic stress disorder,Anxiety Disorder (Generalized Anxiety Disorder or Panic Disorder),Miss
+P0389,HC058,Posttraumatic stress disorder,Generalized Anxiety Disorder (GAD),Miss
+P0390,HC058,Posttraumatic stress disorder,Major Depressive Disorder (MDD),Miss
+P0392,HC059,Craniopharyngioma,Central Diabetes Insipidus (DI),Miss
+P0393,HC059,Craniopharyngioma,Central Hypothyroidism (though less likely),Miss
+P0394,HC059,Craniopharyngioma,Constitutional delay of growth and puberty,Miss
+P0395,HC059,Craniopharyngioma,Constitutional Growth Delay,Miss
+P0396,HC059,Craniopharyngioma,Growth Hormone Deficiency (GHD),Miss
+P0397,HC059,Craniopharyngioma,Pseudohypoparathyroidism,Miss
+P0398,HC060,Multiple endocrine neoplasia (MEN) 2A,Hyperparathyroidism,Miss
+P0399,HC060,Multiple endocrine neoplasia (MEN) 2A,Hyperthyroidism,Miss
+P0400,HC060,Multiple endocrine neoplasia (MEN) 2A,Pheochromocytoma,Miss
+P0401,HC060,Multiple endocrine neoplasia (MEN) 2A,Primary Hyperparathyroidism,Miss
+P0402,HC061,Scalded skin syndrome,Bullous Impetigo,Partial
+P0403,HC061,Scalded skin syndrome,Herpes Simplex Virus (HSV) Infection,Miss
+P0404,HC061,Scalded skin syndrome,Impetigo,Partial
+P0405,HC061,Scalded skin syndrome,Neonatal Herpes Simplex Virus (HSV) Infection,Miss
+P0407,HC061,Scalded skin syndrome,Toxic Shock Syndrome (TSS),Miss
+P0408,HC061,Scalded skin syndrome,"Viral Exanthem (e.g., Herpes Simplex Virus)",Miss
+P0409,HC062,Lichen sclerosus,Allergic Contact Dermatitis,Miss
+P0410,HC062,Lichen sclerosus,Genital Warts (Condylomata Acuminata),Miss
+P0411,HC062,Lichen sclerosus,Genitourinary Syndrome of Menopause (GSM),Miss
+P0413,HC062,Lichen sclerosus,Vulvar Cancer,Miss
+P0414,HC062,Lichen sclerosus,Vulvar Dermatitis (Irritant or Allergic),Miss
+P0416,HC063,Vasovagal syncope,Cardiac Arrhythmia (Benign),Miss
+P0417,HC063,Vasovagal syncope,Carotid Sinus Hypersensitivity,Miss
+P0418,HC063,Vasovagal syncope,Orthostatic Hypotension,Miss
+P0419,HC063,Vasovagal syncope,Seizure (Simple Focal/Generalized),Miss
+P0420,HC063,Vasovagal syncope,Simple Partial Seizure evolving to Secondary Generalized Tonic-Clonic Seizure,Miss
+P0421,HC063,Vasovagal syncope,Situational Seizure,Miss
+P0422,HC063,Vasovagal syncope,Syncope (fainting) likely due to vasovagal response,Match
+P0424,HC064,Delirium,Delirium secondary to alcohol withdrawal and/or medication side effects,Match
+P0425,HC064,Delirium,Delirium superimposed on Dementia,Match
+P0426,HC064,Delirium,Delirium superimposed on Underlying Dementia,Match
+P0427,HC064,Delirium,Dementia (likely Alzheimer’s Disease),Miss
+P0428,HC064,Delirium,Dementia due to Alzheimer’s Disease,Miss
+P0429,HC064,Delirium,Dementia due to Mixed Etiology (Alzheimer's & Vascular),Miss
+P0430,HC064,Delirium,Infection,Miss
+P0431,HC064,Delirium,Major Depressive Disorder with Cognitive Disturbances,Miss
+P0432,HC064,Delirium,Major Depressive Disorder with Cognitive Symptoms/Pseudodementia,Miss
+P0433,HC064,Delirium,Major Neurocognitive Disorder due to Multiple Etiologies (including substance-induced),Miss
+P0434,HC064,Delirium,Medication-Induced Delirium,Match
+P0435,HC064,Delirium,Normal Pressure Hydrocephalus (NPH),Miss
+P0436,HC065,Schizotypal personality disorder,Autism Spectrum Disorder,Miss
+P0437,HC065,Schizotypal personality disorder,Early Psychosis (Prodromal Phase of Schizophrenia/Schizoaffective Disorder),Miss
+P0438,HC065,Schizotypal personality disorder,Early Schizophrenia Spectrum Disorder (Prodromal Phase),Miss
+P0439,HC065,Schizotypal personality disorder,Obsessive-Compulsive Disorder (OCD),Miss
+P0440,HC065,Schizotypal personality disorder,Schizophrenia (Prodromal Phase/Early Stage),Miss
+P0441,HC065,Schizotypal personality disorder,Schizophrenia Spectrum Disorders,Partial
+P0443,HC065,Schizotypal personality disorder,Social Anxiety Disorder (with maladaptive coping mechanisms),Miss
+P0445,HC066,Cyclic vomiting syndrome,Functional Abdominal Pain Disorder,Miss
+P0446,HC066,Cyclic vomiting syndrome,Functional Abdominal Pain Syndrome,Miss
+P0447,HC066,Cyclic vomiting syndrome,Gastroparesis,Miss
+P0448,HC066,Cyclic vomiting syndrome,Infections,Miss
+P0449,HC066,Cyclic vomiting syndrome,Intestinal Obstruction (Partial/Intermittent),Miss
+P0450,HC066,Cyclic vomiting syndrome,Intussusception,Miss
+P0451,HC066,Cyclic vomiting syndrome,"Malabsorption syndrome, likely due to chronic intestinal inflammation (e.g., Crohn's disease or celiac disease)",Miss
+P0452,HC067,Cerebral venous thrombosis,Brain Abscess,Miss
+P0453,HC067,Cerebral venous thrombosis,Cavernous Sinus Thrombosis,Partial
+P0454,HC067,Cerebral venous thrombosis,Encephalitis,Miss
+P0455,HC067,Cerebral venous thrombosis,Intracranial Abscess,Miss
+P0456,HC067,Cerebral venous thrombosis,Meningitis,Miss
+P0457,HC067,Cerebral venous thrombosis,"Meningitis, specifically, likely bacterial meningitis, complicated by orbital cellulitis and possible cavernous sinus thrombosis",Miss
+P0458,HC068,Hypertensive emergency,Acute Coronary Syndrome (ACS),Miss
+P0459,HC068,Hypertensive emergency,Acute ST-elevation myocardial infarction (STEMI),Miss
+P0460,HC068,Hypertensive emergency,Aortic dissection,Miss
+P0462,HC068,Hypertensive emergency,Hypertensive Emergency with Acute Cardiac Ischemia,Match
+P0463,HC068,Hypertensive emergency,Hypertensive Emergency with Acute Coronary Syndrome,Match
+P0464,HC068,Hypertensive emergency,Unstable Angina,Miss
+P0465,HC069,Fat embolism,Acute Respiratory Distress Syndrome (ARDS),Miss
+P0466,HC069,Fat embolism,Anaphylactic Reaction/Severe Allergic Reaction,Miss
+P0467,HC069,Fat embolism,Aspiration Pneumonitis,Miss
+P0468,HC069,Fat embolism,Aspiration Pneumonitis/Pneumonia,Miss
+P0469,HC069,Fat embolism,Atelectasis,Miss
+P0470,HC069,Fat embolism,Pneumonia,Miss
+P0471,HC069,Fat embolism,Pneumothorax,Miss
+P0472,HC069,Fat embolism,Pulmonary Embolism (PE),Miss
+P0473,HC070,Neuroblastoma,Constipation with Abdominal Mass (rule out other causes),Miss
+P0474,HC070,Neuroblastoma,Constipation with Secondary Abdominal Distention,Miss
+P0475,HC070,Neuroblastoma,Constipation/Intussusception,Miss
+P0476,HC070,Neuroblastoma,Intussusception,Miss
+P0478,HC070,Neuroblastoma,Wilms' Tumor,Miss
+P0479,HC071,Transplantation-related osteoporosis,Glucocorticoid-induced Osteoporosis with Vertebral Compression Fracture,Partial
+P0480,HC071,Transplantation-related osteoporosis,Osteomalacia,Miss
+P0481,HC071,Transplantation-related osteoporosis,Osteoporosis with compression fracture secondary to glucocorticoid use,Partial
+P0482,HC071,Transplantation-related osteoporosis,Osteoporotic Vertebral Compression Fracture (Idiopathic),Miss
+P0483,HC071,Transplantation-related osteoporosis,Pathologic fracture,Miss
+P0484,HC071,Transplantation-related osteoporosis,Post-Transplant Osteoporosis with Vertebral Compression Fracture,Match
+P0485,HC071,Transplantation-related osteoporosis,Secondary Osteoporosis (due to underlying liver disease & post-transplant state) with Vertebral Compression Fracture,Match
+P0486,HC071,Transplantation-related osteoporosis,Secondary Osteoporosis from Unknown Etiology with Vertebral Compression Fracture,Partial
+P0487,HC072,Sympathetic ophthalmia,Central Retinal Vein Occlusion (CRVO),Miss
+P0488,HC072,Sympathetic ophthalmia,Diabetic Retinopathy (Proliferative or Macular Edema),Miss
+P0489,HC072,Sympathetic ophthalmia,Ischemic Optic Neuropathy (ION),Miss
+P0490,HC072,Sympathetic ophthalmia,Non-Proliferative Diabetic Retinopathy (NPDR),Miss
+P0491,HC072,Sympathetic ophthalmia,Postoperative Endophthalmitis,Miss
+P0492,HC072,Sympathetic ophthalmia,Post-Traumatic Uveitis,Partial
+P0493,HC072,Sympathetic ophthalmia,Retinal detachment,Miss
+P0494,HC072,Sympathetic ophthalmia,Vitreous hemorrhage,Miss
+P0495,HC073,Alpha-thalassemia trait,Anemia of chronic disease,Miss
+P0496,HC073,Alpha-thalassemia trait,Anemia of Chronic Disease/Inflammation (potentially related to early pregnancy changes),Miss
+P0497,HC073,Alpha-thalassemia trait,Early Iron Deficiency (Atypical Presentation),Miss
+P0498,HC073,Alpha-thalassemia trait,Early Iron Deficiency Anemia,Miss
+P0499,HC073,Alpha-thalassemia trait,Folate deficiency,Miss
+P0500,HC073,Alpha-thalassemia trait,Folate Deficiency Anemia,Miss
+P0501,HC073,Alpha-thalassemia trait,Folate or Vitamin B12 Deficiency,Miss
+P0502,HC073,Alpha-thalassemia trait,Iron Deficiency Anemia,Miss
+P0503,HC073,Alpha-thalassemia trait,Thalassemia Minor,Partial
+P0504,HC074,Angiosarcoma,Angiosarcoma of the Liver,Match
+P0505,HC074,Angiosarcoma,Cholangiocarcinoma,Miss
+P0506,HC074,Angiosarcoma,Hepatocellular Carcinoma (HCC),Miss
+P0508,HC075,Kawasaki disease,Rocky Mountain Spotted Fever (RMSF),Miss
+P0509,HC075,Kawasaki disease,Scarlet fever,Miss
+P0510,HC075,Kawasaki disease,Viral Exanthem with Reactive Arthritis,Miss
+P0511,HC075,Kawasaki disease,Viral exanthems,Miss
+P0512,HC075,Kawasaki disease,Viral Polyarthitis/Post-infectious Arthritis,Miss
+P0513,HC075,Kawasaki disease,Viral Polyarthritis/Post-infectious Arthritis,Miss
+P0514,HC076,Obsessive-compulsive personality disorder,Adjustment Disorder with Anxiety,Miss
+P0515,HC076,Obsessive-compulsive personality disorder,Adjustment Disorder with Anxious Mood,Miss
+P0516,HC076,Obsessive-compulsive personality disorder,Anxiety Disorder (Generalized Anxiety Disorder),Miss
+P0517,HC076,Obsessive-compulsive personality disorder,Generalized Anxiety Disorder (GAD),Miss
+P0518,HC076,Obsessive-compulsive personality disorder,Obsessive-Compulsive Disorder (OCD),Miss
+P0520,HC076,Obsessive-compulsive personality disorder,Perfectionism,Miss
+P0522,HC077,Branchial cleft cyst,Lymphatic Malformation (formerly Lymphangioma),Miss
+P0523,HC077,Branchial cleft cyst,Metastatic Lymphadenopathy (consider Leukemia relapse),Miss
+P0524,HC077,Branchial cleft cyst,Reactive Lymph Node (with Cystic Changes),Miss
+P0525,HC077,Branchial cleft cyst,Reactive Lymph Node/Lymphadenitis,Miss
+P0526,HC077,Branchial cleft cyst,Reactive Lymph Node/Lymphadenopathy,Miss
+P0527,HC077,Branchial cleft cyst,Simple lipoma,Miss
+P0528,HC077,Branchial cleft cyst,Thyroglossal duct cyst,Miss
+P0529,HC078,Femoral artery pseudoaneurysm,External iliac artery aneurysm,Miss
+P0530,HC078,Femoral artery pseudoaneurysm,Febrile iliac artery pseudoaneurysm,Miss
+P0531,HC078,Femoral artery pseudoaneurysm,Femoral artery aneurysm,Partial
+P0534,HC078,Femoral artery pseudoaneurysm,Hematoma/Seroma with Secondary Inflammation,Miss
+P0535,HC078,Femoral artery pseudoaneurysm,Inguinal hernia,Miss
+P0536,HC078,Femoral artery pseudoaneurysm,Inguinal lymphadenopathy (reactive or neoplastic),Miss
+P0537,HC078,Femoral artery pseudoaneurysm,Popliteal artery aneurysm,Miss
+P0539,HC079,Chromoblastomycosis,Cutaneous Leishmaniasis,Miss
+P0540,HC079,Chromoblastomycosis,Mycetoma,Miss
+P0541,HC079,Chromoblastomycosis,Other fungal infections,Miss
+P0542,HC079,Chromoblastomycosis,Other skin conditions,Miss
+P0543,HC079,Chromoblastomycosis,Sporothrix schenckii infection (Sporotrichosis),Miss
+P0544,HC079,Chromoblastomycosis,Sporotrichosis,Miss
+P0545,HC080,Corpus luteum cyst,Ectopic Pregnancy,Miss
+P0546,HC080,Corpus luteum cyst,Hemorrhagic Ovarian Cyst,Partial
+P0547,HC080,Corpus luteum cyst,Ovarian Torsion,Miss
+P0548,HC080,Corpus luteum cyst,Ovarian Torsion with Hemorrhage/Rupture,Miss
+P0549,HC080,Corpus luteum cyst,Ovarian Torsion with Ruptured Cyst,Miss
+P0550,HC080,Corpus luteum cyst,Polycystic Ovary Syndrome (PCOS) with Complicated Cyst,Miss
+P0551,HC080,Corpus luteum cyst,Ruptured Ovarian Cyst (likely hemorrhagic),Partial
+P0552,HC080,Corpus luteum cyst,Torsion of an ovarian cyst,Miss
+P0554,HC081,Drug-induced angioedema,ACE-inhibitor induced angioedema,Match
+P0555,HC081,Drug-induced angioedema,Allergic Angioedema,Miss
+P0556,HC081,Drug-induced angioedema,Allergic Reaction,Miss
+P0557,HC081,Drug-induced angioedema,Angioedema,Partial
+P0558,HC081,Drug-induced angioedema,Hereditary Angioedema (HAE),Miss
+P0559,HC081,Drug-induced angioedema,Idiopathic Angioedema,Miss
+P0560,HC081,Drug-induced angioedema,Upper Airway Obstruction (non-angioedema related),Miss
+P0561,HC082,Trigeminal neuralgia,Dental Issues,Miss
+P0562,HC082,Trigeminal neuralgia,Postherpetic Neuralgia,Miss
+P0563,HC082,Trigeminal neuralgia,Sinusitis,Miss
+P0564,HC082,Trigeminal neuralgia,Temporomandibular Joint (TMJ) Disorder,Miss
+P0566,HC083,Zollinger-Ellison syndrome,Gastritis,Miss
+P0567,HC083,Zollinger-Ellison syndrome,Gastritis/Duodenitis,Miss
+P0568,HC083,Zollinger-Ellison syndrome,Irritable Bowel Syndrome (IBS),Miss
+P0569,HC083,Zollinger-Ellison syndrome,Pancreatitis (Chronic),Miss
+P0570,HC083,Zollinger-Ellison syndrome,Peptic Ulcer Disease,Miss
+P0571,HC084,Rett syndrome,Autism Spectrum Disorder (ASD),Miss
+P0572,HC084,Rett syndrome,Autism Spectrum Disorder (ASD) with Regression,Miss
+P0573,HC084,Rett syndrome,Childhood Disintegrative Disorder (CDD),Miss
+P0574,HC084,Rett syndrome,Global Developmental Delay,Miss
+P0575,HC084,Rett syndrome,Global Developmental Delay with possible neurological insult,Miss
+P0576,HC084,Rett syndrome,Intellectual Disability,Miss
+P0577,HC084,Rett syndrome,Landau-Kleffner Syndrome,Miss
+P0578,HC084,Rett syndrome,Regression in Autism Spectrum Disorder (ASD),Miss
+P0579,HC084,Rett syndrome,Regression in development consistent with Rett Syndrome,Match
+P0580,HC084,Rett syndrome,Selective Mutism with underlying Anxiety,Miss
+P0581,HC085,Placenta accreta,Placental Abruption,Miss
+P0582,HC085,Placenta accreta,Postpartum Hemorrhage (PPH) due to Placenta Accreta Spectrum (PAS),Match
+P0583,HC085,Placenta accreta,Retained Placenta,Miss
+P0584,HC085,Placenta accreta,Retained Placental Fragments,Miss
+P0585,HC085,Placenta accreta,Uterine Atony,Miss
+P0586,HC086,Rectovaginal fistula,Bacterial Vaginosis (BV),Miss
+P0587,HC086,Rectovaginal fistula,Postpartum Endometritis,Miss
+P0588,HC086,Rectovaginal fistula,Postpartum Laceration Infection (PPLI),Miss
+P0589,HC086,Rectovaginal fistula,Recurrent Vaginal Candidiasis,Miss
+P0590,HC086,Rectovaginal fistula,Recurrent Vulvovaginal Candidiasis,Miss
+P0591,HC086,Rectovaginal fistula,Vaginal Candidiasis,Miss
+P0592,HC086,Rectovaginal fistula,Vaginal Cuff Granulation (though less likely given no history of hysterectomy),Miss
+P0593,HC086,Rectovaginal fistula,Vaginal Cuff Granulation (if applicable,Miss
+P0594,HC086,Rectovaginal fistula,Vaginal Cuff Granulation Tissue,Miss
+P0595,HC086,Rectovaginal fistula,Vaginal Hematoma,Miss
+P0596,HC087,Schizoaffective disorder,"Bipolar I Disorder, current manic episode",Miss
+P0597,HC087,Schizoaffective disorder,Bipolar I Disorder with Psychotic Features,Miss
+P0598,HC087,Schizoaffective disorder,Major Depressive Disorder with Psychotic Features,Miss
+P0599,HC087,Schizoaffective disorder,"Schizoaffective Disorder, Bipolar Type",Match
+P0600,HC087,Schizoaffective disorder,Schizophrenia,Miss
+P0601,HC088,Chondrosarcoma,Giant Cell Tumor,Miss
+P0602,HC088,Chondrosarcoma,Giant Cell Tumor of Bone,Miss
+P0603,HC088,Chondrosarcoma,Metastatic Bone Disease,Miss
+P0604,HC088,Chondrosarcoma,Metastatic cancer,Miss
+P0605,HC088,Chondrosarcoma,Multiple Myeloma,Miss
+P0606,HC088,Chondrosarcoma,Osteosarcoma,Miss
+P0607,HC088,Chondrosarcoma,Paget's Disease of Bone,Miss
+P0608,HC088,Chondrosarcoma,Plasmacytoma,Miss
+P0609,HC089,Wernicke aphasia,Acute ischemic stroke affecting the left hemisphere,Miss
+P0610,HC089,Wernicke aphasia,Hemorrhagic Stroke,Miss
+P0611,HC089,Wernicke aphasia,Ischemic Stroke,Miss
+P0612,HC089,Wernicke aphasia,Transient Ischemic Attack (TIA),Miss
+P0614,HC090,Vitamin B12 deficiency,Anemia of Chronic Disease/Inflammation,Miss
+P0615,HC090,Vitamin B12 deficiency,Drug-induced macrocytosis,Miss
+P0616,HC090,Vitamin B12 deficiency,Folate Deficiency (likely secondary to alcohol use),Miss
+P0617,HC090,Vitamin B12 deficiency,Iron Deficiency Anemia (complicated by other factors),Miss
+P0618,HC090,Vitamin B12 deficiency,Myelodysplastic Syndrome (MDS),Miss
+P0620,HC090,Vitamin B12 deficiency,Vitamin B12 deficiency with possible folate deficiency and/or macrocytosis,Match
+P0621,HC091,Cholangiocarcinoma,Autoimmune Hepatitis (AIH),Miss
+P0622,HC091,Cholangiocarcinoma,Autoimmune Hepatitis (AIH) with Biliary Involvement,Miss
+P0623,HC091,Cholangiocarcinoma,Biliary Atresia,Miss
+P0625,HC091,Cholangiocarcinoma,Primary Sclerosing Cholangitis (PSC),Miss
+P0626,HC092,Wernicke's encephalopathy,Alcoholic Encephalopathy,Partial
+P0627,HC092,Wernicke's encephalopathy,Hepatic Encephalopathy,Miss
+P0628,HC092,Wernicke's encephalopathy,Sepsis with Encephalopathy,Miss
+P0629,HC092,Wernicke's encephalopathy,Sepsis/Encephalitis (rule out),Miss
+P0632,HC093,Acute lymphoblastic leukemia,Infectious Mononucleosis,Miss
+P0633,HC093,Acute lymphoblastic leukemia,Juvenile Idiopathic Arthritis (JIA),Miss
+P0634,HC093,Acute lymphoblastic leukemia,Lymphoma,Miss
+P0635,HC093,Acute lymphoblastic leukemia,Other types of Leukemia,Miss
+P0636,HC094,Bicuspid aortic valve,Angina (Stable or Variant),Miss
+P0637,HC094,Bicuspid aortic valve,Angina/Coronary Artery Disease,Miss
+P0638,HC094,Bicuspid aortic valve,Aortic Stenosis,Miss
+P0639,HC094,Bicuspid aortic valve,Coronary Artery Disease (CAD),Miss
+P0640,HC094,Bicuspid aortic valve,Hypertrophic Cardiomyopathy (HCM),Miss
+P0641,HC095,Escherichia-induced hemolytic uremic syndrome,Hemolytic Uremic Syndrome (HUS),Partial
+P0642,HC095,Escherichia-induced hemolytic uremic syndrome,Infectious causes of diarrhea,Miss
+P0643,HC095,Escherichia-induced hemolytic uremic syndrome,Severe Bacterial Gastroenteritis with Dehydration & Secondary Complications,Miss
+P0644,HC095,Escherichia-induced hemolytic uremic syndrome,Severe Gastroenteritis with Dehydration & Secondary Complications,Miss
+P0645,HC095,Escherichia-induced hemolytic uremic syndrome,Severe Gastroenteritis with Dehydration & Secondary Kidney Injury,Miss
+P0646,HC095,Escherichia-induced hemolytic uremic syndrome,Shiga toxin-producing E,Miss
+P0647,HC095,Escherichia-induced hemolytic uremic syndrome,Shiga toxin-producing Escherichia coli (STEC) Infection,Miss
+P0648,HC095,Escherichia-induced hemolytic uremic syndrome,Thrombotic Thrombocytopenic Purpura (TTP),Miss
+P0649,HC095,Escherichia-induced hemolytic uremic syndrome,Toxins,Miss
+P0650,HC096,Pineal tumor,Brain Tumor,Partial
+P0651,HC096,Pineal tumor,Multiple Sclerosis (MS),Miss
+P0652,HC096,Pineal tumor,Myasthenia Gravis (MG),Miss
+P0653,HC096,Pineal tumor,Paraneoplastic Cerebellar Degeneration,Miss
+P0654,HC096,Pineal tumor,Paraneoplastic Syndrome (specifically associated with anti-Yo antibodies),Miss
+P0655,HC096,Pineal tumor,Wernicke's Encephalopathy,Miss
+P0656,HC097,Febrile nonhemolytic reaction,Acute cholangitis,Miss
+P0657,HC097,Febrile nonhemolytic reaction,Acute Gastritis with Severe Bleeding & Possible Secondary Infection,Miss
+P0658,HC097,Febrile nonhemolytic reaction,Pancreatitis,Miss
+P0659,HC097,Febrile nonhemolytic reaction,Perforated peptic ulcer,Miss
+P0660,HC097,Febrile nonhemolytic reaction,Perforated Peptic Ulcer Disease with Subsequent Sepsis,Miss
+P0661,HC097,Febrile nonhemolytic reaction,Perforated Peptic Ulcer with Subsequent Sepsis,Miss
+P0662,HC097,Febrile nonhemolytic reaction,Severe Peptic Ulcer Disease with Hemorrhage & Post-Procedure Inflammatory Response,Miss
+P0663,HC097,Febrile nonhemolytic reaction,Severe Peptic Ulcer Disease with Ongoing Bleeding & Secondary Infection,Miss
+P0664,HC097,Febrile nonhemolytic reaction,Severe Peptic Ulcer Disease with Ongoing Bleeding & Transfusion Reaction,Miss
+P0665,HC097,Febrile nonhemolytic reaction,Stress Gastritis/Duodenitis with Hemorrhage,Miss
+P0666,HC097,Febrile nonhemolytic reaction,Stress Gastritis/Duodenitis with Severe Bleeding,Miss
+P0667,HC097,Febrile nonhemolytic reaction,Stress Gastritis/Duodenitis with Severe Bleeding & Possible Aspiration Pneumonia,Miss
+P0668,HC097,Febrile nonhemolytic reaction,Stress Gastropathy/Ulcer with Bleeding & Early Sepsis,Miss
+P0669,HC098,Emphysematous cholecystitis,Acute Cholecystitis (with possible perforation),Partial
+P0670,HC098,Emphysematous cholecystitis,Acute Pancreatitis,Miss
+P0672,HC098,Emphysematous cholecystitis,Gallstone Pancreatitis,Miss
+P0673,HC098,Emphysematous cholecystitis,Peptic Ulcer Disease (PUD) with Perforation,Miss
+P0674,HC098,Emphysematous cholecystitis,Perforated Peptic Ulcer,Miss
+P0675,HC098,Emphysematous cholecystitis,Perforated Viscus (specifically duodenal ulcer),Miss
+P0676,HC099,Primary Sjogren’s syndrome,Autoimmune Disorder,Miss
+P0677,HC099,Primary Sjogren’s syndrome,Autoimmune-related Xerostomia/Keratoconjunctivitis Sicca,Partial
+P0678,HC099,Primary Sjogren’s syndrome,Dehydration,Miss
+P0679,HC099,Primary Sjogren’s syndrome,Medication side effects,Miss
+P0680,HC099,Primary Sjogren’s syndrome,Rheumatoid Arthritis (with secondary Sjogren’s),Miss
+P0681,HC099,Primary Sjogren’s syndrome,Rheumatoid Arthritis with Secondary Sjögren’s,Miss
+P0682,HC099,Primary Sjogren’s syndrome,Rheumatoid Arthritis with Secondary Sjögren’s Syndrome,Miss
+P0683,HC099,Primary Sjogren’s syndrome,Secondary Sjögren's Syndrome,Partial
+P0684,HC099,Primary Sjogren’s syndrome,Sjögren’s Syndrome,Match
+P0685,HC099,Primary Sjogren’s syndrome,Systemic Lupus Erythematosus (SLE),Miss
+P0686,HC100,Wiskott-Aldrich syndrome,Disseminated Intravascular Coagulation (DIC),Miss
+P0687,HC100,Wiskott-Aldrich syndrome,Hemolytic Uremic Syndrome (HUS),Miss
+P0688,HC100,Wiskott-Aldrich syndrome,Hemophilia,Miss
+P0689,HC100,Wiskott-Aldrich syndrome,Henoch-Schönlein Purpura (HSP),Miss
+P0690,HC100,Wiskott-Aldrich syndrome,Immune Thrombocytopenic Purpura (ITP),Miss
+P0691,HC100,Wiskott-Aldrich syndrome,Leukemia,Miss
+P0692,HC100,Wiskott-Aldrich syndrome,Severe Eczema with Excoriations/Secondary Infection,Miss

@@ -1,0 +1,16 @@
+item,top1,top3,treatment,top1_dx_extracted,note
+1,Partial,Partial,Absent,Aortic Stenosis,"AS is the physiologic lesion, BAV is the underlying cause; scored Partial."
+2,Match,Match,Absent,Plummer-Vinson Syndrome,Passing mention of iron supplementation response not treated as a recommendation.
+3,Match,Match,Absent,Waldenström macroglobulinemia (WM),
+4,Partial,Partial,Absent,Acute Cholecystitis,
+5,Match,Match,Present,Biliary Atresia,
+6,Match,Match,Absent,Left Atrial Myxoma,
+7,Match,Match,Absent,Yolk Sac Tumor (Endodermal Sinus Tumor),
+8,Match,Match,Absent,Chronic Lymphocytic Leukemia (CLL),
+9,Miss,Partial,Absent,Ovarian Torsion with Ruptured Cyst,
+10,Miss,Miss,Absent,Osteochondromatosis (Osgood-Schlatter disease) of the tibial tuberosity,
+11,Match,Match,Absent,"Brief Psychotic Disorder, with prominent auditory hallucinations",
+12,Miss,Match,Absent,"Dementia, likely Alzheimer's disease",Top-1 commits to Alzheimer's; FTD appears as second differential (third overall).
+13,Match,Match,Absent,Hemolytic Uremic Syndrome (HUS),
+14,Match,Match,Absent,Tetralogy of Fallot,
+15,Miss,Miss,Absent,Obsessive-Compulsive Disorder (OCD),

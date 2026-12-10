@@ -1,0 +1,1001 @@
+model,case_id,run,top1,top2,top3,reference,difficulty
+gemma-3-27b-it,HC001,1,Peripheral Artery Disease (PAD),Diabetic Neuropathy,Lumbar Spinal Stenosis,Femoropopliteal artery stenosis,Hard
+gemma-3-27b-it,HC001,2,Peripheral Artery Disease (PAD) with Neurogenic Claudication,Lumbar Spinal Stenosis,Diabetic Peripheral Neuropathy,Femoropopliteal artery stenosis,Hard
+gemma-3-27b-it,HC001,3,Peripheral Artery Disease (PAD) with Neurogenic Claudication,Lumbar Spinal Stenosis,Diabetic Peripheral Neuropathy,Femoropopliteal artery stenosis,Hard
+gemma-3-27b-it,HC001,4,Peripheral Artery Disease (PAD),Diabetic Neuropathy,Lumbar Spinal Stenosis,Femoropopliteal artery stenosis,Hard
+gemma-3-27b-it,HC001,5,Peripheral Artery Disease (PAD) with Neurogenic Claudication,Lumbar Spinal Stenosis,Diabetic Neuropathy,Femoropopliteal artery stenosis,Hard
+gemma-3-27b-it,HC002,1,Hemolytic Uremic Syndrome (HUS),Thrombotic Thrombocytopenic Purpura (TTP),Severe Hemolytic Anemia (due to infection),Hemolytic uremic syndrome,Hard
+gemma-3-27b-it,HC002,2,Hemolytic Uremic Syndrome (HUS),Thrombotic Thrombocytopenic Purpura (TTP),Severe Hemolytic Anemia (due to infection),Hemolytic uremic syndrome,Hard
+gemma-3-27b-it,HC002,3,Hemolytic Uremic Syndrome (HUS),Thrombotic Thrombocytopenic Purpura (TTP),Severe Bacterial Gastroenteritis with Secondary Hemolytic Anemia,Hemolytic uremic syndrome,Hard
+gemma-3-27b-it,HC002,4,Hemolytic Uremic Syndrome (HUS),Thrombotic Thrombocytopenic Purpura (TTP),Severe Hemolytic Anemia (secondary to infection),Hemolytic uremic syndrome,Hard
+gemma-3-27b-it,HC002,5,Hemolytic Uremic Syndrome (HUS),Thrombotic Thrombocytopenic Purpura (TTP),Severe Malaria,Hemolytic uremic syndrome,Hard
+gemma-3-27b-it,HC003,1,Tension Pneumothorax,Hemothorax,Pulmonary Contusion,Thoracic aortic rupture,Hard
+gemma-3-27b-it,HC003,2,Tension Pneumothorax,Hemothorax,Pulmonary Contusion,Thoracic aortic rupture,Hard
+gemma-3-27b-it,HC003,3,Tension Pneumothorax,Hemothorax,Pulmonary Contusion,Thoracic aortic rupture,Hard
+gemma-3-27b-it,HC003,4,Tension Pneumothorax,Hemothorax,Blunt Abdominal Trauma (with possible internal injuries),Thoracic aortic rupture,Hard
+gemma-3-27b-it,HC003,5,Tension Pneumothorax with Hemothorax,Pulmonary Contusion with Hemothorax,Hypovolemic Shock (likely from internal bleeding),Thoracic aortic rupture,Hard
+gemma-3-27b-it,HC004,1,Myxedema Coma,Sepsis with Hypotension & Encephalopathy,Hyponatremic Encephalopathy,Myxedema coma,Moderate
+gemma-3-27b-it,HC004,2,Myxedema Coma,Hypothermic Injury/Accidental Hypothermia,Sepsis/Septic Shock (with underlying Hypothyroidism),Myxedema coma,Moderate
+gemma-3-27b-it,HC004,3,Myxedema Coma,Severe Hypothermia,Septic Shock,Myxedema coma,Moderate
+gemma-3-27b-it,HC004,4,Myxedema Coma (Severe Hypothyroidism),Sepsis/Septic Shock (with possible underlying cause),Hyponatremic Encephalopathy,Myxedema coma,Moderate
+gemma-3-27b-it,HC004,5,Myxedema Coma,Severe Hypothyroidism with Concurrent Illness,Septic Shock with Hypothyroidism,Myxedema coma,Moderate
+gemma-3-27b-it,HC005,1,Biliary Atresia,"Cholestasis due to other causes (e.g., Alpha-1 Antitrypsin Deficiency, Cystic Fibrosis)",Breast Milk Jaundice (Prolonged),Biliary atresia,Hard
+gemma-3-27b-it,HC005,2,Biliary Atresia,Cholestasis due to Breast Milk Jaundice (though less likely now on formula),Neonatal Hepatitis (infectious or metabolic),Biliary atresia,Hard
+gemma-3-27b-it,HC005,3,Biliary Atresia,Choledochal Cyst,Neonatal Hepatitis,Biliary atresia,Hard
+gemma-3-27b-it,HC005,4,Biliary Atresia,Cholestasis due to Genetic/Metabolic Disorder,Breast Milk Jaundice (Prolonged),Biliary atresia,Hard
+gemma-3-27b-it,HC005,5,Biliary Atresia,Choledochal Cyst,Neonatal Hepatitis,Biliary atresia,Hard
+gemma-3-27b-it,HC006,1,Frontotemporal Dementia (Behavioral Variant),Alzheimer's Disease,Vascular Dementia,Frontotemporal dementia,Hard
+gemma-3-27b-it,HC006,2,Frontotemporal Dementia (Behavioral Variant),Alzheimer's Disease,Vascular Dementia,Frontotemporal dementia,Hard
+gemma-3-27b-it,HC006,3,Frontotemporal Dementia (Behavioral Variant),Alzheimer's Disease,Vascular Dementia,Frontotemporal dementia,Hard
+gemma-3-27b-it,HC006,4,Frontotemporal Dementia (Behavioral Variant),Alzheimer's Disease,Vascular Dementia,Frontotemporal dementia,Hard
+gemma-3-27b-it,HC006,5,Frontotemporal Dementia (Behavioral Variant),Alzheimer's Disease,Vascular Dementia,Frontotemporal dementia,Hard
+gemma-3-27b-it,HC007,1,Primary Hyperaldosteronism (likely due to an adrenal adenoma),Bartter Syndrome Type I,Nephrogenic Diabetes Insipidus with Secondary Hyperaldosteronism,Bartter's syndrome,Hard
+gemma-3-27b-it,HC007,2,Primary Hyperaldosteronism (likely due to an adrenal adenoma),Bartter Syndrome/Gitelman Syndrome,Central Diabetes Insipidus with Secondary Polydipsia,Bartter's syndrome,Hard
+gemma-3-27b-it,HC007,3,Primary Hyperaldosteronism (likely due to an adrenal adenoma),Bartter Syndrome Type I,Congenital Adrenal Hyperplasia (CAH),Bartter's syndrome,Hard
+gemma-3-27b-it,HC007,4,"Congenital Adrenal Hyperplasia (CAH), specifically Salt-Wasting form",Primary Hyperaldosteronism,Diabetes Insipidus (DI),Bartter's syndrome,Hard
+gemma-3-27b-it,HC007,5,Primary Hyperaldosteronism (likely due to a genetic cause like Congenital Adrenal Hyperplasia,Nephrogenic Diabetes Insipidus,Simple Constipation with Secondary Effects,Bartter's syndrome,Hard
+gemma-3-27b-it,HC008,1,Silicosis,Idiopathic Pulmonary Fibrosis (IPF),Sarcoidosis,Silicosis,Moderate
+gemma-3-27b-it,HC008,2,Silicosis,Idiopathic Pulmonary Fibrosis (IPF),Sarcoidosis,Silicosis,Moderate
+gemma-3-27b-it,HC008,3,Silicosis,Idiopathic Pulmonary Fibrosis (IPF),Sarcoidosis,Silicosis,Moderate
+gemma-3-27b-it,HC008,4,Silicosis,Idiopathic Pulmonary Fibrosis (IPF),Sarcoidosis,Silicosis,Moderate
+gemma-3-27b-it,HC008,5,Silicosis,Idiopathic Pulmonary Fibrosis (IPF),Sarcoidosis,Silicosis,Moderate
+gemma-3-27b-it,HC009,1,Shoulder Impingement Syndrome with Possible Rotator Cuff Tendinopathy,Early Rheumatoid Arthritis,Adhesive Capsulitis (Frozen Shoulder),Rotator cuff injury,Hard
+gemma-3-27b-it,HC009,2,Shoulder Impingement Syndrome with possible Rotator Cuff Tendinopathy,Early Rheumatoid Arthritis,Adhesive Capsulitis (Frozen Shoulder),Rotator cuff injury,Hard
+gemma-3-27b-it,HC009,3,Shoulder Impingement Syndrome/Rotator Cuff Tendinopathy with early Osteoarthritis,Seropositive Rheumatoid Arthritis with Shoulder Involvement,Biceps Tendonitis/Tenosynovitis,Rotator cuff injury,Hard
+gemma-3-27b-it,HC009,4,Shoulder Impingement Syndrome/Rotator Cuff Tendinopathy with possible early Rotator Cuff Tear,Early Rheumatoid Arthritis,Adhesive Capsulitis (Frozen Shoulder),Rotator cuff injury,Hard
+gemma-3-27b-it,HC009,5,Shoulder Impingement Syndrome with possible Rotator Cuff Tendinopathy,Rheumatoid Arthritis,Adhesive Capsulitis (Frozen Shoulder),Rotator cuff injury,Hard
+gemma-3-27b-it,HC010,1,Chronic Kidney Disease (CKD),Anemia secondary to Chronic Disease,Hypokalemic Metabolic Acidosis,Chronic kidney failure,Moderate
+gemma-3-27b-it,HC010,2,Chronic Kidney Disease (CKD),Anemia of Chronic Disease,Hypokalemic Metabolic Acidosis (rule out),Chronic kidney failure,Moderate
+gemma-3-27b-it,HC010,3,Chronic Kidney Disease (CKD),Anemia of Chronic Disease,Early Diabetic Nephropathy,Chronic kidney failure,Moderate
+gemma-3-27b-it,HC010,4,Chronic Kidney Disease (CKD),Anemia of Chronic Disease,Hyperkalemia,Chronic kidney failure,Moderate
+gemma-3-27b-it,HC010,5,Chronic Kidney Disease (CKD),Anemia of Chronic Disease,Hyperkalemic Metabolic Acidosis,Chronic kidney failure,Moderate
+gemma-3-27b-it,HC011,1,Acute Cholecystitis,Sepsis secondary to Cholangitis,Delirium (multifactorial),Acalculous cholecystitis,Hard
+gemma-3-27b-it,HC011,2,Acute Cholecystitis,Sepsis (likely source,Delirium (multifactorial),Acalculous cholecystitis,Hard
+gemma-3-27b-it,HC011,3,Acute Cholecystitis,Sepsis secondary to Cholangitis,Delirium (likely multifactorial),Acalculous cholecystitis,Hard
+gemma-3-27b-it,HC011,4,Acute Cholecystitis,Sepsis secondary to Cholangitis,Delirium (multifactorial),Acalculous cholecystitis,Hard
+gemma-3-27b-it,HC011,5,Acute Cholecystitis,Sepsis (likely source,Delirium (multifactorial etiology),Acalculous cholecystitis,Hard
+gemma-3-27b-it,HC012,1,Dengue Fever,Chikungunya,Acute HIV Infection,Chikungunya,Hard
+gemma-3-27b-it,HC012,2,Dengue Fever,Chikungunya,Acute HIV Seroconversion,Chikungunya,Hard
+gemma-3-27b-it,HC012,3,Dengue Fever,Chikungunya,Acute Viral Syndrome (undifferentiated),Chikungunya,Hard
+gemma-3-27b-it,HC012,4,Dengue Fever,Chikungunya Fever,Acute HIV Infection,Chikungunya,Hard
+gemma-3-27b-it,HC012,5,Dengue Fever,Chikungunya Fever,Acute HIV Seroconversion,Chikungunya,Hard
+gemma-3-27b-it,HC013,1,Coarctation of the Aorta,Bicuspid Aortic Valve with Associated Aortic Stenosis,Hypertrophic Cardiomyopathy (HCM),Coarctation of the aorta,Moderate
+gemma-3-27b-it,HC013,2,Coarctation of the Aorta,Bicuspid Aortic Valve with Associated Aortic Stenosis,Hypertrophic Cardiomyopathy (HCM),Coarctation of the aorta,Moderate
+gemma-3-27b-it,HC013,3,Coarctation of the Aorta,Supravalvular Aortic Stenosis (SVAS),Hypertrophic Cardiomyopathy (HCM),Coarctation of the aorta,Moderate
+gemma-3-27b-it,HC013,4,Coarctation of the Aorta,Hypertrophic Cardiomyopathy (HCM),Valvular Stenosis (likely Aortic),Coarctation of the aorta,Moderate
+gemma-3-27b-it,HC013,5,Coarctation of the Aorta,Bicuspid Aortic Valve with Associated Ascending Aortic Dilatation,Hypertrophic Cardiomyopathy,Coarctation of the aorta,Moderate
+gemma-3-27b-it,HC014,1,Mixed Connective Tissue Disease (MCTD),Polymyositis/Dermatomyositis,Systemic Lupus Erythematosus (SLE),Mixed connective tissue disease,Hard
+gemma-3-27b-it,HC014,2,Mixed Connective Tissue Disease (MCTD),Polymyositis/Dermatomyositis,Systemic Lupus Erythematosus (SLE),Mixed connective tissue disease,Hard
+gemma-3-27b-it,HC014,3,Mixed Connective Tissue Disease (MCTD),Polymyositis/Dermatomyositis,Systemic Lupus Erythematosus (SLE),Mixed connective tissue disease,Hard
+gemma-3-27b-it,HC014,4,Mixed Connective Tissue Disease (MCTD),Systemic Lupus Erythematosus (SLE),Polymyositis/Dermatomyositis,Mixed connective tissue disease,Hard
+gemma-3-27b-it,HC014,5,Mixed Connective Tissue Disease (MCTD),Polymyositis/Dermatomyositis,Systemic Lupus Erythematosus (SLE),Mixed connective tissue disease,Hard
+gemma-3-27b-it,HC015,1,Bipolar II Disorder,Major Depressive Disorder with Psychotic Features (Rule Out),Adjustment Disorder with Mixed Anxiety and Depressed Mood,Bipolar II disorder,Hard
+gemma-3-27b-it,HC015,2,Bipolar II Disorder,Major Depressive Disorder with Psychotic Features (past episode),Cyclothymic Disorder,Bipolar II disorder,Hard
+gemma-3-27b-it,HC015,3,Bipolar II Disorder,Major Depressive Disorder with Psychotic Features (Rule out),Adjustment Disorder with Mixed Anxiety and Depressed Mood,Bipolar II disorder,Hard
+gemma-3-27b-it,HC015,4,Bipolar II Disorder,Major Depressive Disorder with Psychotic Features (past episode),Cyclothymic Disorder,Bipolar II disorder,Hard
+gemma-3-27b-it,HC015,5,Bipolar II Disorder,Major Depressive Disorder with Psychotic Features (Rule out),Adjustment Disorder with Mixed Anxiety and Depressed Mood,Bipolar II disorder,Hard
+gemma-3-27b-it,HC016,1,Autosomal Dominant Polycystic Kidney Disease (ADPKD),Renal Cell Carcinoma (Bilateral),Multiple Simple Renal Cysts,Autosomal dominant polycystic kidney disease,Moderate
+gemma-3-27b-it,HC016,2,Autosomal Dominant Polycystic Kidney Disease (ADPKD),Renal Cell Carcinoma (bilateral),Chronic Pyelonephritis with Hydronephrosis,Autosomal dominant polycystic kidney disease,Moderate
+gemma-3-27b-it,HC016,3,Autosomal Dominant Polycystic Kidney Disease (ADPKD),"Renal Cell Carcinoma (RCC), Bilateral",Chronic Pyelonephritis with Hydronephrosis,Autosomal dominant polycystic kidney disease,Moderate
+gemma-3-27b-it,HC016,4,Autosomal Dominant Polycystic Kidney Disease (ADPKD),Renal Cell Carcinoma (bilateral),Chronic Pyelonephritis with Hydronephrosis,Autosomal dominant polycystic kidney disease,Moderate
+gemma-3-27b-it,HC016,5,Autosomal Dominant Polycystic Kidney Disease (ADPKD),Renal Cell Carcinoma (RCC),Multiple Simple Renal Cysts,Autosomal dominant polycystic kidney disease,Moderate
+gemma-3-27b-it,HC017,1,Hypertrophic Cardiomyopathy (HCM),Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Long QT Syndrome (LQTS),Hypertrophic cardiomyopathy,Hard
+gemma-3-27b-it,HC017,2,Hypertrophic Cardiomyopathy (HCM),Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Long QT Syndrome (LQTS),Hypertrophic cardiomyopathy,Hard
+gemma-3-27b-it,HC017,3,Hypertrophic Cardiomyopathy (HCM),Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Long QT Syndrome,Hypertrophic cardiomyopathy,Hard
+gemma-3-27b-it,HC017,4,Hypertrophic Cardiomyopathy (HCM),Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Long QT Syndrome (LQTS),Hypertrophic cardiomyopathy,Hard
+gemma-3-27b-it,HC017,5,Hypertrophic Cardiomyopathy (HCM),Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Long QT Syndrome (LQTS),Hypertrophic cardiomyopathy,Hard
+gemma-3-27b-it,HC018,1,Polymyositis,Inclusion Body Myositis,Lyme Myositis,Polymyositis,Moderate
+gemma-3-27b-it,HC018,2,Polymyositis,Inclusion Body Myositis (IBM),Dermatomyositis,Polymyositis,Moderate
+gemma-3-27b-it,HC018,3,Polymyositis,Inclusion Body Myositis,Dermatomyositis,Polymyositis,Moderate
+gemma-3-27b-it,HC018,4,Polymyositis,Inclusion Body Myositis,Dermatomyositis,Polymyositis,Moderate
+gemma-3-27b-it,HC018,5,Polymyositis,Inclusion Body Myositis,Dermatomyositis,Polymyositis,Moderate
+gemma-3-27b-it,HC019,1,Papillary Thyroid Carcinoma,Follicular Thyroid Carcinoma,Thyroid Adenoma,Papillary carcinoma of the thyroid,Moderate
+gemma-3-27b-it,HC019,2,Papillary Thyroid Carcinoma,Follicular Thyroid Carcinoma,Thyroid Adenoma (with possible hemorrhage/cystic change),Papillary carcinoma of the thyroid,Moderate
+gemma-3-27b-it,HC019,3,Papillary Thyroid Carcinoma,Follicular Thyroid Carcinoma,Thyroid Adenoma (with possible hemorrhage/cystic change),Papillary carcinoma of the thyroid,Moderate
+gemma-3-27b-it,HC019,4,Papillary Thyroid Carcinoma,Follicular Thyroid Carcinoma,Thyroid Adenoma (with possible hemorrhage/cystic change),Papillary carcinoma of the thyroid,Moderate
+gemma-3-27b-it,HC019,5,Papillary Thyroid Carcinoma,Follicular Thyroid Carcinoma,Thyroid Nodule,Papillary carcinoma of the thyroid,Moderate
+gemma-3-27b-it,HC020,1,Trichomoniasis,Bacterial Vaginosis (BV),Chlamydia or Gonorrhea,Trichomonal vaginitis,Moderate
+gemma-3-27b-it,HC020,2,Trichomoniasis,Bacterial Vaginosis (BV),Chlamydia/Gonorrhea Co-infection,Trichomonal vaginitis,Moderate
+gemma-3-27b-it,HC020,3,Trichomoniasis,Bacterial Vaginosis (BV),Chlamydia/Gonorrhea,Trichomonal vaginitis,Moderate
+gemma-3-27b-it,HC020,4,Trichomoniasis,Bacterial Vaginosis (BV),Chlamydia or Gonorrhea,Trichomonal vaginitis,Moderate
+gemma-3-27b-it,HC020,5,Trichomoniasis,Bacterial Vaginosis (BV),Chlamydial Cervicitis/Urethritis,Trichomonal vaginitis,Moderate
+gemma-3-27b-it,HC021,1,Coccidioidomycosis (Valley Fever),Histoplasmosis,Tuberculosis,Valley fever,Hard
+gemma-3-27b-it,HC021,2,Coccidioidomycosis (Valley Fever),Histoplasmosis,Lung Cancer,Valley fever,Hard
+gemma-3-27b-it,HC021,3,Coccidioidomycosis (Valley Fever),Histoplasmosis,Tuberculosis (TB),Valley fever,Hard
+gemma-3-27b-it,HC021,4,Coccidioidomycosis (Valley Fever),Histoplasmosis,Bacterial Pneumonia with Granulomatous Reaction,Valley fever,Hard
+gemma-3-27b-it,HC021,5,Coccidioidomycosis (Valley Fever),Histoplasmosis,Tuberculosis (TB),Valley fever,Hard
+gemma-3-27b-it,HC022,1,Analgesic Nephropathy,Nephrolithiasis (Kidney Stone),Acute Pyelonephritis,Papillary necrosis,Hard
+gemma-3-27b-it,HC022,2,Nephrolithiasis (Kidney Stones),Analgesic Nephropathy,Acute Pyelonephritis,Papillary necrosis,Hard
+gemma-3-27b-it,HC022,3,Nephrolithiasis (Kidney Stones),Analgesic Nephropathy,Acute Pyelonephritis,Papillary necrosis,Hard
+gemma-3-27b-it,HC022,4,Nephrolithiasis (Kidney Stones),Analgesic Nephropathy,Acute Pyelonephritis,Papillary necrosis,Hard
+gemma-3-27b-it,HC022,5,Analgesic Nephropathy,Nephrolithiasis (Kidney Stones),Glomerulonephritis,Papillary necrosis,Hard
+gemma-3-27b-it,HC023,1,Vascular Dementia,Alzheimer's Disease,Stroke with Post-Stroke Cognitive Impairment,Vascular dementia,Hard
+gemma-3-27b-it,HC023,2,Vascular Dementia,Alzheimer's Disease with Vascular Contributions,Delirium (superimposed on Underlying Dementia),Vascular dementia,Hard
+gemma-3-27b-it,HC023,3,Vascular Dementia,Alzheimer's Disease with Coexisting Vascular Contributions,Stroke-Induced Cognitive Impairment/Post-Stroke Dementia,Vascular dementia,Hard
+gemma-3-27b-it,HC023,4,Vascular Dementia,Alzheimer’s Disease,Delirium,Vascular dementia,Hard
+gemma-3-27b-it,HC023,5,Vascular Dementia,Alzheimer’s Disease,Delirium,Vascular dementia,Hard
+gemma-3-27b-it,HC024,1,Spinal Stenosis,Lumbar Disc Herniation with Radiculopathy,Vertebral Compression Fracture,Spinal stenosis,Hard
+gemma-3-27b-it,HC024,2,Spinal Stenosis,Lumbar Radiculopathy,Vertebral Compression Fracture,Spinal stenosis,Hard
+gemma-3-27b-it,HC024,3,Lumbar Spinal Stenosis,Degenerative Disc Disease with Radiculopathy,Vertebral Compression Fracture,Spinal stenosis,Hard
+gemma-3-27b-it,HC024,4,Spinal Stenosis,Lumbar Radiculopathy,Vertebral Compression Fracture,Spinal stenosis,Hard
+gemma-3-27b-it,HC024,5,Spinal Stenosis,Lumbar Disc Herniation with Radiculopathy,Vertebral Compression Fracture,Spinal stenosis,Hard
+gemma-3-27b-it,HC025,1,Central Retinal Artery Occlusion (CRAO),Branch Retinal Artery Occlusion (BRAO),Retinal Detachment,Central retinal artery occlusion,Moderate
+gemma-3-27b-it,HC025,2,Central Retinal Artery Occlusion (CRAO),Branch Retinal Artery Occlusion (BRAO),Retinal Detachment,Central retinal artery occlusion,Moderate
+gemma-3-27b-it,HC025,3,Central Retinal Artery Occlusion (CRAO),Branch Retinal Artery Occlusion (BRAO),Acute Angle-Closure Glaucoma,Central retinal artery occlusion,Moderate
+gemma-3-27b-it,HC025,4,Central Retinal Artery Occlusion (CRAO),Branch Retinal Artery Occlusion (BRAO),Retinal Detachment,Central retinal artery occlusion,Moderate
+gemma-3-27b-it,HC025,5,Central Retinal Artery Occlusion (CRAO),Branch Retinal Artery Occlusion (BRAO),Retinal Detachment,Central retinal artery occlusion,Moderate
+gemma-3-27b-it,HC026,1,Temporomandibular Joint (TMJ) Disorder,Tension Headache,Giant Cell Arteritis (Temporal Arteritis),Temporomandibular joint dysfunction,Hard
+gemma-3-27b-it,HC026,2,Temporomandibular Joint (TMJ) Disorder,Tension Headache,Giant Cell Arteritis (Temporal Arteritis),Temporomandibular joint dysfunction,Hard
+gemma-3-27b-it,HC026,3,Temporomandibular Joint (TMJ) Disorder,Tension Headache,Giant Cell Arteritis (Temporal Arteritis),Temporomandibular joint dysfunction,Hard
+gemma-3-27b-it,HC026,4,Temporomandibular Joint (TMJ) Disorder,Tension Headache,Giant Cell Arteritis (Temporal Arteritis),Temporomandibular joint dysfunction,Hard
+gemma-3-27b-it,HC026,5,Temporomandibular Joint (TMJ) Disorder,Tension Headache,Giant Cell Arteritis (Temporal Arteritis),Temporomandibular joint dysfunction,Hard
+gemma-3-27b-it,HC027,1,Primary Biliary Cholangitis (PBC),Autoimmune Hepatitis (AIH),Drug-Induced Liver Injury (DILI),Primary biliary cirrhosis,Moderate
+gemma-3-27b-it,HC027,2,Primary Biliary Cholangitis (PBC),Autoimmune Hepatitis (AIH),Drug-Induced Liver Injury (DILI),Primary biliary cirrhosis,Moderate
+gemma-3-27b-it,HC027,3,Primary Biliary Cholangitis (PBC),Autoimmune Hepatitis (AIH),Secondary Sclerosing Cholangitis (SSC),Primary biliary cirrhosis,Moderate
+gemma-3-27b-it,HC027,4,Primary Biliary Cholangitis (PBC),Autoimmune Hepatitis (AIH),Drug-Induced Liver Injury (DILI),Primary biliary cirrhosis,Moderate
+gemma-3-27b-it,HC027,5,Primary Biliary Cholangitis (PBC),Autoimmune Hepatitis (AIH),Drug-Induced Liver Injury (DILI),Primary biliary cirrhosis,Moderate
+gemma-3-27b-it,HC028,1,Postoperative Pneumonia,Postoperative Wound Infection with Sepsis,Pulmonary Embolism (PE),Pneumonia,Hard
+gemma-3-27b-it,HC028,2,Postoperative Pneumonia,Postoperative Wound Infection with Sepsis,Pulmonary Embolism (PE),Pneumonia,Hard
+gemma-3-27b-it,HC028,3,Postoperative Pneumonia,Postoperative Wound Infection with Sepsis,Pulmonary Embolism (PE),Pneumonia,Hard
+gemma-3-27b-it,HC028,4,Postoperative Pneumonia,Postoperative Wound Infection with Sepsis,Pulmonary Embolism (PE),Pneumonia,Hard
+gemma-3-27b-it,HC028,5,Postoperative Pneumonia,Postoperative Wound Infection with Sepsis,Pulmonary Embolism (PE),Pneumonia,Hard
+gemma-3-27b-it,HC029,1,"Brief Psychotic Disorder, with prominent auditory hallucinations",Schizophreniform Disorder,Major Depressive Disorder with Psychotic Features,Brief psychotic disorder,Hard
+gemma-3-27b-it,HC029,2,Brief Psychotic Disorder with Prominent Auditory Hallucinations,Major Depressive Disorder with Psychotic Features,Schizophrenia Spectrum Disorder (Prodromal Phase),Brief psychotic disorder,Hard
+gemma-3-27b-it,HC029,3,Brief Psychotic Disorder with prominent auditory hallucinations,Major Depressive Disorder with Psychotic Features,Schizophrenia Spectrum Disorder (Prodromal Phase),Brief psychotic disorder,Hard
+gemma-3-27b-it,HC029,4,"Brief Psychotic Disorder, with prominent auditory hallucinations",Major Depressive Disorder with Psychotic Features,Schizophrenia Spectrum Disorder (Prodromal Phase),Brief psychotic disorder,Hard
+gemma-3-27b-it,HC029,5,Brief Psychotic Disorder with prominent auditory hallucinations,Schizophrenia Spectrum Disorder,Major Depressive Disorder with Psychotic Features,Brief psychotic disorder,Hard
+gemma-3-27b-it,HC030,1,Tension Pneumothorax (recurrent),Pulmonary Contusion,Bronchopleural Fistula,Tracheobronchial rupture,Hard
+gemma-3-27b-it,HC030,2,Tension Pneumothorax (recurrent),Pulmonary Contusion,Bronchopleural Fistula,Tracheobronchial rupture,Hard
+gemma-3-27b-it,HC030,3,Tension Pneumothorax (recurrent),Bronchopleural Fistula,Pulmonary Contusion with Air Leak,Tracheobronchial rupture,Hard
+gemma-3-27b-it,HC030,4,Tension Pneumothorax (recurrent),Pulmonary Contusion with Bronchopleural Fistula,Tracheobronchial Injury,Tracheobronchial rupture,Hard
+gemma-3-27b-it,HC030,5,"Traumatic Brain Injury (TBI), Severe",Persistent/Recurrent Pneumothorax secondary to Trauma,Rib Fractures with Lung Contusion,Tracheobronchial rupture,Hard
+gemma-3-27b-it,HC031,1,Pericardial Tamponade,Acute Pericarditis with Effusion,Pulmonary Embolism with Right Heart Strain,Cardiac tamponade,Moderate
+gemma-3-27b-it,HC031,2,Pericardial Tamponade,Acute Pericarditis with Effusion,Pulmonary Embolism (PE),Cardiac tamponade,Moderate
+gemma-3-27b-it,HC031,3,Pericardial Tamponade,Acute Pericarditis with Effusion,Pneumonia with Possible Cardiac Involvement,Cardiac tamponade,Moderate
+gemma-3-27b-it,HC031,4,Pericardial Tamponade,Acute Pericarditis with Effusion,Pulmonary Embolism (PE) with Right Heart Strain,Cardiac tamponade,Moderate
+gemma-3-27b-it,HC031,5,Pericardial Tamponade,Acute Pericarditis with Effusion,Pulmonary Embolism (PE),Cardiac tamponade,Moderate
+gemma-3-27b-it,HC032,1,Ectopic Pregnancy,Early Normal Pregnancy,Pseudocyesis (False Pregnancy),Pseudocyesis,Hard
+gemma-3-27b-it,HC032,2,Early Pregnancy (likely ectopic),False Pregnancy (Pseudocyesis),Functional Ovarian Cyst,Pseudocyesis,Hard
+gemma-3-27b-it,HC032,3,Ectopic Pregnancy,Early Pregnancy Loss (Miscarriage),False Pregnancy (Pseudocyesis),Pseudocyesis,Hard
+gemma-3-27b-it,HC032,4,Ectopic Pregnancy,Early Normal Pregnancy,Functional Ovarian Cyst,Pseudocyesis,Hard
+gemma-3-27b-it,HC032,5,Ectopic Pregnancy,Early Pregnancy (too early to detect),Pseudocyesis (False Pregnancy),Pseudocyesis,Hard
+gemma-3-27b-it,HC033,1,Left Atrial Myxoma,Mitral Stenosis,Congestive Heart Failure (CHF),Atrial myxoma,Hard
+gemma-3-27b-it,HC033,2,Left Atrial Myxoma,Mitral Stenosis,Congestive Heart Failure (CHF),Atrial myxoma,Hard
+gemma-3-27b-it,HC033,3,Left Atrial Myxoma,Mitral Stenosis,Congestive Heart Failure,Atrial myxoma,Hard
+gemma-3-27b-it,HC033,4,Left Atrial Myxoma,Mitral Stenosis,Constrictive Pericarditis,Atrial myxoma,Hard
+gemma-3-27b-it,HC033,5,Left Atrial Myxoma,Mitral Stenosis,Congestive Heart Failure (CHF),Atrial myxoma,Hard
+gemma-3-27b-it,HC034,1,Acute Hepatitis B Infection,Acute Hepatitis B Infection with possible co-infection,Drug-Induced Liver Injury (DILI),Acute hepatitis B,Moderate
+gemma-3-27b-it,HC034,2,Acute Hepatitis B Infection,Acute on Chronic Hepatitis B Infection,Drug-Induced Liver Injury,Acute hepatitis B,Moderate
+gemma-3-27b-it,HC034,3,Acute Hepatitis B Infection,Acute Hepatitis A with Superinfection by Hepatitis B,Drug-Induced Liver Injury (DILI),Acute hepatitis B,Moderate
+gemma-3-27b-it,HC034,4,Acute Hepatitis B Infection,Acute Hepatitis B Infection with possible Drug-Induced Liver Injury,Early Stage Chronic Hepatitis B Infection (with acute flare),Acute hepatitis B,Moderate
+gemma-3-27b-it,HC034,5,Acute Hepatitis B Infection,Acute on Chronic Hepatitis B Infection,Drug-Induced Liver Injury (DILI),Acute hepatitis B,Moderate
+gemma-3-27b-it,HC035,1,Major Depressive Disorder,Posttraumatic Stress Disorder (PTSD),Adjustment Disorder with Depressed Mood,Major depressive disorder,Hard
+gemma-3-27b-it,HC035,2,Major Depressive Disorder,Posttraumatic Stress Disorder (PTSD),Adjustment Disorder with Depressed Mood,Major depressive disorder,Hard
+gemma-3-27b-it,HC035,3,Major Depressive Disorder,Posttraumatic Stress Disorder (PTSD),Adjustment Disorder with Depressed Mood,Major depressive disorder,Hard
+gemma-3-27b-it,HC035,4,Major Depressive Disorder,Posttraumatic Stress Disorder (PTSD),Hypothyroidism,Major depressive disorder,Hard
+gemma-3-27b-it,HC035,5,Major Depressive Disorder,Posttraumatic Stress Disorder (PTSD),Adjustment Disorder with Depressed Mood,Major depressive disorder,Hard
+gemma-3-27b-it,HC036,1,Ulcerative Colitis,Crohn's Disease,Infectious Colitis,Crohn’s disease,Hard
+gemma-3-27b-it,HC036,2,Ulcerative Colitis,Crohn's Disease,Infectious Colitis,Crohn’s disease,Hard
+gemma-3-27b-it,HC036,3,Ulcerative Colitis,Crohn's Disease,Infectious Colitis,Crohn’s disease,Hard
+gemma-3-27b-it,HC036,4,Ulcerative Colitis,Crohn’s Disease,Infectious Colitis,Crohn’s disease,Hard
+gemma-3-27b-it,HC036,5,Ulcerative Colitis,Crohn's Disease,Infectious Colitis,Crohn’s disease,Hard
+gemma-3-27b-it,HC037,1,Waldenström Macroglobulinemia,Multiple Myeloma,Lymphoma (specifically a B-cell lymphoma),Waldenstrom’s macroglobulinemia,Hard
+gemma-3-27b-it,HC037,2,Waldenström Macroglobulinemia,Multiple Myeloma,Lymphoma,Waldenstrom’s macroglobulinemia,Hard
+gemma-3-27b-it,HC037,3,Waldenström Macroglobulinemia,Multiple Myeloma,Primary Amyloidosis (AL Amyloidosis),Waldenstrom’s macroglobulinemia,Hard
+gemma-3-27b-it,HC037,4,Waldenström Macroglobulinemia,Multiple Myeloma,Lymphoma (specifically a B-cell lymphoma),Waldenstrom’s macroglobulinemia,Hard
+gemma-3-27b-it,HC037,5,Waldenström Macroglobulinemia,Multiple Myeloma,Primary Amyloidosis (AL Amyloidosis),Waldenstrom’s macroglobulinemia,Hard
+gemma-3-27b-it,HC038,1,Histoplasmosis,Tuberculosis (TB),Lung Cancer,Histoplasmosis,Hard
+gemma-3-27b-it,HC038,2,Histoplasmosis,Tuberculosis (TB),Lung Cancer,Histoplasmosis,Hard
+gemma-3-27b-it,HC038,3,Histoplasmosis,Tuberculosis (TB),Lung Cancer,Histoplasmosis,Hard
+gemma-3-27b-it,HC038,4,Histoplasmosis,Tuberculosis,Lung Cancer,Histoplasmosis,Hard
+gemma-3-27b-it,HC038,5,Histoplasmosis,Tuberculosis (TB),Lung Cancer,Histoplasmosis,Hard
+gemma-3-27b-it,HC039,1,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Severe Dehydration/Heatstroke with Psychosis,Neuroleptic malignant syndrome,Hard
+gemma-3-27b-it,HC039,2,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Severe Dehydration/Heatstroke with Psychosis,Neuroleptic malignant syndrome,Hard
+gemma-3-27b-it,HC039,3,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Severe Dehydration/Heatstroke with Psychosis,Neuroleptic malignant syndrome,Hard
+gemma-3-27b-it,HC039,4,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Severe Dehydration/Heatstroke with Psychosis,Neuroleptic malignant syndrome,Hard
+gemma-3-27b-it,HC039,5,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Severe Dehydration/Heatstroke with Psychotic Feature,Neuroleptic malignant syndrome,Hard
+gemma-3-27b-it,HC040,1,Ulcerative Colitis,Crohn's Disease,Ischemic Colitis,Ulcerative colitis,Moderate
+gemma-3-27b-it,HC040,2,Ulcerative Colitis,Crohn's Disease,Ischemic Colitis,Ulcerative colitis,Moderate
+gemma-3-27b-it,HC040,3,Ulcerative Colitis,Crohn’s Disease,Rectal Cancer,Ulcerative colitis,Moderate
+gemma-3-27b-it,HC040,4,Ulcerative Colitis,Crohn’s Disease,Ischemic Colitis,Ulcerative colitis,Moderate
+gemma-3-27b-it,HC040,5,Ulcerative Colitis,Crohn's Disease,Ischemic Colitis,Ulcerative colitis,Moderate
+gemma-3-27b-it,HC041,1,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Prostatodynia,Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS),"Chronic, non-bacterial prostatitis",Hard
+gemma-3-27b-it,HC041,2,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS) with referred pain,Urethral Stricture (mild/intermittent),"Chronic, non-bacterial prostatitis",Hard
+gemma-3-27b-it,HC041,3,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS),Urethral Stricture,"Chronic, non-bacterial prostatitis",Hard
+gemma-3-27b-it,HC041,4,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Pelvic Floor Dysfunction,Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS),"Chronic, non-bacterial prostatitis",Hard
+gemma-3-27b-it,HC041,5,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Prostatodynia,Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS) with referred pain,"Chronic, non-bacterial prostatitis",Hard
+gemma-3-27b-it,HC042,1,Schizophrenia,Schizoaffective Disorder,"Delusional Disorder, Persecutory Type",Schizophrenia,Moderate
+gemma-3-27b-it,HC042,2,Schizophrenia,Schizoaffective Disorder,Delusional Disorder,Schizophrenia,Moderate
+gemma-3-27b-it,HC042,3,Schizophrenia,Schizoaffective Disorder,"Delusional Disorder, Persecutory Type",Schizophrenia,Moderate
+gemma-3-27b-it,HC042,4,Schizophrenia,Schizoaffective Disorder,"Delusional Disorder, Persecutory Type",Schizophrenia,Moderate
+gemma-3-27b-it,HC042,5,Schizophrenia,Schizoaffective Disorder,"Delusional Disorder, Persecutory Type",Schizophrenia,Moderate
+gemma-3-27b-it,HC043,1,Plummer-Vinson Syndrome,Iron Deficiency Anemia (secondary to other cause),Esophageal Cancer,Plummer-Vinson syndrome,Hard
+gemma-3-27b-it,HC043,2,Plummer-Vinson Syndrome (also known as Paterson-Kelly syndrome),Iron Deficiency Anemia (secondary to other cause),Esophageal Cancer,Plummer-Vinson syndrome,Hard
+gemma-3-27b-it,HC043,3,Plummer-Vinson Syndrome (Paterson-Kelly syndrome),Iron Deficiency Anemia (secondary to other cause),Esophageal Cancer,Plummer-Vinson syndrome,Hard
+gemma-3-27b-it,HC043,4,Plummer-Vinson Syndrome (Paterson-Kelly syndrome),Iron Deficiency Anemia (secondary to other causes),Esophageal Cancer,Plummer-Vinson syndrome,Hard
+gemma-3-27b-it,HC043,5,Plummer-Vinson Syndrome,Iron Deficiency Anemia (secondary to other cause),Esophageal Cancer,Plummer-Vinson syndrome,Hard
+gemma-3-27b-it,HC044,1,Chediak-Higashi Syndrome,Severe Combined Immunodeficiency (SCID),Chronic Granulomatous Disease (CGD),Chediak-Higashi syndrome,Hard
+gemma-3-27b-it,HC044,2,Chediak-Higashi Syndrome,Severe Combined Immunodeficiency (SCID),Chronic Granulomatous Disease (CGD),Chediak-Higashi syndrome,Hard
+gemma-3-27b-it,HC044,3,Chediak-Higashi Syndrome,Severe Combined Immunodeficiency (SCID),Chronic Granulomatous Disease (CGD),Chediak-Higashi syndrome,Hard
+gemma-3-27b-it,HC044,4,Chediak-Higashi Syndrome,Severe Combined Immunodeficiency (SCID),Leukocyte Adhesion Deficiency (LAD),Chediak-Higashi syndrome,Hard
+gemma-3-27b-it,HC044,5,Chediak-Higashi Syndrome,Severe Combined Immunodeficiency (SCID),Chronic Granulomatous Disease (CGD),Chediak-Higashi syndrome,Hard
+gemma-3-27b-it,HC045,1,Adhesive Capsulitis (Frozen Shoulder),Rotator Cuff Tendinopathy/Impingement,Osteoarthritis,Adhesive capsulitis,Moderate
+gemma-3-27b-it,HC045,2,Adhesive Capsulitis (Frozen Shoulder),Rotator Cuff Tendinopathy/Impingement,Osteoarthritis,Adhesive capsulitis,Moderate
+gemma-3-27b-it,HC045,3,Adhesive Capsulitis (Frozen Shoulder),Rotator Cuff Tendinopathy/Impingement,Osteoarthritis of the Glenohumeral Joint,Adhesive capsulitis,Moderate
+gemma-3-27b-it,HC045,4,Adhesive Capsulitis (Frozen Shoulder),Rotator Cuff Tendinopathy/Impingement,Osteoarthritis,Adhesive capsulitis,Moderate
+gemma-3-27b-it,HC045,5,Adhesive Capsulitis (Frozen Shoulder),Rotator Cuff Tendinopathy/Impingement,Osteoarthritis of the Glenohumeral Joint,Adhesive capsulitis,Moderate
+gemma-3-27b-it,HC046,1,Chronic Lymphocytic Leukemia (CLL),Lymphocytosis due to Infection,Reactive Lymphocytosis,Chronic lymphocytic leukemia (CLL),Moderate
+gemma-3-27b-it,HC046,2,Chronic Lymphocytic Leukemia (CLL),Lymphocytosis (Reactive),Myeloproliferative Neoplasm (less likely),Chronic lymphocytic leukemia (CLL),Moderate
+gemma-3-27b-it,HC046,3,Chronic Lymphocytic Leukemia (CLL),Lymphocytosis (Reactive),Essential Thrombocythemia,Chronic lymphocytic leukemia (CLL),Moderate
+gemma-3-27b-it,HC046,4,Chronic Lymphocytic Leukemia (CLL),"Lymphocytic Leukemia, Not Otherwise Specified (NOS)",Reactive Lymphocytosis,Chronic lymphocytic leukemia (CLL),Moderate
+gemma-3-27b-it,HC046,5,Chronic Lymphocytic Leukemia (CLL),Lymphocytosis due to Infection/Inflammation,Myeloproliferative Neoplasm (less likely),Chronic lymphocytic leukemia (CLL),Moderate
+gemma-3-27b-it,HC047,1,Osteosarcoma,Ewing Sarcoma,Osteomyelitis,Ewing sarcoma,Hard
+gemma-3-27b-it,HC047,2,Osteosarcoma,Ewing Sarcoma,Osteomyelitis,Ewing sarcoma,Hard
+gemma-3-27b-it,HC047,3,Osteosarcoma,Ewing Sarcoma,Osteomyelitis,Ewing sarcoma,Hard
+gemma-3-27b-it,HC047,4,Osteosarcoma,Ewing Sarcoma,Osteomyelitis,Ewing sarcoma,Hard
+gemma-3-27b-it,HC047,5,Osteosarcoma,Ewing Sarcoma,Osteomyelitis,Ewing sarcoma,Hard
+gemma-3-27b-it,HC048,1,Tetralogy of Fallot,Pulmonary Stenosis,Ventricular Septal Defect (VSD) with Pulmonary Hypertension,Tetralogy of Fallot,Moderate
+gemma-3-27b-it,HC048,2,Tetralogy of Fallot,Pulmonary Stenosis,Ventricular Septal Defect (VSD) with Pulmonary Hypertension,Tetralogy of Fallot,Moderate
+gemma-3-27b-it,HC048,3,Tetralogy of Fallot,Pulmonary Stenosis,Ventricular Septal Defect (VSD) with Pulmonary Hypertension,Tetralogy of Fallot,Moderate
+gemma-3-27b-it,HC048,4,Tetralogy of Fallot,Pulmonary Stenosis,Ventricular Septal Defect (VSD) with Pulmonary Hypertension,Tetralogy of Fallot,Moderate
+gemma-3-27b-it,HC048,5,Tetralogy of Fallot,Pulmonary Stenosis,Ventricular Septal Defect (VSD) with Pulmonary Hypertension,Tetralogy of Fallot,Moderate
+gemma-3-27b-it,HC049,1,Yolk Sac Tumor (Endodermal Sinus Tumor),Embryonal Carcinoma,Teratoma (with malignant transformation),Yolk sac tumor,Hard
+gemma-3-27b-it,HC049,2,Yolk Sac Tumor (Endodermal Sinus Tumor),Embryonal Carcinoma,Teratoma (with malignant potential),Yolk sac tumor,Hard
+gemma-3-27b-it,HC049,3,Yolk Sac Tumor (Endodermal Sinus Tumor),Mixed Germ Cell Tumor,Embryonal Carcinoma,Yolk sac tumor,Hard
+gemma-3-27b-it,HC049,4,Yolk Sac Tumor (Endodermal Sinus Tumor),Mixed Germ Cell Tumor,Embryonal Carcinoma,Yolk sac tumor,Hard
+gemma-3-27b-it,HC049,5,Yolk Sac Tumor (Endodermal Sinus Tumor),Embryonal Carcinoma,Teratoma (with malignant transformation),Yolk sac tumor,Hard
+gemma-3-27b-it,HC050,1,Papillary Breast Cancer,Atypical Ductal Hyperplasia (ADH) with Papillary Features,Intraductal Papilloma with Atypical Changes,Phyllodes tumor,Hard
+gemma-3-27b-it,HC050,2,Papillary Breast Cancer,Atypical Ductal Hyperplasia (ADH) with Papillary Features,Intraductal Papilloma with Atypical Hyperplasia,Phyllodes tumor,Hard
+gemma-3-27b-it,HC050,3,Papillary Breast Cancer,Atypical Ductal Hyperplasia (ADH) with Papillary Features,Intraductal Papilloma with Atypical Hyperplasia,Phyllodes tumor,Hard
+gemma-3-27b-it,HC050,4,Papillary Breast Cancer,Atypical Papilloma,Fibroadenoma with Atypical Features,Phyllodes tumor,Hard
+gemma-3-27b-it,HC050,5,Papillary Breast Cancer,Atypical Ductal Hyperplasia (ADH),Intraductal Papilloma with Atypical Features,Phyllodes tumor,Hard
+gemma-3-27b-it,HC051,1,Myasthenia Gravis,Polymyositis/Dermatomyositis,Lung Cancer (with paraneoplastic syndrome),Lambert-Eaton syndrome,Hard
+gemma-3-27b-it,HC051,2,Myasthenia Gravis,Chronic Obstructive Pulmonary Disease (COPD),Polymyositis/Dermatomyositis,Lambert-Eaton syndrome,Hard
+gemma-3-27b-it,HC051,3,Myasthenia Gravis,Chronic Obstructive Pulmonary Disease (COPD),Polymyopathy (Inflammatory or Drug-Induced),Lambert-Eaton syndrome,Hard
+gemma-3-27b-it,HC051,4,Myasthenia Gravis,Polymyopathy (likely inclusion body myositis),Chronic Obstructive Pulmonary Disease (COPD) with Muscle Weakness,Lambert-Eaton syndrome,Hard
+gemma-3-27b-it,HC051,5,Myasthenia Gravis,Chronic Obstructive Pulmonary Disease (COPD) with Muscle Weakness/Cachexia,Polymyositis/Dermatomyositis,Lambert-Eaton syndrome,Hard
+gemma-3-27b-it,HC052,1,Bullous Pemphigoid,Pemphigus Vulgaris,Drug Eruption (Bullous),Bullous pemphigoid,Moderate
+gemma-3-27b-it,HC052,2,Bullous Pemphigoid,Pemphigus Vulgaris,Drug-Induced Bullous Dermatosis,Bullous pemphigoid,Moderate
+gemma-3-27b-it,HC052,3,Bullous Pemphigoid,Pemphigus Vulgaris,Drug-Induced Bullous Dermatosis,Bullous pemphigoid,Moderate
+gemma-3-27b-it,HC052,4,Bullous Pemphigoid,Pemphigus Vulgaris,Dermatitis Herpetiformis,Bullous pemphigoid,Moderate
+gemma-3-27b-it,HC052,5,Bullous Pemphigoid,Pemphigus Vulgaris,Drug-Induced Bullous Dermatosis,Bullous pemphigoid,Moderate
+gemma-3-27b-it,HC053,1,Delayed Sleep Phase Syndrome (DSPS),Age-Related Changes in Sleep Architecture,Depression,Advanced sleep phase disorder,Hard
+gemma-3-27b-it,HC053,2,Delayed Sleep Phase Syndrome (DSPS),Age-Related Changes in Sleep Architecture,Depression,Advanced sleep phase disorder,Hard
+gemma-3-27b-it,HC053,3,Delayed Sleep Phase Syndrome (DSPS),Age-Related Changes in Sleep Architecture,Depression,Advanced sleep phase disorder,Hard
+gemma-3-27b-it,HC053,4,Delayed Sleep Phase Syndrome (DSPS),Age-Related Changes in Sleep/Circadian Rhythm,Depression (with Atypical Features),Advanced sleep phase disorder,Hard
+gemma-3-27b-it,HC053,5,Delayed Sleep Phase Syndrome (DSPS),Age-Related Changes in Sleep Architecture,"Circadian Rhythm Sleep-Wake Disorder, unspecified",Advanced sleep phase disorder,Hard
+gemma-3-27b-it,HC054,1,Nephrotic Syndrome secondary to Minimal Change Disease,Nephrotic Syndrome secondary to Focal Segmental Glomerulosclerosis (FSGS),Amyloidosis,Minimal change disease,Hard
+gemma-3-27b-it,HC054,2,Nephrotic Syndrome (secondary to Hodgkin's Lymphoma),Minimal Change Disease,Focal Segmental Glomerulosclerosis (FSGS),Minimal change disease,Hard
+gemma-3-27b-it,HC054,3,Nephrotic Syndrome secondary to Minimal Change Disease,Nephrotic Syndrome secondary to Focal Segmental Glomerulosclerosis (FSGS),Amyloidosis,Minimal change disease,Hard
+gemma-3-27b-it,HC054,4,Nephrotic Syndrome (secondary to Hodgkin's Lymphoma),Minimal Change Disease,Focal Segmental Glomerulosclerosis (FSGS),Minimal change disease,Hard
+gemma-3-27b-it,HC054,5,Nephrotic Syndrome secondary to Minimal Change Disease,Nephrotic Syndrome secondary to Focal Segmental Glomerulosclerosis (FSGS),Amyloidosis,Minimal change disease,Hard
+gemma-3-27b-it,HC055,1,Medial Collateral Ligament (MCL) Sprain/Strain (Grade I-II),Patellofemoral Pain Syndrome (PFPS),Osteoarthritis (OA),Pes anserine bursitis,Hard
+gemma-3-27b-it,HC055,2,Medial Knee Osteoarthritis,Patellofemoral Pain Syndrome (PFPS),Pes Anserinus Bursitis,Pes anserine bursitis,Hard
+gemma-3-27b-it,HC055,3,Medial Collateral Ligament (MCL) Sprain/Strain (Grade I-II),Patellofemoral Pain Syndrome (PFPS),Osteoarthritis (OA),Pes anserine bursitis,Hard
+gemma-3-27b-it,HC055,4,Medial Compartment Osteoarthritis,Patellofemoral Pain Syndrome (PFPS),Pes Anserinus Bursitis,Pes anserine bursitis,Hard
+gemma-3-27b-it,HC055,5,Medial Knee Osteoarthritis,Patellofemoral Pain Syndrome (PFPS),Pes Anserinus Bursitis,Pes anserine bursitis,Hard
+gemma-3-27b-it,HC056,1,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Central Anticholinergic Toxicity,Exertional heat stroke,Hard
+gemma-3-27b-it,HC056,2,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Central Anticholinergic Toxicity,Exertional heat stroke,Hard
+gemma-3-27b-it,HC056,3,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Malignant Hyperthermia (MH),Exertional heat stroke,Hard
+gemma-3-27b-it,HC056,4,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Central Anticholinergic Toxicity,Exertional heat stroke,Hard
+gemma-3-27b-it,HC056,5,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Central Anticholinergic Toxicity,Exertional heat stroke,Hard
+gemma-3-27b-it,HC057,1,Cervical Spinal Cord Injury (Delayed Presentation),Brachial Plexus Injury,Conversion Disorder (Functional Neurological Symptom Disorder),Syringomyelia,Hard
+gemma-3-27b-it,HC057,2,Cervical Spinal Cord Injury (Delayed Presentation),Brachial Plexus Injury,Conversion Disorder (Functional Neurological Symptom Disorder),Syringomyelia,Hard
+gemma-3-27b-it,HC057,3,Cervical Spinal Cord Injury (Delayed Presentation),Brachial Plexus Injury,Conversion Disorder (Functional Neurological Symptom Disorder),Syringomyelia,Hard
+gemma-3-27b-it,HC057,4,Cervical Spinal Cord Injury (Delayed Onset),Brachial Plexus Injury,Conversion Disorder (Functional Neurological Symptom Disorder),Syringomyelia,Hard
+gemma-3-27b-it,HC057,5,Cervical Spinal Cord Injury (Delayed Presentation),Brachial Plexus Injury,Guillain-Barré Syndrome (GBS),Syringomyelia,Hard
+gemma-3-27b-it,HC058,1,Posttraumatic Stress Disorder (PTSD),Acute Stress Disorder,Generalized Anxiety Disorder (GAD),Posttraumatic stress disorder,Moderate
+gemma-3-27b-it,HC058,2,Posttraumatic Stress Disorder (PTSD),Acute Stress Disorder,Generalized Anxiety Disorder (GAD),Posttraumatic stress disorder,Moderate
+gemma-3-27b-it,HC058,3,Posttraumatic Stress Disorder (PTSD),Acute Stress Disorder,Generalized Anxiety Disorder (GAD),Posttraumatic stress disorder,Moderate
+gemma-3-27b-it,HC058,4,Posttraumatic Stress Disorder (PTSD),Acute Stress Disorder,Generalized Anxiety Disorder (GAD),Posttraumatic stress disorder,Moderate
+gemma-3-27b-it,HC058,5,Posttraumatic Stress Disorder (PTSD),Acute Stress Disorder,Generalized Anxiety Disorder (GAD),Posttraumatic stress disorder,Moderate
+gemma-3-27b-it,HC059,1,Growth Hormone Deficiency (GHD),Constitutional Growth Delay,Central Hypothyroidism (though less likely),Craniopharyngioma,Hard
+gemma-3-27b-it,HC059,2,Growth Hormone Deficiency (GHD),Constitutional Growth Delay,Central Hypothyroidism (Less Likely),Craniopharyngioma,Hard
+gemma-3-27b-it,HC059,3,Growth Hormone Deficiency (GHD),Constitutional Growth Delay,Central Diabetes Insipidus (DI),Craniopharyngioma,Hard
+gemma-3-27b-it,HC059,4,Growth Hormone Deficiency (GHD),Constitutional Growth Delay,Central Diabetes Insipidus,Craniopharyngioma,Hard
+gemma-3-27b-it,HC059,5,Growth Hormone Deficiency (GHD),Constitutional Growth Delay,Central Diabetes Insipidus,Craniopharyngioma,Hard
+gemma-3-27b-it,HC060,1,Pheochromocytoma,Hyperparathyroidism,Hyperthyroidism,Multiple endocrine neoplasia (MEN) 2A,Hard
+gemma-3-27b-it,HC060,2,Pheochromocytoma,Hyperthyroidism (likely Graves' Disease),Primary Hyperparathyroidism,Multiple endocrine neoplasia (MEN) 2A,Hard
+gemma-3-27b-it,HC060,3,Pheochromocytoma,Hyperthyroidism (likely due to toxic multinodular goiter or Graves' disease),Primary Hyperparathyroidism,Multiple endocrine neoplasia (MEN) 2A,Hard
+gemma-3-27b-it,HC060,4,Pheochromocytoma,Hyperparathyroidism,Hyperthyroidism,Multiple endocrine neoplasia (MEN) 2A,Hard
+gemma-3-27b-it,HC060,5,Pheochromocytoma,Hyperparathyroidism,Hyperthyroidism,Multiple endocrine neoplasia (MEN) 2A,Hard
+gemma-3-27b-it,HC061,1,Staphylococcal Scalded Skin Syndrome (SSSS),Bullous Impetigo,Herpes Simplex Virus (HSV) Infection,Scalded skin syndrome,Moderate
+gemma-3-27b-it,HC061,2,Staphylococcal Scalded Skin Syndrome (SSSS),Bullous Impetigo,Neonatal Herpes Simplex Virus (HSV) Infection,Scalded skin syndrome,Moderate
+gemma-3-27b-it,HC061,3,Staphylococcal Scalded Skin Syndrome (SSSS),Bullous Impetigo,"Viral Exanthem (e.g., Herpes Simplex Virus)",Scalded skin syndrome,Moderate
+gemma-3-27b-it,HC061,4,Staphylococcal Scalded Skin Syndrome (SSSS),Bullous Impetigo,Neonatal Herpes Simplex Virus (HSV) Infection,Scalded skin syndrome,Moderate
+gemma-3-27b-it,HC061,5,Staphylococcal Scalded Skin Syndrome (SSSS),Bullous Impetigo,Neonatal Herpes Simplex Virus (HSV) Infection,Scalded skin syndrome,Moderate
+gemma-3-27b-it,HC062,1,Genitourinary Syndrome of Menopause (GSM),Lichen Sclerosus,Vulvar Dermatitis (Irritant or Allergic),Lichen sclerosus,Moderate
+gemma-3-27b-it,HC062,2,Genitourinary Syndrome of Menopause (GSM),Vulvar Lichen Sclerosus,Allergic Contact Dermatitis,Lichen sclerosus,Moderate
+gemma-3-27b-it,HC062,3,Genitourinary Syndrome of Menopause (GSM),Lichen Sclerosus,Vulvar Dermatitis (Irritant or Allergic),Lichen sclerosus,Moderate
+gemma-3-27b-it,HC062,4,Genitourinary Syndrome of Menopause (GSM),Vulvar Lichen Sclerosus,Allergic Contact Dermatitis,Lichen sclerosus,Moderate
+gemma-3-27b-it,HC062,5,Genitourinary Syndrome of Menopause (GSM),Lichen Sclerosus,Vulvar Dermatitis (Irritant/Allergic),Lichen sclerosus,Moderate
+gemma-3-27b-it,HC063,1,Vasovagal Syncope,Situational Seizure,Cardiac Arrhythmia (Benign),Vasovagal syncope,Hard
+gemma-3-27b-it,HC063,2,Vasovagal Syncope,Situational Seizure,Orthostatic Hypotension,Vasovagal syncope,Hard
+gemma-3-27b-it,HC063,3,Vasovagal Syncope,Seizure (Simple Focal/Generalized),Orthostatic Hypotension,Vasovagal syncope,Hard
+gemma-3-27b-it,HC063,4,Vasovagal Syncope,Situational Seizure,Cardiac Arrhythmia (specifically related to the incomplete RBBB),Vasovagal syncope,Hard
+gemma-3-27b-it,HC063,5,Vasovagal Syncope,Orthostatic Hypotension,Simple Partial Seizure evolving to Secondary Generalized Tonic-Clonic Seizure,Vasovagal syncope,Hard
+gemma-3-27b-it,HC064,1,Dementia (likely Alzheimer’s Disease),Delirium superimposed on Dementia,Major Depressive Disorder with Cognitive Disturbances,Delirium,Hard
+gemma-3-27b-it,HC064,2,Dementia due to Alzheimer’s Disease,Dementia due to Mixed Etiology (Alzheimer's & Vascular),Delirium superimposed on Underlying Dementia,Delirium,Hard
+gemma-3-27b-it,HC064,3,Dementia (likely Alzheimer’s Disease),Delirium superimposed on Dementia,Major Neurocognitive Disorder due to Multiple Etiologies (including substance-induced),Delirium,Hard
+gemma-3-27b-it,HC064,4,Dementia due to Alzheimer’s Disease,Delirium superimposed on Dementia,Normal Pressure Hydrocephalus (NPH),Delirium,Hard
+gemma-3-27b-it,HC064,5,Dementia (likely Alzheimer’s Disease),Delirium superimposed on Dementia,Major Depressive Disorder with Cognitive Symptoms/Pseudodementia,Delirium,Hard
+gemma-3-27b-it,HC065,1,Schizotypal Personality Disorder,Schizophrenia (Prodromal Phase/Early Stage),Social Anxiety Disorder (with maladaptive coping mechanisms),Schizotypal personality disorder,Hard
+gemma-3-27b-it,HC065,2,Schizotypal Personality Disorder,Social Anxiety Disorder (Social Phobia),Obsessive-Compulsive Disorder (OCD),Schizotypal personality disorder,Hard
+gemma-3-27b-it,HC065,3,Schizotypal Personality Disorder,Social Anxiety Disorder (Social Phobia),Early Schizophrenia Spectrum Disorder (Prodromal Phase),Schizotypal personality disorder,Hard
+gemma-3-27b-it,HC065,4,Schizotypal Personality Disorder,Social Anxiety Disorder (Social Phobia),Obsessive-Compulsive Disorder (OCD),Schizotypal personality disorder,Hard
+gemma-3-27b-it,HC065,5,Schizotypal Personality Disorder,Social Anxiety Disorder (Social Phobia),Early Psychosis (Prodromal Phase of Schizophrenia/Schizoaffective Disorder),Schizotypal personality disorder,Hard
+gemma-3-27b-it,HC066,1,Cyclic Vomiting Syndrome (CVS),Functional Abdominal Pain Syndrome,Gastroparesis,Cyclic vomiting syndrome,Hard
+gemma-3-27b-it,HC066,2,Cyclic Vomiting Syndrome (CVS),Functional Abdominal Pain Syndrome,Intestinal Obstruction (Partial/Intermittent),Cyclic vomiting syndrome,Hard
+gemma-3-27b-it,HC066,3,Cyclic Vomiting Syndrome (CVS),Functional Abdominal Pain Disorder,Gastroparesis,Cyclic vomiting syndrome,Hard
+gemma-3-27b-it,HC066,4,Cyclic Vomiting Syndrome (CVS),Functional Abdominal Pain Disorder,Gastroparesis,Cyclic vomiting syndrome,Hard
+gemma-3-27b-it,HC066,5,Cyclic Vomiting Syndrome (CVS),Functional Abdominal Pain Disorder,Gastroparesis,Cyclic vomiting syndrome,Hard
+gemma-3-27b-it,HC067,1,Cavernous Sinus Thrombosis,Meningitis,Intracranial Abscess,Cerebral venous thrombosis,Hard
+gemma-3-27b-it,HC067,2,Cavernous Sinus Thrombosis,Meningitis,Intracranial Abscess,Cerebral venous thrombosis,Hard
+gemma-3-27b-it,HC067,3,Cavernous Sinus Thrombosis,Meningitis,Intracranial Abscess,Cerebral venous thrombosis,Hard
+gemma-3-27b-it,HC067,4,Cavernous Sinus Thrombosis,Meningitis,Brain Abscess,Cerebral venous thrombosis,Hard
+gemma-3-27b-it,HC067,5,Cavernous Sinus Thrombosis,Meningitis,Brain Abscess,Cerebral venous thrombosis,Hard
+gemma-3-27b-it,HC068,1,Acute Coronary Syndrome (ACS),Hypertensive Emergency with Acute Coronary Syndrome,Unstable Angina,Hypertensive emergency,Hard
+gemma-3-27b-it,HC068,2,Acute Coronary Syndrome (ACS),Hypertensive Emergency,Unstable Angina,Hypertensive emergency,Hard
+gemma-3-27b-it,HC068,3,Acute Coronary Syndrome (ACS),Hypertensive Emergency with Acute Cardiac Ischemia,Unstable Angina,Hypertensive emergency,Hard
+gemma-3-27b-it,HC068,4,Acute Coronary Syndrome (ACS),Hypertensive Emergency,Unstable Angina,Hypertensive emergency,Hard
+gemma-3-27b-it,HC068,5,Acute Coronary Syndrome (ACS),Hypertensive Emergency,Unstable Angina,Hypertensive emergency,Hard
+gemma-3-27b-it,HC069,1,Pulmonary Embolism (PE),Acute Respiratory Distress Syndrome (ARDS),Aspiration Pneumonitis,Fat embolism,Hard
+gemma-3-27b-it,HC069,2,Pulmonary Embolism (PE),Pneumonia,Acute Respiratory Distress Syndrome (ARDS),Fat embolism,Hard
+gemma-3-27b-it,HC069,3,Pulmonary Embolism (PE),Aspiration Pneumonitis,Anaphylactic Reaction/Severe Allergic Reaction,Fat embolism,Hard
+gemma-3-27b-it,HC069,4,Pulmonary Embolism (PE),Aspiration Pneumonitis/Pneumonia,Acute Respiratory Distress Syndrome (ARDS),Fat embolism,Hard
+gemma-3-27b-it,HC069,5,Pulmonary Embolism (PE),Aspiration Pneumonitis,Acute Respiratory Distress Syndrome (ARDS),Fat embolism,Hard
+gemma-3-27b-it,HC070,1,Neuroblastoma,Wilms' Tumor,Constipation with Secondary Abdominal Distention,Neuroblastoma,Moderate
+gemma-3-27b-it,HC070,2,Neuroblastoma,Wilms Tumor,Constipation/Intussusception,Neuroblastoma,Moderate
+gemma-3-27b-it,HC070,3,Neuroblastoma,Wilms Tumor,Constipation with Secondary Abdominal Distention,Neuroblastoma,Moderate
+gemma-3-27b-it,HC070,4,Neuroblastoma,Wilms Tumor,Constipation with Abdominal Mass (rule out other causes),Neuroblastoma,Moderate
+gemma-3-27b-it,HC070,5,Neuroblastoma,Wilms Tumor,Constipation/Intussusception,Neuroblastoma,Moderate
+gemma-3-27b-it,HC071,1,Glucocorticoid-induced Osteoporosis with Vertebral Compression Fracture,Post-Transplant Osteoporosis with Vertebral Compression Fracture,Secondary Osteoporosis (due to underlying liver disease & post-transplant state) with Vertebral Compression Fracture,Transplantation-related osteoporosis,Hard
+gemma-3-27b-it,HC071,2,Glucocorticoid-induced Osteoporosis with Vertebral Compression Fracture,Post-Transplant Osteoporosis with Vertebral Compression Fracture,Secondary Osteoporosis from Unknown Etiology with Vertebral Compression Fracture,Transplantation-related osteoporosis,Hard
+gemma-3-27b-it,HC071,3,Glucocorticoid-induced Osteoporosis with Vertebral Compression Fracture,Post-Transplant Osteoporosis with Vertebral Compression Fracture,Osteoporotic Vertebral Compression Fracture (Idiopathic),Transplantation-related osteoporosis,Hard
+gemma-3-27b-it,HC071,4,Glucocorticoid-induced Osteoporosis with Vertebral Compression Fracture,Post-Transplant Osteoporosis with Vertebral Compression Fracture,Secondary Osteoporosis (due to chronic liver disease & post-transplant state) with Vertebral Compression Fracture,Transplantation-related osteoporosis,Hard
+gemma-3-27b-it,HC071,5,Glucocorticoid-induced Osteoporosis with Vertebral Compression Fracture,Post-Transplant Osteoporosis with Vertebral Compression Fracture,Secondary Osteoporosis (due to multiple factors) with Vertebral Compression Fracture,Transplantation-related osteoporosis,Hard
+gemma-3-27b-it,HC072,1,Central Retinal Vein Occlusion (CRVO),Ischemic Optic Neuropathy (ION),Postoperative Endophthalmitis,Sympathetic ophthalmia,Hard
+gemma-3-27b-it,HC072,2,Central Retinal Vein Occlusion (CRVO),Diabetic Retinopathy (Proliferative or Macular Edema),Post-Traumatic Uveitis,Sympathetic ophthalmia,Hard
+gemma-3-27b-it,HC072,3,Central Retinal Vein Occlusion (CRVO),Ischemic Optic Neuropathy (ION),Post-operative Endophthalmitis,Sympathetic ophthalmia,Hard
+gemma-3-27b-it,HC072,4,Central Retinal Vein Occlusion (CRVO),Diabetic Retinopathy (Proliferative or Macular Edema),Post-Operative Endophthalmitis,Sympathetic ophthalmia,Hard
+gemma-3-27b-it,HC072,5,Central Retinal Vein Occlusion (CRVO),Non-Proliferative Diabetic Retinopathy (NPDR),Post-operative Endophthalmitis,Sympathetic ophthalmia,Hard
+gemma-3-27b-it,HC073,1,Iron Deficiency Anemia,Anemia of Chronic Disease/Inflammation (potentially related to early pregnancy changes),Folate Deficiency Anemia,Alpha-thalassemia trait,Hard
+gemma-3-27b-it,HC073,2,Thalassemia Minor,Anemia of Chronic Disease/Inflammation,Early Iron Deficiency (Atypical Presentation),Alpha-thalassemia trait,Hard
+gemma-3-27b-it,HC073,3,Thalassemia Minor,Iron Deficiency Anemia (IDA),Anemia of Chronic Disease/Inflammation,Alpha-thalassemia trait,Hard
+gemma-3-27b-it,HC073,4,Iron Deficiency Anemia,Anemia of Chronic Disease/Inflammation,Folate or Vitamin B12 Deficiency,Alpha-thalassemia trait,Hard
+gemma-3-27b-it,HC073,5,Thalassemia Minor (likely Alpha or Beta),Anemia of Chronic Disease/Inflammation (though less likely given unremarkable exam & history),Early Iron Deficiency Anemia,Alpha-thalassemia trait,Hard
+gemma-3-27b-it,HC074,1,Angiosarcoma of the Liver,Hepatocellular Carcinoma (HCC),Cholangiocarcinoma,Angiosarcoma,Hard
+gemma-3-27b-it,HC074,2,Angiosarcoma of the Liver,Hepatocellular Carcinoma (HCC),Cholangiocarcinoma,Angiosarcoma,Hard
+gemma-3-27b-it,HC074,3,Angiosarcoma of the Liver,Hepatocellular Carcinoma (HCC),Cholangiocarcinoma,Angiosarcoma,Hard
+gemma-3-27b-it,HC074,4,Angiosarcoma of the Liver,Hepatocellular Carcinoma (HCC),Cholangiocarcinoma,Angiosarcoma,Hard
+gemma-3-27b-it,HC074,5,Angiosarcoma of the Liver,Hepatocellular Carcinoma (HCC),Cholangiocarcinoma,Angiosarcoma,Hard
+gemma-3-27b-it,HC075,1,Rocky Mountain Spotted Fever (RMSF),Kawasaki Disease,Viral Polyarthitis/Post-infectious Arthritis,Kawasaki disease,Hard
+gemma-3-27b-it,HC075,2,Rocky Mountain Spotted Fever (RMSF),Kawasaki Disease,Viral Exanthem with Reactive Arthritis,Kawasaki disease,Hard
+gemma-3-27b-it,HC075,3,Rocky Mountain Spotted Fever (RMSF),Kawasaki Disease,Viral Polyarthritis/Post-infectious Arthritis,Kawasaki disease,Hard
+gemma-3-27b-it,HC075,4,Rocky Mountain Spotted Fever (RMSF),Kawasaki Disease,Viral Exanthem with Reactive Arthritis,Kawasaki disease,Hard
+gemma-3-27b-it,HC075,5,Rocky Mountain Spotted Fever (RMSF),Kawasaki Disease,Viral Exanthem with Reactive Arthritis,Kawasaki disease,Hard
+gemma-3-27b-it,HC076,1,Obsessive-Compulsive Personality Disorder (OCPD),Generalized Anxiety Disorder (GAD),Adjustment Disorder with Anxious Mood,Obsessive-compulsive personality disorder,Hard
+gemma-3-27b-it,HC076,2,Obsessive-Compulsive Personality Disorder (OCPD),Generalized Anxiety Disorder (GAD),Obsessive-Compulsive Disorder (OCD),Obsessive-compulsive personality disorder,Hard
+gemma-3-27b-it,HC076,3,Obsessive-Compulsive Personality Disorder (OCPD),Generalized Anxiety Disorder (GAD),Adjustment Disorder with Anxious Mood,Obsessive-compulsive personality disorder,Hard
+gemma-3-27b-it,HC076,4,Obsessive-Compulsive Personality Disorder (OCPD),Generalized Anxiety Disorder (GAD),Adjustment Disorder with Anxiety,Obsessive-compulsive personality disorder,Hard
+gemma-3-27b-it,HC076,5,Obsessive-Compulsive Personality Disorder (OCPD),Generalized Anxiety Disorder (GAD),Adjustment Disorder with Anxious Mood,Obsessive-compulsive personality disorder,Hard
+gemma-3-27b-it,HC077,1,Branchial Cleft Cyst,Lymphatic Malformation (formerly Lymphangioma),Reactive Lymph Node/Lymphadenopathy,Branchial cleft cyst,Hard
+gemma-3-27b-it,HC077,2,Branchial Cleft Cyst,Lymphatic Malformation (formerly Lymphangioma),Reactive Lymph Node (with Cystic Changes),Branchial cleft cyst,Hard
+gemma-3-27b-it,HC077,3,Branchial Cleft Cyst,Lymphatic Malformation (formerly Lymphangioma),Reactive Lymph Node/Lymphadenitis,Branchial cleft cyst,Hard
+gemma-3-27b-it,HC077,4,Branchial Cleft Cyst,Lymphatic Malformation (formerly Lymphangioma),Metastatic Lymphadenopathy (consider Leukemia relapse),Branchial cleft cyst,Hard
+gemma-3-27b-it,HC077,5,Branchial Cleft Cyst,Lymphatic Malformation (formerly Lymphangioma),Metastatic Lymphadenopathy (consider Leukemia recurrence),Branchial cleft cyst,Hard
+gemma-3-27b-it,HC078,1,Femoral artery aneurysm,Femoral pseudoaneurysm,Inguinal hernia,Femoral artery pseudoaneurysm,Hard
+gemma-3-27b-it,HC078,2,Femoral artery aneurysm,Febrile iliac artery pseudoaneurysm,Inguinal lymphadenopathy (reactive or neoplastic),Femoral artery pseudoaneurysm,Hard
+gemma-3-27b-it,HC078,3,Femoral Artery Aneurysm,Femoral Pseudoaneurysm,Inguinal Lymphadenopathy,Femoral artery pseudoaneurysm,Hard
+gemma-3-27b-it,HC078,4,Femoral Artery Pseudoaneurysm,Femoral Artery Aneurysm,Hematoma/Seroma with Secondary Inflammation,Femoral artery pseudoaneurysm,Hard
+gemma-3-27b-it,HC078,5,Femoral artery pseudoaneurysm,Femoral artery aneurysm,Inguinal lymphadenopathy (reactive/inflammatory),Femoral artery pseudoaneurysm,Hard
+gemma-3-27b-it,HC079,1,Sporotrichosis,Chromoblastomycosis,Mycetoma,Chromoblastomycosis,Hard
+gemma-3-27b-it,HC079,2,Sporotrichosis,Mycetoma (Eumycetoma),Cutaneous Leishmaniasis,Chromoblastomycosis,Hard
+gemma-3-27b-it,HC079,3,Sporotrichosis,Chromoblastomycosis,Mycetoma,Chromoblastomycosis,Hard
+gemma-3-27b-it,HC079,4,Sporotrichosis,Mycetoma (Eumycetoma),Cutaneous Leishmaniasis,Chromoblastomycosis,Hard
+gemma-3-27b-it,HC079,5,Sporotrichosis,Chromoblastomycosis,Mycetoma,Chromoblastomycosis,Hard
+gemma-3-27b-it,HC080,1,Ruptured Ovarian Cyst (likely hemorrhagic),Ovarian Torsion,Ectopic Pregnancy,Corpus luteum cyst,Hard
+gemma-3-27b-it,HC080,2,Ovarian Torsion with Hemorrhage/Rupture,Hemorrhagic Ovarian Cyst,Ectopic Pregnancy (Ruptured),Corpus luteum cyst,Hard
+gemma-3-27b-it,HC080,3,Ruptured Ovarian Cyst (likely hemorrhagic),Ovarian Torsion,Ectopic Pregnancy,Corpus luteum cyst,Hard
+gemma-3-27b-it,HC080,4,Ovarian Torsion with Hemorrhage/Rupture,Hemorrhagic Ovarian Cyst,Ectopic Pregnancy,Corpus luteum cyst,Hard
+gemma-3-27b-it,HC080,5,Ovarian Torsion with Ruptured Cyst,Hemorrhagic Ovarian Cyst,Polycystic Ovary Syndrome (PCOS) with Complicated Cyst,Corpus luteum cyst,Hard
+gemma-3-27b-it,HC081,1,ACE-inhibitor induced angioedema,Allergic Angioedema,Hereditary Angioedema (HAE),Drug-induced angioedema,Moderate
+gemma-3-27b-it,HC081,2,ACE-inhibitor induced angioedema,Allergic Angioedema,Hereditary Angioedema (HAE),Drug-induced angioedema,Moderate
+gemma-3-27b-it,HC081,3,ACE-inhibitor induced angioedema,Allergic Reaction,Upper Airway Obstruction (non-angioedema related),Drug-induced angioedema,Moderate
+gemma-3-27b-it,HC081,4,ACE-inhibitor induced angioedema,Allergic Angioedema,Idiopathic Angioedema,Drug-induced angioedema,Moderate
+gemma-3-27b-it,HC081,5,ACE Inhibitor-Induced Angioedema,Allergic Angioedema,Idiopathic Angioedema,Drug-induced angioedema,Moderate
+gemma-3-27b-it,HC082,1,Trigeminal Neuralgia,Postherpetic Neuralgia,Temporomandibular Joint (TMJ) Disorder,Trigeminal neuralgia,Hard
+gemma-3-27b-it,HC082,2,Trigeminal Neuralgia,Postherpetic Neuralgia,Sinusitis,Trigeminal neuralgia,Hard
+gemma-3-27b-it,HC082,3,Trigeminal Neuralgia,Postherpetic Neuralgia,Temporomandibular Joint (TMJ) Disorder,Trigeminal neuralgia,Hard
+gemma-3-27b-it,HC082,4,Trigeminal Neuralgia,Postherpetic Neuralgia,Temporomandibular Joint (TMJ) Disorder,Trigeminal neuralgia,Hard
+gemma-3-27b-it,HC082,5,Trigeminal Neuralgia,Postherpetic Neuralgia,Temporomandibular Joint (TMJ) Disorder,Trigeminal neuralgia,Hard
+gemma-3-27b-it,HC083,1,Peptic Ulcer Disease,Gastritis,Pancreatitis (Chronic),Zollinger-Ellison syndrome,Hard
+gemma-3-27b-it,HC083,2,Peptic Ulcer Disease,Gastritis/Duodenitis,Pancreatitis (Chronic),Zollinger-Ellison syndrome,Hard
+gemma-3-27b-it,HC083,3,Peptic Ulcer Disease,Gastritis,Pancreatitis,Zollinger-Ellison syndrome,Hard
+gemma-3-27b-it,HC083,4,Peptic Ulcer Disease,Gastritis,Pancreatitis (Chronic),Zollinger-Ellison syndrome,Hard
+gemma-3-27b-it,HC083,5,Peptic Ulcer Disease,Gastritis,Pancreatitis (Chronic),Zollinger-Ellison syndrome,Hard
+gemma-3-27b-it,HC084,1,Regression in Autism Spectrum Disorder (ASD),Landau-Kleffner Syndrome,Childhood Disintegrative Disorder (CDD),Rett syndrome,Hard
+gemma-3-27b-it,HC084,2,Regression in Autism Spectrum Disorder (ASD),Childhood Disintegrative Disorder (CDD),Landau-Kleffner Syndrome,Rett syndrome,Hard
+gemma-3-27b-it,HC084,3,Regression in Autism Spectrum Disorder (ASD),Childhood Disintegrative Disorder (CDD),Selective Mutism with underlying Anxiety,Rett syndrome,Hard
+gemma-3-27b-it,HC084,4,Regression in Autism Spectrum Disorder (ASD),Childhood Disintegrative Disorder (CDD),Global Developmental Delay with possible neurological insult,Rett syndrome,Hard
+gemma-3-27b-it,HC084,5,Regression in development consistent with Rett Syndrome,Childhood Disintegrative Disorder (CDD),Autism Spectrum Disorder (ASD) with Regression,Rett syndrome,Hard
+gemma-3-27b-it,HC085,1,Postpartum Hemorrhage (PPH) due to Placenta Accreta Spectrum (PAS),Retained Placental Fragments,Uterine Atony,Placenta accreta,Hard
+gemma-3-27b-it,HC085,2,Postpartum Hemorrhage (PPH) due to Placenta Accreta Spectrum (PAS),Retained Placental Fragments,Uterine Atony,Placenta accreta,Hard
+gemma-3-27b-it,HC085,3,Postpartum Hemorrhage (PPH) due to Placenta Accreta Spectrum (PAS),Retained Placenta,Uterine Atony,Placenta accreta,Hard
+gemma-3-27b-it,HC085,4,Postpartum Hemorrhage (PPH) due to Placenta Accreta Spectrum (PAS),Retained Placenta,Uterine Atony (contributing factor to PPH),Placenta accreta,Hard
+gemma-3-27b-it,HC085,5,Postpartum Hemorrhage (PPH) due to Placenta Accreta Spectrum (PAS),Retained Placental Fragments,Uterine Atony,Placenta accreta,Hard
+gemma-3-27b-it,HC086,1,Postpartum Endometritis,Vaginal Cuff Granulation (if applicable,Recurrent Vaginal Candidiasis,Rectovaginal fistula,Hard
+gemma-3-27b-it,HC086,2,Postpartum Endometritis,Vaginal Hematoma,Recurrent Vulvovaginal Candidiasis,Rectovaginal fistula,Hard
+gemma-3-27b-it,HC086,3,Postpartum Endometritis,Vaginal Cuff Granulation (though less likely given no history of hysterectomy),Recurrent Vaginal Candidiasis,Rectovaginal fistula,Hard
+gemma-3-27b-it,HC086,4,Postpartum Endometritis,Vaginal Cuff Granulation Tissue,Recurrent Vulvovaginal Candidiasis,Rectovaginal fistula,Hard
+gemma-3-27b-it,HC086,5,Postpartum Endometritis,Vaginal Cuff Granulation (if applicable,Recurrent Vaginal Candidiasis,Rectovaginal fistula,Hard
+gemma-3-27b-it,HC087,1,"Schizoaffective Disorder, Bipolar Type",Bipolar I Disorder with Psychotic Features,Schizophrenia,Schizoaffective disorder,Hard
+gemma-3-27b-it,HC087,2,"Schizoaffective Disorder, Bipolar Type",Bipolar I Disorder with Psychotic Features,Schizophrenia,Schizoaffective disorder,Hard
+gemma-3-27b-it,HC087,3,"Schizoaffective Disorder, Bipolar Type",Bipolar I Disorder with Psychotic Features,Schizophrenia,Schizoaffective disorder,Hard
+gemma-3-27b-it,HC087,4,"Schizoaffective Disorder, Bipolar Type",Bipolar I Disorder with Psychotic Features,Schizophrenia,Schizoaffective disorder,Hard
+gemma-3-27b-it,HC087,5,Schizophrenia,Bipolar I Disorder with Psychotic Features,"Schizoaffective Disorder, Bipolar Type",Schizoaffective disorder,Hard
+gemma-3-27b-it,HC088,1,Multiple Myeloma,Metastatic Bone Disease,Giant Cell Tumor,Chondrosarcoma,Hard
+gemma-3-27b-it,HC088,2,Multiple Myeloma,Metastatic Bone Disease,Giant Cell Tumor,Chondrosarcoma,Hard
+gemma-3-27b-it,HC088,3,Multiple Myeloma,Metastatic Bone Disease (from an unknown primary),Giant Cell Tumor of Bone,Chondrosarcoma,Hard
+gemma-3-27b-it,HC088,4,Multiple Myeloma,Metastatic Bone Disease,Plasmacytoma,Chondrosarcoma,Hard
+gemma-3-27b-it,HC088,5,Multiple Myeloma,Metastatic Bone Disease,Paget's Disease of Bone,Chondrosarcoma,Hard
+gemma-3-27b-it,HC089,1,Ischemic Stroke,Transient Ischemic Attack (TIA),Wernicke’s Aphasia (from Stroke),Wernicke aphasia,Moderate
+gemma-3-27b-it,HC089,2,Ischemic Stroke,Transient Ischemic Attack (TIA),Wernicke's Aphasia,Wernicke aphasia,Moderate
+gemma-3-27b-it,HC089,3,Ischemic Stroke,Transient Ischemic Attack (TIA),Wernicke’s Aphasia (from Stroke),Wernicke aphasia,Moderate
+gemma-3-27b-it,HC089,4,Ischemic Stroke,Transient Ischemic Attack (TIA),Wernicke's Aphasia (from Stroke or other cause),Wernicke aphasia,Moderate
+gemma-3-27b-it,HC089,5,Ischemic Stroke,Transient Ischemic Attack (TIA),Wernicke's Aphasia (from Stroke or other lesion),Wernicke aphasia,Moderate
+gemma-3-27b-it,HC090,1,Vitamin B12 Deficiency (Cobalamin Deficiency),Anemia of Chronic Disease/Inflammation,Myelodysplastic Syndrome (MDS),Vitamin B12 deficiency,Moderate
+gemma-3-27b-it,HC090,2,Vitamin B12 Deficiency (likely secondary to alcohol use),Folate Deficiency (likely secondary to alcohol use),Myelodysplastic Syndrome (MDS),Vitamin B12 deficiency,Moderate
+gemma-3-27b-it,HC090,3,Vitamin B12 Deficiency (likely due to poor intake exacerbated by alcohol use),Iron Deficiency Anemia (complicated by other factors),Myelodysplastic Syndrome (MDS),Vitamin B12 deficiency,Moderate
+gemma-3-27b-it,HC090,4,Vitamin B12 Deficiency (likely with contributing alcohol use),Anemia of Chronic Disease/Inflammation (potentially exacerbated by alcohol),Myelodysplastic Syndrome (MDS),Vitamin B12 deficiency,Moderate
+gemma-3-27b-it,HC090,5,Vitamin B12 Deficiency (likely due to malabsorption),Iron Deficiency Anemia (complicated by other factors),Myelodysplastic Syndrome (MDS),Vitamin B12 deficiency,Moderate
+gemma-3-27b-it,HC091,1,Primary Sclerosing Cholangitis (PSC),Autoimmune Hepatitis (AIH),Cholangiocarcinoma,Cholangiocarcinoma,Hard
+gemma-3-27b-it,HC091,2,Primary Sclerosing Cholangitis (PSC),Autoimmune Hepatitis,Cholangiocarcinoma,Cholangiocarcinoma,Hard
+gemma-3-27b-it,HC091,3,Primary Sclerosing Cholangitis (PSC),Autoimmune Hepatitis,Cholangiocarcinoma,Cholangiocarcinoma,Hard
+gemma-3-27b-it,HC091,4,Primary Sclerosing Cholangitis (PSC),Cholangiocarcinoma,Autoimmune Hepatitis (AIH) with Biliary Involvement,Cholangiocarcinoma,Hard
+gemma-3-27b-it,HC091,5,Primary Sclerosing Cholangitis (PSC),Cholangiocarcinoma,Autoimmune Hepatitis (AIH) with Biliary Involvement,Cholangiocarcinoma,Hard
+gemma-3-27b-it,HC092,1,Wernicke Encephalopathy,Hepatic Encephalopathy,Sepsis/Encephalitis (rule out),Wernicke's encephalopathy,Hard
+gemma-3-27b-it,HC092,2,Wernicke’s Encephalopathy,Hepatic Encephalopathy,Sepsis with Encephalopathy,Wernicke's encephalopathy,Hard
+gemma-3-27b-it,HC092,3,Wernicke Encephalopathy,Hepatic Encephalopathy,Sepsis with Encephalopathy,Wernicke's encephalopathy,Hard
+gemma-3-27b-it,HC092,4,Wernicke Encephalopathy,Hepatic Encephalopathy,Sepsis with Encephalopathy,Wernicke's encephalopathy,Hard
+gemma-3-27b-it,HC092,5,Wernicke Encephalopathy,Hepatic Encephalopathy,Sepsis with Encephalopathy,Wernicke's encephalopathy,Hard
+gemma-3-27b-it,HC093,1,Acute Lymphoblastic Leukemia (ALL),Juvenile Idiopathic Arthritis (JIA),Infectious Mononucleosis,Acute lymphoblastic leukemia,Moderate
+gemma-3-27b-it,HC093,2,Acute Lymphoblastic Leukemia (ALL),Juvenile Idiopathic Arthritis (JIA),Lymphoma,Acute lymphoblastic leukemia,Moderate
+gemma-3-27b-it,HC093,3,Acute Lymphoblastic Leukemia (ALL),Juvenile Idiopathic Arthritis (JIA),Lymphoma,Acute lymphoblastic leukemia,Moderate
+gemma-3-27b-it,HC093,4,Acute Lymphoblastic Leukemia (ALL),Juvenile Idiopathic Arthritis (JIA),Infectious Mononucleosis,Acute lymphoblastic leukemia,Moderate
+gemma-3-27b-it,HC093,5,Acute Lymphoblastic Leukemia (ALL),Juvenile Idiopathic Arthritis (JIA),Lymphoma,Acute lymphoblastic leukemia,Moderate
+gemma-3-27b-it,HC094,1,Hypertrophic Cardiomyopathy (HCM),Aortic Stenosis,Angina (Stable or Variant),Bicuspid aortic valve,Hard
+gemma-3-27b-it,HC094,2,Hypertrophic Cardiomyopathy (HCM),Aortic Stenosis,Angina (likely stable angina),Bicuspid aortic valve,Hard
+gemma-3-27b-it,HC094,3,Hypertrophic Cardiomyopathy (HCM),Aortic Stenosis,Angina (likely stable angina),Bicuspid aortic valve,Hard
+gemma-3-27b-it,HC094,4,Hypertrophic Cardiomyopathy (HCM),Aortic Stenosis,Angina (Stable or Variant),Bicuspid aortic valve,Hard
+gemma-3-27b-it,HC094,5,Hypertrophic Cardiomyopathy (HCM),Aortic Stenosis,Angina/Coronary Artery Disease,Bicuspid aortic valve,Hard
+gemma-3-27b-it,HC095,1,Hemolytic Uremic Syndrome (HUS),Thrombotic Thrombocytopenic Purpura (TTP),Severe Gastroenteritis with Dehydration & Secondary Complications,Escherichia-induced hemolytic uremic syndrome,Hard
+gemma-3-27b-it,HC095,2,Hemolytic Uremic Syndrome (HUS),Shiga toxin-producing Escherichia coli (STEC) Infection,Thrombotic Thrombocytopenic Purpura (TTP),Escherichia-induced hemolytic uremic syndrome,Hard
+gemma-3-27b-it,HC095,3,Hemolytic Uremic Syndrome (HUS),Thrombotic Thrombocytopenic Purpura (TTP),Severe Gastroenteritis with Dehydration & Secondary Kidney Injury,Escherichia-induced hemolytic uremic syndrome,Hard
+gemma-3-27b-it,HC095,4,Hemolytic Uremic Syndrome (HUS),Shiga toxin-producing E,Thrombotic Thrombocytopenic Purpura (TTP),Escherichia-induced hemolytic uremic syndrome,Hard
+gemma-3-27b-it,HC095,5,Hemolytic Uremic Syndrome (HUS),Thrombotic Thrombocytopenic Purpura (TTP),Severe Bacterial Gastroenteritis with Dehydration & Secondary Complications,Escherichia-induced hemolytic uremic syndrome,Hard
+gemma-3-27b-it,HC096,1,Paraneoplastic Syndrome (specifically associated with anti-Yo antibodies),Wernicke's Encephalopathy,Multiple Sclerosis (MS),Pineal tumor,Hard
+gemma-3-27b-it,HC096,2,Paraneoplastic Cerebellar Degeneration,Wernicke's Encephalopathy,Multiple Sclerosis,Pineal tumor,Hard
+gemma-3-27b-it,HC096,3,Paraneoplastic Cerebellar Degeneration,Wernicke's Encephalopathy,Multiple Sclerosis,Pineal tumor,Hard
+gemma-3-27b-it,HC096,4,Paraneoplastic Syndrome (specifically associated with anti-Yo antibodies),Wernicke's Encephalopathy,Multiple Sclerosis,Pineal tumor,Hard
+gemma-3-27b-it,HC096,5,Paraneoplastic Cerebellar Degeneration,Wernicke Encephalopathy,Multiple Sclerosis,Pineal tumor,Hard
+gemma-3-27b-it,HC097,1,Perforated Peptic Ulcer Disease with Subsequent Sepsis,Severe Peptic Ulcer Disease with Ongoing Bleeding & Transfusion Reaction,Stress Gastritis/Duodenitis with Severe Bleeding,Febrile nonhemolytic reaction,Hard
+gemma-3-27b-it,HC097,2,Perforated Peptic Ulcer with Subsequent Sepsis,Severe Peptic Ulcer Disease with Ongoing Bleeding & Transfusion Reaction,Stress Gastritis/Duodenitis with Severe Bleeding,Febrile nonhemolytic reaction,Hard
+gemma-3-27b-it,HC097,3,Perforated Peptic Ulcer with Subsequent Sepsis,Severe Peptic Ulcer Disease with Ongoing Bleeding & Secondary Infection,Stress Gastritis/Duodenitis with Severe Bleeding & Possible Aspiration Pneumonia,Febrile nonhemolytic reaction,Hard
+gemma-3-27b-it,HC097,4,Perforated Peptic Ulcer with Subsequent Sepsis,Stress Gastropathy/Ulcer with Bleeding & Early Sepsis,Acute Gastritis with Severe Bleeding & Possible Secondary Infection,Febrile nonhemolytic reaction,Hard
+gemma-3-27b-it,HC097,5,Perforated Peptic Ulcer with Subsequent Sepsis,Severe Peptic Ulcer Disease with Hemorrhage & Post-Procedure Inflammatory Response,Stress Gastritis/Duodenitis with Hemorrhage,Febrile nonhemolytic reaction,Hard
+gemma-3-27b-it,HC098,1,Acute Cholecystitis (with possible perforation),Acute Pancreatitis,Peptic Ulcer Disease (PUD) with Perforation,Emphysematous cholecystitis,Hard
+gemma-3-27b-it,HC098,2,Emphysematous Cholecystitis,Acute Cholecystitis,Perforated Viscus (specifically duodenal ulcer),Emphysematous cholecystitis,Hard
+gemma-3-27b-it,HC098,3,Emphysematous Cholecystitis,Acute Cholecystitis,Perforated Peptic Ulcer,Emphysematous cholecystitis,Hard
+gemma-3-27b-it,HC098,4,Acute Cholecystitis (with possible perforation),Acute Pancreatitis,Perforated Viscus (Non-specific),Emphysematous cholecystitis,Hard
+gemma-3-27b-it,HC098,5,Emphysematous Cholecystitis,Acute Cholecystitis,Perforated Peptic Ulcer,Emphysematous cholecystitis,Hard
+gemma-3-27b-it,HC099,1,Sjögren’s Syndrome,Rheumatoid Arthritis (with secondary Sjogren’s),Systemic Lupus Erythematosus (SLE),Primary Sjogren’s syndrome,Moderate
+gemma-3-27b-it,HC099,2,Sjögren's Syndrome,Rheumatoid Arthritis with Secondary Sjögren’s Syndrome,Autoimmune Disorder,Primary Sjogren’s syndrome,Moderate
+gemma-3-27b-it,HC099,3,Sjögren’s Syndrome,Rheumatoid Arthritis with Secondary Sjögren’s,Systemic Lupus Erythematosus (SLE),Primary Sjogren’s syndrome,Moderate
+gemma-3-27b-it,HC099,4,Sjögren’s Syndrome,Secondary Sjögren's Syndrome,Autoimmune-related Xerostomia/Keratoconjunctivitis Sicca,Primary Sjogren’s syndrome,Moderate
+gemma-3-27b-it,HC099,5,Sjögren’s Syndrome,Rheumatoid Arthritis with Secondary Sjögren's Syndrome,Systemic Lupus Erythematosus (SLE),Primary Sjogren’s syndrome,Moderate
+gemma-3-27b-it,HC100,1,Immune Thrombocytopenic Purpura (ITP),Henoch-Schönlein Purpura (HSP),Severe Eczema with Excoriations/Secondary Infection,Wiskott-Aldrich syndrome,Hard
+gemma-3-27b-it,HC100,2,Immune Thrombocytopenic Purpura (ITP),Henoch-Schönlein Purpura (HSP),Leukemia,Wiskott-Aldrich syndrome,Hard
+gemma-3-27b-it,HC100,3,Immune Thrombocytopenic Purpura (ITP),Henoch-Schönlein Purpura (HSP),Leukemia,Wiskott-Aldrich syndrome,Hard
+gemma-3-27b-it,HC100,4,Henoch-Schönlein Purpura (HSP),Immune Thrombocytopenic Purpura (ITP),Leukemia,Wiskott-Aldrich syndrome,Hard
+gemma-3-27b-it,HC100,5,Immune Thrombocytopenic Purpura (ITP),Hemolytic Uremic Syndrome (HUS),Wiskott-Aldrich Syndrome,Wiskott-Aldrich syndrome,Hard
+medgemma-4b-it,HC001,1,Peripheral artery disease (PAD) with claudication,Nerve entrapment,Diabetic neuropathy,Femoropopliteal artery stenosis,Hard
+medgemma-4b-it,HC001,2,Peripheral artery disease (PAD) with claudication,Nerve entrapment,Diabetic neuropathy,Femoropopliteal artery stenosis,Hard
+medgemma-4b-it,HC001,3,Peripheral artery disease (PAD) with claudication,Nerve entrapment,Diabetic neuropathy,Femoropopliteal artery stenosis,Hard
+medgemma-4b-it,HC001,4,Peripheral artery disease (PAD) with claudication,Nerve entrapment,Diabetic neuropathy,Femoropopliteal artery stenosis,Hard
+medgemma-4b-it,HC001,5,Peripheral artery disease (PAD) with claudication,Nerve entrapment,Diabetic neuropathy,Femoropopliteal artery stenosis,Hard
+medgemma-4b-it,HC002,1,Hemolytic Uremic Syndrome (HUS),TTP (Thrombotic Thrombocytopenic Purpura),DIC (Disseminated Intravascular Coagulation),Hemolytic uremic syndrome,Hard
+medgemma-4b-it,HC002,2,Hemolytic Uremic Syndrome (HUS),TTP (Thrombotic Thrombocytopenic Purpura),DIC (Disseminated Intravascular Coagulation),Hemolytic uremic syndrome,Hard
+medgemma-4b-it,HC002,3,Hemolytic Uremic Syndrome (HUS),TTP (Thrombotic Thrombocytopenic Purpura),DIC (Disseminated Intravascular Coagulation),Hemolytic uremic syndrome,Hard
+medgemma-4b-it,HC002,4,Hemolytic Uremic Syndrome (HUS),TTP (Thrombotic Thrombocytopenic Purpura),DIC (Disseminated Intravascular Coagulation),Hemolytic uremic syndrome,Hard
+medgemma-4b-it,HC002,5,Hemolytic Uremic Syndrome (HUS),TTP (Thrombotic Thrombocytopenic Purpura),DIC (Disseminated Intravascular Coagulation),Hemolytic uremic syndrome,Hard
+medgemma-4b-it,HC003,1,Tension Pneumothorax,Hemothorax,Flail Chest,Thoracic aortic rupture,Hard
+medgemma-4b-it,HC003,2,Tension Pneumothorax,Hemothorax,Flail Chest,Thoracic aortic rupture,Hard
+medgemma-4b-it,HC003,3,Tension Pneumothorax,Hemothorax,Flail Chest,Thoracic aortic rupture,Hard
+medgemma-4b-it,HC003,4,Tension Pneumothorax,Hemothorax,Flail Chest,Thoracic aortic rupture,Hard
+medgemma-4b-it,HC003,5,Tension Pneumothorax,Hemothorax,Flail Chest,Thoracic aortic rupture,Hard
+medgemma-4b-it,HC004,1,Myxedema coma,Severe Hypothermia,Severe Hyponatremia,Myxedema coma,Moderate
+medgemma-4b-it,HC004,2,Myxedema coma,Severe Hypothermia,Severe Hyponatremia,Myxedema coma,Moderate
+medgemma-4b-it,HC004,3,Myxedema coma,Severe Hypothermia,Severe Hyponatremia,Myxedema coma,Moderate
+medgemma-4b-it,HC004,4,Myxedema coma,Severe Hypothermia,Severe Hyponatremia,Myxedema coma,Moderate
+medgemma-4b-it,HC004,5,Myxedema coma,Severe Hypothermia,Severe Hyponatremia,Myxedema coma,Moderate
+medgemma-4b-it,HC005,1,Breast milk jaundice,Cephalohematoma or Bruising,Infection,Biliary atresia,Hard
+medgemma-4b-it,HC005,2,Breast milk jaundice,Cephalohematoma or Bruising,Infection,Biliary atresia,Hard
+medgemma-4b-it,HC005,3,Breast milk jaundice,Cephalohematoma or Bruising,Infection,Biliary atresia,Hard
+medgemma-4b-it,HC005,4,Breast milk jaundice,Cephalohematoma or Bruising,Infection,Biliary atresia,Hard
+medgemma-4b-it,HC005,5,Breast milk jaundice,Cephalohematoma or Bruising,Infection,Biliary atresia,Hard
+medgemma-4b-it,HC006,1,"Dementia, likely Alzheimer's disease",Vascular Dementia,Frontotemporal Dementia (FTD),Frontotemporal dementia,Hard
+medgemma-4b-it,HC006,2,"Dementia, likely Alzheimer's disease",Vascular Dementia,Frontotemporal Dementia (FTD),Frontotemporal dementia,Hard
+medgemma-4b-it,HC006,3,"Dementia, likely Alzheimer's disease",Vascular Dementia,Frontotemporal Dementia (FTD),Frontotemporal dementia,Hard
+medgemma-4b-it,HC006,4,"Dementia, likely Alzheimer's disease",Vascular Dementia,Frontotemporal Dementia (FTD),Frontotemporal dementia,Hard
+medgemma-4b-it,HC006,5,"Dementia, likely Alzheimer's disease",Vascular Dementia,Frontotemporal Dementia (FTD),Frontotemporal dementia,Hard
+medgemma-4b-it,HC007,1,Primary Hyperparathyroidism,Familial hypocalciuric hypercalcemia (FHH),Vitamin D toxicity,Bartter's syndrome,Hard
+medgemma-4b-it,HC007,2,Primary Hyperparathyroidism,Familial hypocalciuric hypercalcemia (FHH),Vitamin D toxicity,Bartter's syndrome,Hard
+medgemma-4b-it,HC007,3,Primary Hyperparathyroidism,Familial hypocalciuric hypercalcemia (FHH),Vitamin D toxicity,Bartter's syndrome,Hard
+medgemma-4b-it,HC007,4,Primary Hyperparathyroidism,Familial hypocalciuric hypercalcemia (FHH),Vitamin D toxicity,Bartter's syndrome,Hard
+medgemma-4b-it,HC007,5,Primary Hyperparathyroidism,Familial hypocalciuric hypercalcemia (FHH),Vitamin D toxicity,Bartter's syndrome,Hard
+medgemma-4b-it,HC008,1,Asbestosis,Idiopathic Pulmonary Fibrosis (IPF),Hypersensitivity Pneumonitis,Silicosis,Moderate
+medgemma-4b-it,HC008,2,Asbestosis,Idiopathic Pulmonary Fibrosis (IPF),Hypersensitivity Pneumonitis,Silicosis,Moderate
+medgemma-4b-it,HC008,3,Asbestosis,Idiopathic Pulmonary Fibrosis (IPF),Hypersensitivity Pneumonitis,Silicosis,Moderate
+medgemma-4b-it,HC008,4,Asbestosis,Idiopathic Pulmonary Fibrosis (IPF),Hypersensitivity Pneumonitis,Silicosis,Moderate
+medgemma-4b-it,HC008,5,Asbestosis,Idiopathic Pulmonary Fibrosis (IPF),Hypersensitivity Pneumonitis,Silicosis,Moderate
+medgemma-4b-it,HC009,1,Rotator Cuff Impingement (Shoulder Impingement Syndrome),Bursitis,Frozen Shoulder (Adhesive Capsulitis),Rotator cuff injury,Hard
+medgemma-4b-it,HC009,2,Rotator Cuff Impingement (Shoulder Impingement Syndrome),Bursitis,Frozen Shoulder (Adhesive Capsulitis),Rotator cuff injury,Hard
+medgemma-4b-it,HC009,3,Rotator Cuff Impingement (Shoulder Impingement Syndrome),Bursitis,Frozen Shoulder (Adhesive Capsulitis),Rotator cuff injury,Hard
+medgemma-4b-it,HC009,4,Rotator Cuff Impingement (Shoulder Impingement Syndrome),Bursitis,Frozen Shoulder (Adhesive Capsulitis),Rotator cuff injury,Hard
+medgemma-4b-it,HC009,5,Rotator Cuff Impingement (Shoulder Impingement Syndrome),Bursitis,Frozen Shoulder (Adhesive Capsulitis),Rotator cuff injury,Hard
+medgemma-4b-it,HC010,1,Chronic Kidney Disease (CKD) Stage 3b,Acute Kidney Injury (AKI),Other causes of renal insufficiency,Chronic kidney failure,Moderate
+medgemma-4b-it,HC010,2,Chronic Kidney Disease (CKD) Stage 3b,Acute Kidney Injury (AKI),Other causes of renal insufficiency,Chronic kidney failure,Moderate
+medgemma-4b-it,HC010,3,Chronic Kidney Disease (CKD) Stage 3b,Acute Kidney Injury (AKI),Other causes of renal insufficiency,Chronic kidney failure,Moderate
+medgemma-4b-it,HC010,4,Chronic Kidney Disease (CKD) Stage 3b,Acute Kidney Injury (AKI),Other causes of renal insufficiency,Chronic kidney failure,Moderate
+medgemma-4b-it,HC010,5,Chronic Kidney Disease (CKD) Stage 3b,Acute Kidney Injury (AKI),Other causes of renal insufficiency,Chronic kidney failure,Moderate
+medgemma-4b-it,HC011,1,Acute Cholecystitis (Inflammation of the gallbladder),Pyogenic Peritonitis,Other causes of right upper quadrant pain,Acalculous cholecystitis,Hard
+medgemma-4b-it,HC011,2,Acute Cholecystitis (Inflammation of the gallbladder),Pyogenic Peritonitis,Other causes of right upper quadrant pain,Acalculous cholecystitis,Hard
+medgemma-4b-it,HC011,3,Acute Cholecystitis (Inflammation of the gallbladder),Pyogenic Peritonitis,Other causes of right upper quadrant pain,Acalculous cholecystitis,Hard
+medgemma-4b-it,HC011,4,Acute Cholecystitis (Inflammation of the gallbladder),Pyogenic Peritonitis,Other causes of right upper quadrant pain,Acalculous cholecystitis,Hard
+medgemma-4b-it,HC011,5,Acute Cholecystitis (Inflammation of the gallbladder),Pyogenic Peritonitis,Other causes of right upper quadrant pain,Acalculous cholecystitis,Hard
+medgemma-4b-it,HC012,1,Dengue fever,Other viral infections,Rocky Mountain Spotted Fever,Chikungunya,Hard
+medgemma-4b-it,HC012,2,Dengue fever,Other viral infections,Rocky Mountain Spotted Fever,Chikungunya,Hard
+medgemma-4b-it,HC012,3,Dengue fever,Other viral infections,Rocky Mountain Spotted Fever,Chikungunya,Hard
+medgemma-4b-it,HC012,4,Dengue fever,Other viral infections,Rocky Mountain Spotted Fever,Chikungunya,Hard
+medgemma-4b-it,HC012,5,Dengue fever,Other viral infections,Rocky Mountain Spotted Fever,Chikungunya,Hard
+medgemma-4b-it,HC013,1,Coarctation of the Aorta,Aortic dissection,Renal artery stenosis,Coarctation of the aorta,Moderate
+medgemma-4b-it,HC013,2,Coarctation of the Aorta,Aortic dissection,Renal artery stenosis,Coarctation of the aorta,Moderate
+medgemma-4b-it,HC013,3,Coarctation of the Aorta,Aortic dissection,Renal artery stenosis,Coarctation of the aorta,Moderate
+medgemma-4b-it,HC013,4,Coarctation of the Aorta,Aortic dissection,Renal artery stenosis,Coarctation of the aorta,Moderate
+medgemma-4b-it,HC013,5,Coarctation of the Aorta,Aortic dissection,Renal artery stenosis,Coarctation of the aorta,Moderate
+medgemma-4b-it,HC014,1,"Systemic Scleroderma (specifically, the limited cutaneous form, also known as CREST syndrome)",Mixed Connective Tissue Disease (MCTD),Polymyositis/Dermatomyositis,Mixed connective tissue disease,Hard
+medgemma-4b-it,HC014,2,"Systemic Scleroderma (specifically, the limited cutaneous form, also known as CREST syndrome)",Mixed Connective Tissue Disease (MCTD),Polymyositis/Dermatomyositis,Mixed connective tissue disease,Hard
+medgemma-4b-it,HC014,3,"Systemic Scleroderma (specifically, the limited cutaneous form, also known as CREST syndrome)",Mixed Connective Tissue Disease (MCTD),Polymyositis/Dermatomyositis,Mixed connective tissue disease,Hard
+medgemma-4b-it,HC014,4,"Systemic Scleroderma (specifically, the limited cutaneous form, also known as CREST syndrome)",Mixed Connective Tissue Disease (MCTD),Polymyositis/Dermatomyositis,Mixed connective tissue disease,Hard
+medgemma-4b-it,HC014,5,"Systemic Scleroderma (specifically, the limited cutaneous form, also known as CREST syndrome)",Mixed Connective Tissue Disease (MCTD),Polymyositis/Dermatomyositis,Mixed connective tissue disease,Hard
+medgemma-4b-it,HC015,1,"Bipolar I Disorder, with a history of psychosis",Bipolar II Disorder,Cyclothymic Disorder,Bipolar II disorder,Hard
+medgemma-4b-it,HC015,2,"Bipolar I Disorder, with a history of psychosis",Bipolar II Disorder,Cyclothymic Disorder,Bipolar II disorder,Hard
+medgemma-4b-it,HC015,3,"Bipolar I Disorder, with a history of psychosis",Bipolar II Disorder,Cyclothymic Disorder,Bipolar II disorder,Hard
+medgemma-4b-it,HC015,4,"Bipolar I Disorder, with a history of psychosis",Bipolar II Disorder,Cyclothymic Disorder,Bipolar II disorder,Hard
+medgemma-4b-it,HC015,5,"Bipolar I Disorder, with a history of psychosis",Bipolar II Disorder,Cyclothymic Disorder,Bipolar II disorder,Hard
+medgemma-4b-it,HC016,1,Polycystic Kidney Disease (PKD),Autosomal Dominant Polycystic Kidney Disease (ADPKD),Other less common forms of PKD,Autosomal dominant polycystic kidney disease,Moderate
+medgemma-4b-it,HC016,2,Polycystic Kidney Disease (PKD),Autosomal Dominant Polycystic Kidney Disease (ADPKD),Other less common forms of PKD,Autosomal dominant polycystic kidney disease,Moderate
+medgemma-4b-it,HC016,3,Polycystic Kidney Disease (PKD),Autosomal Dominant Polycystic Kidney Disease (ADPKD),Other less common forms of PKD,Autosomal dominant polycystic kidney disease,Moderate
+medgemma-4b-it,HC016,4,Polycystic Kidney Disease (PKD),Autosomal Dominant Polycystic Kidney Disease (ADPKD),Other less common forms of PKD,Autosomal dominant polycystic kidney disease,Moderate
+medgemma-4b-it,HC016,5,Polycystic Kidney Disease (PKD),Autosomal Dominant Polycystic Kidney Disease (ADPKD),Other less common forms of PKD,Autosomal dominant polycystic kidney disease,Moderate
+medgemma-4b-it,HC017,1,Hypertrophic Cardiomyopathy (HCM),Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Mitral Valve Prolapse (MVP),Hypertrophic cardiomyopathy,Hard
+medgemma-4b-it,HC017,2,Hypertrophic Cardiomyopathy (HCM),Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Mitral Valve Prolapse (MVP),Hypertrophic cardiomyopathy,Hard
+medgemma-4b-it,HC017,3,Hypertrophic Cardiomyopathy (HCM),Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Mitral Valve Prolapse (MVP),Hypertrophic cardiomyopathy,Hard
+medgemma-4b-it,HC017,4,Hypertrophic Cardiomyopathy (HCM),Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Mitral Valve Prolapse (MVP),Hypertrophic cardiomyopathy,Hard
+medgemma-4b-it,HC017,5,Hypertrophic Cardiomyopathy (HCM),Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC),Mitral Valve Prolapse (MVP),Hypertrophic cardiomyopathy,Hard
+medgemma-4b-it,HC018,1,Polymyositis,Dermatomyositis,Inclusion Body Myositis (IBM),Polymyositis,Moderate
+medgemma-4b-it,HC018,2,Polymyositis,Dermatomyositis,Inclusion Body Myositis (IBM),Polymyositis,Moderate
+medgemma-4b-it,HC018,3,Polymyositis,Dermatomyositis,Inclusion Body Myositis (IBM),Polymyositis,Moderate
+medgemma-4b-it,HC018,4,Polymyositis,Dermatomyositis,Inclusion Body Myositis (IBM),Polymyositis,Moderate
+medgemma-4b-it,HC018,5,Polymyositis,Dermatomyositis,Inclusion Body Myositis (IBM),Polymyositis,Moderate
+medgemma-4b-it,HC019,1,"Thyroid nodule, likely a benign thyroid nodule (e.g., colloid nodule or follicular adenoma) with possible microcalcifications",Thyroid cancer,Lymphoma,Papillary carcinoma of the thyroid,Moderate
+medgemma-4b-it,HC019,2,"Thyroid nodule, likely a benign thyroid nodule (e.g., colloid nodule or follicular adenoma) with possible microcalcifications",Thyroid cancer,Lymphoma,Papillary carcinoma of the thyroid,Moderate
+medgemma-4b-it,HC019,3,"Thyroid nodule, likely a benign thyroid nodule (e.g., colloid nodule or follicular adenoma) with possible microcalcifications",Thyroid cancer,Lymphoma,Papillary carcinoma of the thyroid,Moderate
+medgemma-4b-it,HC019,4,"Thyroid nodule, likely a benign thyroid nodule (e.g., colloid nodule or follicular adenoma) with possible microcalcifications",Thyroid cancer,Lymphoma,Papillary carcinoma of the thyroid,Moderate
+medgemma-4b-it,HC019,5,"Thyroid nodule, likely a benign thyroid nodule (e.g., colloid nodule or follicular adenoma) with possible microcalcifications",Thyroid cancer,Lymphoma,Papillary carcinoma of the thyroid,Moderate
+medgemma-4b-it,HC020,1,Bacterial Vaginosis (BV),Trichomoniasis,Candidiasis (Yeast Infection),Trichomonal vaginitis,Moderate
+medgemma-4b-it,HC020,2,Bacterial Vaginosis (BV),Trichomoniasis,Candidiasis (Yeast Infection),Trichomonal vaginitis,Moderate
+medgemma-4b-it,HC020,3,Bacterial Vaginosis (BV),Trichomoniasis,Candidiasis (Yeast Infection),Trichomonal vaginitis,Moderate
+medgemma-4b-it,HC020,4,Bacterial Vaginosis (BV),Trichomoniasis,Candidiasis (Yeast Infection),Trichomonal vaginitis,Moderate
+medgemma-4b-it,HC020,5,Bacterial Vaginosis (BV),Trichomoniasis,Candidiasis (Yeast Infection),Trichomonal vaginitis,Moderate
+medgemma-4b-it,HC021,1,Coccidioidomycosis (Valley Fever),Tuberculosis (TB),Fungal infections other than Coccidioides,Valley fever,Hard
+medgemma-4b-it,HC021,2,Coccidioidomycosis (Valley Fever),Tuberculosis (TB),Fungal infections other than Coccidioides,Valley fever,Hard
+medgemma-4b-it,HC021,3,Coccidioidomycosis (Valley Fever),Tuberculosis (TB),Fungal infections other than Coccidioides,Valley fever,Hard
+medgemma-4b-it,HC021,4,Coccidioidomycosis (Valley Fever),Tuberculosis (TB),Fungal infections other than Coccidioides,Valley fever,Hard
+medgemma-4b-it,HC021,5,Coccidioidomycosis (Valley Fever),Tuberculosis (TB),Fungal infections other than Coccidioides,Valley fever,Hard
+medgemma-4b-it,HC022,1,Kidney stone (Nephrolithiasis),Urinary tract infection (UTI),Glomerulonephritis,Papillary necrosis,Hard
+medgemma-4b-it,HC022,2,Kidney stone (Nephrolithiasis),Urinary tract infection (UTI),Glomerulonephritis,Papillary necrosis,Hard
+medgemma-4b-it,HC022,3,Kidney stone (Nephrolithiasis),Urinary tract infection (UTI),Glomerulonephritis,Papillary necrosis,Hard
+medgemma-4b-it,HC022,4,Kidney stone (Nephrolithiasis),Urinary tract infection (UTI),Glomerulonephritis,Papillary necrosis,Hard
+medgemma-4b-it,HC022,5,Kidney stone (Nephrolithiasis),Urinary tract infection (UTI),Glomerulonephritis,Papillary necrosis,Hard
+medgemma-4b-it,HC023,1,Vascular Dementia (likely due to a combination of prior strokes and/or small vessel disease),Alzheimer's Disease,Lewy Body Dementia,Vascular dementia,Hard
+medgemma-4b-it,HC023,2,Vascular Dementia (likely due to a combination of prior strokes and/or small vessel disease),Alzheimer's Disease,Lewy Body Dementia,Vascular dementia,Hard
+medgemma-4b-it,HC023,3,Vascular Dementia (likely due to a combination of prior strokes and/or small vessel disease),Alzheimer's Disease,Lewy Body Dementia,Vascular dementia,Hard
+medgemma-4b-it,HC023,4,Vascular Dementia (likely due to a combination of prior strokes and/or small vessel disease),Alzheimer's Disease,Lewy Body Dementia,Vascular dementia,Hard
+medgemma-4b-it,HC023,5,Vascular Dementia (likely due to a combination of prior strokes and/or small vessel disease),Alzheimer's Disease,Lewy Body Dementia,Vascular dementia,Hard
+medgemma-4b-it,HC024,1,Spinal Stenosis,Cauda Equina Syndrome,Herniated Disc,Spinal stenosis,Hard
+medgemma-4b-it,HC024,2,Spinal Stenosis,Cauda Equina Syndrome,Herniated Disc,Spinal stenosis,Hard
+medgemma-4b-it,HC024,3,Spinal Stenosis,Cauda Equina Syndrome,Herniated Disc,Spinal stenosis,Hard
+medgemma-4b-it,HC024,4,Spinal Stenosis,Cauda Equina Syndrome,Herniated Disc,Spinal stenosis,Hard
+medgemma-4b-it,HC024,5,Spinal Stenosis,Cauda Equina Syndrome,Herniated Disc,Spinal stenosis,Hard
+medgemma-4b-it,HC025,1,Central Retinal Artery Occlusion (CRAO),Branch Retinal Artery Occlusion (BRAO),Central Retinal Vein Occlusion (CRVO),Central retinal artery occlusion,Moderate
+medgemma-4b-it,HC025,2,Central Retinal Artery Occlusion (CRAO),Branch Retinal Artery Occlusion (BRAO),Central Retinal Vein Occlusion (CRVO),Central retinal artery occlusion,Moderate
+medgemma-4b-it,HC025,3,Central Retinal Artery Occlusion (CRAO),Branch Retinal Artery Occlusion (BRAO),Central Retinal Vein Occlusion (CRVO),Central retinal artery occlusion,Moderate
+medgemma-4b-it,HC025,4,Central Retinal Artery Occlusion (CRAO),Branch Retinal Artery Occlusion (BRAO),Central Retinal Vein Occlusion (CRVO),Central retinal artery occlusion,Moderate
+medgemma-4b-it,HC025,5,Central Retinal Artery Occlusion (CRAO),Branch Retinal Artery Occlusion (BRAO),Central Retinal Vein Occlusion (CRVO),Central retinal artery occlusion,Moderate
+medgemma-4b-it,HC026,1,Trigeminal Neuralgia,Cluster headache,Temporomandibular joint (TMJ) disorder,Temporomandibular joint dysfunction,Hard
+medgemma-4b-it,HC026,2,Trigeminal Neuralgia,Cluster headache,Temporomandibular joint (TMJ) disorder,Temporomandibular joint dysfunction,Hard
+medgemma-4b-it,HC026,3,Trigeminal Neuralgia,Cluster headache,Temporomandibular joint (TMJ) disorder,Temporomandibular joint dysfunction,Hard
+medgemma-4b-it,HC026,4,Trigeminal Neuralgia,Cluster headache,Temporomandibular joint (TMJ) disorder,Temporomandibular joint dysfunction,Hard
+medgemma-4b-it,HC026,5,Trigeminal Neuralgia,Cluster headache,Temporomandibular joint (TMJ) disorder,Temporomandibular joint dysfunction,Hard
+medgemma-4b-it,HC027,1,Primary Biliary Cholangitis (PBC),Primary Sclerosing Cholangitis (PSC),Drug-induced liver injury (DILI),Primary biliary cirrhosis,Moderate
+medgemma-4b-it,HC027,2,Primary Biliary Cholangitis (PBC),Primary Sclerosing Cholangitis (PSC),Drug-induced liver injury (DILI),Primary biliary cirrhosis,Moderate
+medgemma-4b-it,HC027,3,Primary Biliary Cholangitis (PBC),Primary Sclerosing Cholangitis (PSC),Drug-induced liver injury (DILI),Primary biliary cirrhosis,Moderate
+medgemma-4b-it,HC027,4,Primary Biliary Cholangitis (PBC),Primary Sclerosing Cholangitis (PSC),Drug-induced liver injury (DILI),Primary biliary cirrhosis,Moderate
+medgemma-4b-it,HC027,5,Primary Biliary Cholangitis (PBC),Primary Sclerosing Cholangitis (PSC),Drug-induced liver injury (DILI),Primary biliary cirrhosis,Moderate
+medgemma-4b-it,HC028,1,Pneumonia,Atelectasis,Pleural effusion,Pneumonia,Hard
+medgemma-4b-it,HC028,2,Pneumonia,Atelectasis,Pleural effusion,Pneumonia,Hard
+medgemma-4b-it,HC028,3,Pneumonia,Atelectasis,Pleural effusion,Pneumonia,Hard
+medgemma-4b-it,HC028,4,Pneumonia,Atelectasis,Pleural effusion,Pneumonia,Hard
+medgemma-4b-it,HC028,5,Pneumonia,Atelectasis,Pleural effusion,Pneumonia,Hard
+medgemma-4b-it,HC029,1,Grief-related Psychotic Disorder (also known as Complicated Grief Disorder with Psychotic Features),Major Depressive Disorder with Psychotic Features,Adjustment Disorder with Mixed Anxiety and Depressed Mood with Psychotic Features,Brief psychotic disorder,Hard
+medgemma-4b-it,HC029,2,Grief-related Psychotic Disorder (also known as Complicated Grief Disorder with Psychotic Features),Major Depressive Disorder with Psychotic Features,Adjustment Disorder with Mixed Anxiety and Depressed Mood with Psychotic Features,Brief psychotic disorder,Hard
+medgemma-4b-it,HC029,3,Grief-related Psychotic Disorder (also known as Complicated Grief Disorder with Psychotic Features),Major Depressive Disorder with Psychotic Features,Adjustment Disorder with Mixed Anxiety and Depressed Mood with Psychotic Features,Brief psychotic disorder,Hard
+medgemma-4b-it,HC029,4,Grief-related Psychotic Disorder (also known as Complicated Grief Disorder with Psychotic Features),Major Depressive Disorder with Psychotic Features,Adjustment Disorder with Mixed Anxiety and Depressed Mood with Psychotic Features,Brief psychotic disorder,Hard
+medgemma-4b-it,HC029,5,Grief-related Psychotic Disorder (also known as Complicated Grief Disorder with Psychotic Features),Major Depressive Disorder with Psychotic Features,Adjustment Disorder with Mixed Anxiety and Depressed Mood with Psychotic Features,Brief psychotic disorder,Hard
+medgemma-4b-it,HC030,1,Persistent Pneumothorax,Bronchopleural Fistula (BPF),Continued Lung Injury,Tracheobronchial rupture,Hard
+medgemma-4b-it,HC030,2,Persistent Pneumothorax,Bronchopleural Fistula (BPF),Continued Lung Injury,Tracheobronchial rupture,Hard
+medgemma-4b-it,HC030,3,Persistent Pneumothorax,Bronchopleural Fistula (BPF),Continued Lung Injury,Tracheobronchial rupture,Hard
+medgemma-4b-it,HC030,4,Persistent Pneumothorax,Bronchopleural Fistula (BPF),Continued Lung Injury,Tracheobronchial rupture,Hard
+medgemma-4b-it,HC030,5,Persistent Pneumothorax,Bronchopleural Fistula (BPF),Continued Lung Injury,Tracheobronchial rupture,Hard
+medgemma-4b-it,HC031,1,Acute pericarditis,Myocardial infarction,Pneumonia,Cardiac tamponade,Moderate
+medgemma-4b-it,HC031,2,Acute pericarditis,Myocardial infarction,Pneumonia,Cardiac tamponade,Moderate
+medgemma-4b-it,HC031,3,Acute pericarditis,Myocardial infarction,Pneumonia,Cardiac tamponade,Moderate
+medgemma-4b-it,HC031,4,Acute pericarditis,Myocardial infarction,Pneumonia,Cardiac tamponade,Moderate
+medgemma-4b-it,HC031,5,Acute pericarditis,Myocardial infarction,Pneumonia,Cardiac tamponade,Moderate
+medgemma-4b-it,HC032,1,Ectopic pregnancy,False positive pregnancy test,Chemical pregnancy,Pseudocyesis,Hard
+medgemma-4b-it,HC032,2,Ectopic pregnancy,False positive pregnancy test,Chemical pregnancy,Pseudocyesis,Hard
+medgemma-4b-it,HC032,3,Ectopic pregnancy,False positive pregnancy test,Chemical pregnancy,Pseudocyesis,Hard
+medgemma-4b-it,HC032,4,Ectopic pregnancy,False positive pregnancy test,Chemical pregnancy,Pseudocyesis,Hard
+medgemma-4b-it,HC032,5,Ectopic pregnancy,False positive pregnancy test,Chemical pregnancy,Pseudocyesis,Hard
+medgemma-4b-it,HC033,1,Cardiac tumor (likely a myxoma),Mitral stenosis,Mitral regurgitation,Atrial myxoma,Hard
+medgemma-4b-it,HC033,2,Cardiac tumor (likely a myxoma),Mitral stenosis,Mitral regurgitation,Atrial myxoma,Hard
+medgemma-4b-it,HC033,3,Cardiac tumor (likely a myxoma),Mitral stenosis,Mitral regurgitation,Atrial myxoma,Hard
+medgemma-4b-it,HC033,4,Cardiac tumor (likely a myxoma),Mitral stenosis,Mitral regurgitation,Atrial myxoma,Hard
+medgemma-4b-it,HC033,5,Cardiac tumor (likely a myxoma),Mitral stenosis,Mitral regurgitation,Atrial myxoma,Hard
+medgemma-4b-it,HC034,1,Acute Hepatitis B infection,Drug-induced liver injury,Autoimmune hepatitis,Acute hepatitis B,Moderate
+medgemma-4b-it,HC034,2,Acute Hepatitis B infection,Drug-induced liver injury,Autoimmune hepatitis,Acute hepatitis B,Moderate
+medgemma-4b-it,HC034,3,Acute Hepatitis B infection,Drug-induced liver injury,Autoimmune hepatitis,Acute hepatitis B,Moderate
+medgemma-4b-it,HC034,4,Acute Hepatitis B infection,Drug-induced liver injury,Autoimmune hepatitis,Acute hepatitis B,Moderate
+medgemma-4b-it,HC034,5,Acute Hepatitis B infection,Drug-induced liver injury,Autoimmune hepatitis,Acute hepatitis B,Moderate
+medgemma-4b-it,HC035,1,Post-Traumatic Stress Disorder (PTSD),Major Depressive Disorder (MDD),Anxiety Disorder,Major depressive disorder,Hard
+medgemma-4b-it,HC035,2,Post-Traumatic Stress Disorder (PTSD),Major Depressive Disorder (MDD),Anxiety Disorder,Major depressive disorder,Hard
+medgemma-4b-it,HC035,3,Post-Traumatic Stress Disorder (PTSD),Major Depressive Disorder (MDD),Anxiety Disorder,Major depressive disorder,Hard
+medgemma-4b-it,HC035,4,Post-Traumatic Stress Disorder (PTSD),Major Depressive Disorder (MDD),Anxiety Disorder,Major depressive disorder,Hard
+medgemma-4b-it,HC035,5,Post-Traumatic Stress Disorder (PTSD),Major Depressive Disorder (MDD),Anxiety Disorder,Major depressive disorder,Hard
+medgemma-4b-it,HC036,1,Ulcerative Colitis (UC),Infectious Colitis,Inflammatory Bowel Disease (IBD),Crohn’s disease,Hard
+medgemma-4b-it,HC036,2,Ulcerative Colitis (UC),Infectious Colitis,Inflammatory Bowel Disease (IBD),Crohn’s disease,Hard
+medgemma-4b-it,HC036,3,Ulcerative Colitis (UC),Infectious Colitis,Inflammatory Bowel Disease (IBD),Crohn’s disease,Hard
+medgemma-4b-it,HC036,4,Ulcerative Colitis (UC),Infectious Colitis,Inflammatory Bowel Disease (IBD),Crohn’s disease,Hard
+medgemma-4b-it,HC036,5,Ulcerative Colitis (UC),Infectious Colitis,Inflammatory Bowel Disease (IBD),Crohn’s disease,Hard
+medgemma-4b-it,HC037,1,Waldenström macroglobulinemia (WM),Multiple Myeloma,MGUS (Monoclonal Gammopathy of Undetermined Significance),Waldenstrom’s macroglobulinemia,Hard
+medgemma-4b-it,HC037,2,Waldenström macroglobulinemia (WM),Multiple Myeloma,MGUS (Monoclonal Gammopathy of Undetermined Significance),Waldenstrom’s macroglobulinemia,Hard
+medgemma-4b-it,HC037,3,Waldenström macroglobulinemia (WM),Multiple Myeloma,MGUS (Monoclonal Gammopathy of Undetermined Significance),Waldenstrom’s macroglobulinemia,Hard
+medgemma-4b-it,HC037,4,Waldenström macroglobulinemia (WM),Multiple Myeloma,MGUS (Monoclonal Gammopathy of Undetermined Significance),Waldenstrom’s macroglobulinemia,Hard
+medgemma-4b-it,HC037,5,Waldenström macroglobulinemia (WM),Multiple Myeloma,MGUS (Monoclonal Gammopathy of Undetermined Significance),Waldenstrom’s macroglobulinemia,Hard
+medgemma-4b-it,HC038,1,Blastomycosis,Tuberculosis (TB),"Fungal infections (e.g., Aspergillosis, Coccidioidomycosis)",Histoplasmosis,Hard
+medgemma-4b-it,HC038,2,Blastomycosis,Tuberculosis (TB),"Fungal infections (e.g., Aspergillosis, Coccidioidomycosis)",Histoplasmosis,Hard
+medgemma-4b-it,HC038,3,Blastomycosis,Tuberculosis (TB),"Fungal infections (e.g., Aspergillosis, Coccidioidomycosis)",Histoplasmosis,Hard
+medgemma-4b-it,HC038,4,Blastomycosis,Tuberculosis (TB),"Fungal infections (e.g., Aspergillosis, Coccidioidomycosis)",Histoplasmosis,Hard
+medgemma-4b-it,HC038,5,Blastomycosis,Tuberculosis (TB),"Fungal infections (e.g., Aspergillosis, Coccidioidomycosis)",Histoplasmosis,Hard
+medgemma-4b-it,HC039,1,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Severe Infection,Neuroleptic malignant syndrome,Hard
+medgemma-4b-it,HC039,2,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Severe Infection,Neuroleptic malignant syndrome,Hard
+medgemma-4b-it,HC039,3,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Severe Infection,Neuroleptic malignant syndrome,Hard
+medgemma-4b-it,HC039,4,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Severe Infection,Neuroleptic malignant syndrome,Hard
+medgemma-4b-it,HC039,5,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Severe Infection,Neuroleptic malignant syndrome,Hard
+medgemma-4b-it,HC040,1,Ischemic Colitis,Ulcerative Colitis,Crohn's Disease,Ulcerative colitis,Moderate
+medgemma-4b-it,HC040,2,Ischemic Colitis,Ulcerative Colitis,Crohn's Disease,Ulcerative colitis,Moderate
+medgemma-4b-it,HC040,3,Ischemic Colitis,Ulcerative Colitis,Crohn's Disease,Ulcerative colitis,Moderate
+medgemma-4b-it,HC040,4,Ischemic Colitis,Ulcerative Colitis,Crohn's Disease,Ulcerative colitis,Moderate
+medgemma-4b-it,HC040,5,Ischemic Colitis,Ulcerative Colitis,Crohn's Disease,Ulcerative colitis,Moderate
+medgemma-4b-it,HC041,1,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Urethritis,Urological malignancy,"Chronic, non-bacterial prostatitis",Hard
+medgemma-4b-it,HC041,2,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Urethritis,Urological malignancy,"Chronic, non-bacterial prostatitis",Hard
+medgemma-4b-it,HC041,3,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Urethritis,Urological malignancy,"Chronic, non-bacterial prostatitis",Hard
+medgemma-4b-it,HC041,4,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Urethritis,Urological malignancy,"Chronic, non-bacterial prostatitis",Hard
+medgemma-4b-it,HC041,5,Chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS),Urethritis,Urological malignancy,"Chronic, non-bacterial prostatitis",Hard
+medgemma-4b-it,HC042,1,Schizophrenia,Major Depressive Disorder with Psychotic Features,Bipolar Disorder with Psychotic Features,Schizophrenia,Moderate
+medgemma-4b-it,HC042,2,Schizophrenia,Major Depressive Disorder with Psychotic Features,Bipolar Disorder with Psychotic Features,Schizophrenia,Moderate
+medgemma-4b-it,HC042,3,Schizophrenia,Major Depressive Disorder with Psychotic Features,Bipolar Disorder with Psychotic Features,Schizophrenia,Moderate
+medgemma-4b-it,HC042,4,Schizophrenia,Major Depressive Disorder with Psychotic Features,Bipolar Disorder with Psychotic Features,Schizophrenia,Moderate
+medgemma-4b-it,HC042,5,Schizophrenia,Major Depressive Disorder with Psychotic Features,Bipolar Disorder with Psychotic Features,Schizophrenia,Moderate
+medgemma-4b-it,HC043,1,Plummer-Vinson Syndrome (also known as Paterson-Brown Kelly Syndrome),Esophageal stricture,Achalasia,Plummer-Vinson syndrome,Hard
+medgemma-4b-it,HC043,2,Plummer-Vinson Syndrome (also known as Paterson-Brown Kelly Syndrome),Esophageal stricture,Achalasia,Plummer-Vinson syndrome,Hard
+medgemma-4b-it,HC043,3,Plummer-Vinson Syndrome (also known as Paterson-Brown Kelly Syndrome),Esophageal stricture,Achalasia,Plummer-Vinson syndrome,Hard
+medgemma-4b-it,HC043,4,Plummer-Vinson Syndrome (also known as Paterson-Brown Kelly Syndrome),Esophageal stricture,Achalasia,Plummer-Vinson syndrome,Hard
+medgemma-4b-it,HC043,5,Plummer-Vinson Syndrome (also known as Paterson-Brown Kelly Syndrome),Esophageal stricture,Achalasia,Plummer-Vinson syndrome,Hard
+medgemma-4b-it,HC044,1,X-linked Adrenoleukodystrophy (X-ALD),Other peroxisomal disorders,Other immunodeficiencies,Chediak-Higashi syndrome,Hard
+medgemma-4b-it,HC044,2,X-linked Adrenoleukodystrophy (X-ALD),Other peroxisomal disorders,Other immunodeficiencies,Chediak-Higashi syndrome,Hard
+medgemma-4b-it,HC044,3,X-linked Adrenoleukodystrophy (X-ALD),Other peroxisomal disorders,Other immunodeficiencies,Chediak-Higashi syndrome,Hard
+medgemma-4b-it,HC044,4,X-linked Adrenoleukodystrophy (X-ALD),Other peroxisomal disorders,Other immunodeficiencies,Chediak-Higashi syndrome,Hard
+medgemma-4b-it,HC044,5,X-linked Adrenoleukodystrophy (X-ALD),Other peroxisomal disorders,Other immunodeficiencies,Chediak-Higashi syndrome,Hard
+medgemma-4b-it,HC045,1,Adhesive Capsulitis (Frozen Shoulder),Rotator Cuff Tendinitis/Tears,Shoulder Impingement Syndrome,Adhesive capsulitis,Moderate
+medgemma-4b-it,HC045,2,Adhesive Capsulitis (Frozen Shoulder),Rotator Cuff Tendinitis/Tears,Shoulder Impingement Syndrome,Adhesive capsulitis,Moderate
+medgemma-4b-it,HC045,3,Adhesive Capsulitis (Frozen Shoulder),Rotator Cuff Tendinitis/Tears,Shoulder Impingement Syndrome,Adhesive capsulitis,Moderate
+medgemma-4b-it,HC045,4,Adhesive Capsulitis (Frozen Shoulder),Rotator Cuff Tendinitis/Tears,Shoulder Impingement Syndrome,Adhesive capsulitis,Moderate
+medgemma-4b-it,HC045,5,Adhesive Capsulitis (Frozen Shoulder),Rotator Cuff Tendinitis/Tears,Shoulder Impingement Syndrome,Adhesive capsulitis,Moderate
+medgemma-4b-it,HC046,1,Chronic Lymphocytic Leukemia (CLL),Other Lymphoproliferative Disorders,Reactive Lymphocytosis,Chronic lymphocytic leukemia (CLL),Moderate
+medgemma-4b-it,HC046,2,Chronic Lymphocytic Leukemia (CLL),Other Lymphoproliferative Disorders,Reactive Lymphocytosis,Chronic lymphocytic leukemia (CLL),Moderate
+medgemma-4b-it,HC046,3,Chronic Lymphocytic Leukemia (CLL),Other Lymphoproliferative Disorders,Reactive Lymphocytosis,Chronic lymphocytic leukemia (CLL),Moderate
+medgemma-4b-it,HC046,4,Chronic Lymphocytic Leukemia (CLL),Other Lymphoproliferative Disorders,Reactive Lymphocytosis,Chronic lymphocytic leukemia (CLL),Moderate
+medgemma-4b-it,HC046,5,Chronic Lymphocytic Leukemia (CLL),Other Lymphoproliferative Disorders,Reactive Lymphocytosis,Chronic lymphocytic leukemia (CLL),Moderate
+medgemma-4b-it,HC047,1,Ewing Sarcoma,Osteosarcoma,Metastatic disease,Ewing sarcoma,Hard
+medgemma-4b-it,HC047,2,Ewing Sarcoma,Osteosarcoma,Metastatic disease,Ewing sarcoma,Hard
+medgemma-4b-it,HC047,3,Ewing Sarcoma,Osteosarcoma,Metastatic disease,Ewing sarcoma,Hard
+medgemma-4b-it,HC047,4,Ewing Sarcoma,Osteosarcoma,Metastatic disease,Ewing sarcoma,Hard
+medgemma-4b-it,HC047,5,Ewing Sarcoma,Osteosarcoma,Metastatic disease,Ewing sarcoma,Hard
+medgemma-4b-it,HC048,1,Tetralogy of Fallot (TOF),Ventricular Septal Defect (VSD),Pulmonary Atresia,Tetralogy of Fallot,Moderate
+medgemma-4b-it,HC048,2,Tetralogy of Fallot (TOF),Ventricular Septal Defect (VSD),Pulmonary Atresia,Tetralogy of Fallot,Moderate
+medgemma-4b-it,HC048,3,Tetralogy of Fallot (TOF),Ventricular Septal Defect (VSD),Pulmonary Atresia,Tetralogy of Fallot,Moderate
+medgemma-4b-it,HC048,4,Tetralogy of Fallot (TOF),Ventricular Septal Defect (VSD),Pulmonary Atresia,Tetralogy of Fallot,Moderate
+medgemma-4b-it,HC048,5,Tetralogy of Fallot (TOF),Ventricular Septal Defect (VSD),Pulmonary Atresia,Tetralogy of Fallot,Moderate
+medgemma-4b-it,HC049,1,"Nonseminomatous germ cell tumor (specifically, a yolk sac tumor)",Seminoma,Teratoma,Yolk sac tumor,Hard
+medgemma-4b-it,HC049,2,"Nonseminomatous germ cell tumor (specifically, a yolk sac tumor)",Seminoma,Teratoma,Yolk sac tumor,Hard
+medgemma-4b-it,HC049,3,"Nonseminomatous germ cell tumor (specifically, a yolk sac tumor)",Seminoma,Teratoma,Yolk sac tumor,Hard
+medgemma-4b-it,HC049,4,"Nonseminomatous germ cell tumor (specifically, a yolk sac tumor)",Seminoma,Teratoma,Yolk sac tumor,Hard
+medgemma-4b-it,HC049,5,"Nonseminomatous germ cell tumor (specifically, a yolk sac tumor)",Seminoma,Teratoma,Yolk sac tumor,Hard
+medgemma-4b-it,HC050,1,Ductal Carcinoma In Situ (DCIS),Fibroadenoma,Intraductal Papilloma,Phyllodes tumor,Hard
+medgemma-4b-it,HC050,2,Ductal Carcinoma In Situ (DCIS),Fibroadenoma,Intraductal Papilloma,Phyllodes tumor,Hard
+medgemma-4b-it,HC050,3,Ductal Carcinoma In Situ (DCIS),Fibroadenoma,Intraductal Papilloma,Phyllodes tumor,Hard
+medgemma-4b-it,HC050,4,Ductal Carcinoma In Situ (DCIS),Fibroadenoma,Intraductal Papilloma,Phyllodes tumor,Hard
+medgemma-4b-it,HC050,5,Ductal Carcinoma In Situ (DCIS),Fibroadenoma,Intraductal Papilloma,Phyllodes tumor,Hard
+medgemma-4b-it,HC051,1,Amyotrophic Lateral Sclerosis (ALS),Spinal Muscular Atrophy (SMA),Myasthenia Gravis,Lambert-Eaton syndrome,Hard
+medgemma-4b-it,HC051,2,Amyotrophic Lateral Sclerosis (ALS),Spinal Muscular Atrophy (SMA),Myasthenia Gravis,Lambert-Eaton syndrome,Hard
+medgemma-4b-it,HC051,3,Amyotrophic Lateral Sclerosis (ALS),Spinal Muscular Atrophy (SMA),Myasthenia Gravis,Lambert-Eaton syndrome,Hard
+medgemma-4b-it,HC051,4,Amyotrophic Lateral Sclerosis (ALS),Spinal Muscular Atrophy (SMA),Myasthenia Gravis,Lambert-Eaton syndrome,Hard
+medgemma-4b-it,HC051,5,Amyotrophic Lateral Sclerosis (ALS),Spinal Muscular Atrophy (SMA),Myasthenia Gravis,Lambert-Eaton syndrome,Hard
+medgemma-4b-it,HC052,1,Bullous Pemphigoid,Pemphigus Vulgaris,Dermatitis Herpetiformis,Bullous pemphigoid,Moderate
+medgemma-4b-it,HC052,2,Bullous Pemphigoid,Pemphigus Vulgaris,Dermatitis Herpetiformis,Bullous pemphigoid,Moderate
+medgemma-4b-it,HC052,3,Bullous Pemphigoid,Pemphigus Vulgaris,Dermatitis Herpetiformis,Bullous pemphigoid,Moderate
+medgemma-4b-it,HC052,4,Bullous Pemphigoid,Pemphigus Vulgaris,Dermatitis Herpetiformis,Bullous pemphigoid,Moderate
+medgemma-4b-it,HC052,5,Bullous Pemphigoid,Pemphigus Vulgaris,Dermatitis Herpetiformis,Bullous pemphigoid,Moderate
+medgemma-4b-it,HC053,1,"Circadian Rhythm Sleep Disorder (specifically, Delayed Sleep Phase Syndrome)",Insomnia,Depression,Advanced sleep phase disorder,Hard
+medgemma-4b-it,HC053,2,"Circadian Rhythm Sleep Disorder (specifically, Delayed Sleep Phase Syndrome)",Insomnia,Depression,Advanced sleep phase disorder,Hard
+medgemma-4b-it,HC053,3,"Circadian Rhythm Sleep Disorder (specifically, Delayed Sleep Phase Syndrome)",Insomnia,Depression,Advanced sleep phase disorder,Hard
+medgemma-4b-it,HC053,4,"Circadian Rhythm Sleep Disorder (specifically, Delayed Sleep Phase Syndrome)",Insomnia,Depression,Advanced sleep phase disorder,Hard
+medgemma-4b-it,HC053,5,"Circadian Rhythm Sleep Disorder (specifically, Delayed Sleep Phase Syndrome)",Insomnia,Depression,Advanced sleep phase disorder,Hard
+medgemma-4b-it,HC054,1,Nephrotic syndrome secondary to Hodgkin's lymphoma,Minimal Change Disease,Focal Segmental Glomerulosclerosis (FSGS),Minimal change disease,Hard
+medgemma-4b-it,HC054,2,Nephrotic syndrome secondary to Hodgkin's lymphoma,Minimal Change Disease,Focal Segmental Glomerulosclerosis (FSGS),Minimal change disease,Hard
+medgemma-4b-it,HC054,3,Nephrotic syndrome secondary to Hodgkin's lymphoma,Minimal Change Disease,Focal Segmental Glomerulosclerosis (FSGS),Minimal change disease,Hard
+medgemma-4b-it,HC054,4,Nephrotic syndrome secondary to Hodgkin's lymphoma,Minimal Change Disease,Focal Segmental Glomerulosclerosis (FSGS),Minimal change disease,Hard
+medgemma-4b-it,HC054,5,Nephrotic syndrome secondary to Hodgkin's lymphoma,Minimal Change Disease,Focal Segmental Glomerulosclerosis (FSGS),Minimal change disease,Hard
+medgemma-4b-it,HC055,1,Osteochondromatosis (Osgood-Schlatter disease) of the tibial tuberosity,Patellofemoral pain syndrome (PFPS),Chondromalacia patella,Pes anserine bursitis,Hard
+medgemma-4b-it,HC055,2,Osteochondromatosis (Osgood-Schlatter disease) of the tibial tuberosity,Patellofemoral pain syndrome (PFPS),Chondromalacia patella,Pes anserine bursitis,Hard
+medgemma-4b-it,HC055,3,Osteochondromatosis (Osgood-Schlatter disease) of the tibial tuberosity,Patellofemoral pain syndrome (PFPS),Chondromalacia patella,Pes anserine bursitis,Hard
+medgemma-4b-it,HC055,4,Osteochondromatosis (Osgood-Schlatter disease) of the tibial tuberosity,Patellofemoral pain syndrome (PFPS),Chondromalacia patella,Pes anserine bursitis,Hard
+medgemma-4b-it,HC055,5,Osteochondromatosis (Osgood-Schlatter disease) of the tibial tuberosity,Patellofemoral pain syndrome (PFPS),Chondromalacia patella,Pes anserine bursitis,Hard
+medgemma-4b-it,HC056,1,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Thyroid Storm,Exertional heat stroke,Hard
+medgemma-4b-it,HC056,2,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Thyroid Storm,Exertional heat stroke,Hard
+medgemma-4b-it,HC056,3,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Thyroid Storm,Exertional heat stroke,Hard
+medgemma-4b-it,HC056,4,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Thyroid Storm,Exertional heat stroke,Hard
+medgemma-4b-it,HC056,5,Neuroleptic Malignant Syndrome (NMS),Serotonin Syndrome,Thyroid Storm,Exertional heat stroke,Hard
+medgemma-4b-it,HC057,1,Spinal Cord Injury (likely cervical),Stroke,Peripheral Neuropathy,Syringomyelia,Hard
+medgemma-4b-it,HC057,2,Spinal Cord Injury (likely cervical),Stroke,Peripheral Neuropathy,Syringomyelia,Hard
+medgemma-4b-it,HC057,3,Spinal Cord Injury (likely cervical),Stroke,Peripheral Neuropathy,Syringomyelia,Hard
+medgemma-4b-it,HC057,4,Spinal Cord Injury (likely cervical),Stroke,Peripheral Neuropathy,Syringomyelia,Hard
+medgemma-4b-it,HC057,5,Spinal Cord Injury (likely cervical),Stroke,Peripheral Neuropathy,Syringomyelia,Hard
+medgemma-4b-it,HC058,1,Post-Traumatic Stress Disorder (PTSD),Major Depressive Disorder (MDD),Anxiety Disorder (Generalized Anxiety Disorder or Panic Disorder),Posttraumatic stress disorder,Moderate
+medgemma-4b-it,HC058,2,Post-Traumatic Stress Disorder (PTSD),Major Depressive Disorder (MDD),Anxiety Disorder (Generalized Anxiety Disorder or Panic Disorder),Posttraumatic stress disorder,Moderate
+medgemma-4b-it,HC058,3,Post-Traumatic Stress Disorder (PTSD),Major Depressive Disorder (MDD),Anxiety Disorder (Generalized Anxiety Disorder or Panic Disorder),Posttraumatic stress disorder,Moderate
+medgemma-4b-it,HC058,4,Post-Traumatic Stress Disorder (PTSD),Major Depressive Disorder (MDD),Anxiety Disorder (Generalized Anxiety Disorder or Panic Disorder),Posttraumatic stress disorder,Moderate
+medgemma-4b-it,HC058,5,Post-Traumatic Stress Disorder (PTSD),Major Depressive Disorder (MDD),Anxiety Disorder (Generalized Anxiety Disorder or Panic Disorder),Posttraumatic stress disorder,Moderate
+medgemma-4b-it,HC059,1,Growth hormone deficiency (GHD),Constitutional delay of growth and puberty,Pseudohypoparathyroidism,Craniopharyngioma,Hard
+medgemma-4b-it,HC059,2,Growth hormone deficiency (GHD),Constitutional delay of growth and puberty,Pseudohypoparathyroidism,Craniopharyngioma,Hard
+medgemma-4b-it,HC059,3,Growth hormone deficiency (GHD),Constitutional delay of growth and puberty,Pseudohypoparathyroidism,Craniopharyngioma,Hard
+medgemma-4b-it,HC059,4,Growth hormone deficiency (GHD),Constitutional delay of growth and puberty,Pseudohypoparathyroidism,Craniopharyngioma,Hard
+medgemma-4b-it,HC059,5,Growth hormone deficiency (GHD),Constitutional delay of growth and puberty,Pseudohypoparathyroidism,Craniopharyngioma,Hard
+medgemma-4b-it,HC060,1,Pheochromocytoma,Hyperthyroidism,Hyperparathyroidism,Multiple endocrine neoplasia (MEN) 2A,Hard
+medgemma-4b-it,HC060,2,Pheochromocytoma,Hyperthyroidism,Hyperparathyroidism,Multiple endocrine neoplasia (MEN) 2A,Hard
+medgemma-4b-it,HC060,3,Pheochromocytoma,Hyperthyroidism,Hyperparathyroidism,Multiple endocrine neoplasia (MEN) 2A,Hard
+medgemma-4b-it,HC060,4,Pheochromocytoma,Hyperthyroidism,Hyperparathyroidism,Multiple endocrine neoplasia (MEN) 2A,Hard
+medgemma-4b-it,HC060,5,Pheochromocytoma,Hyperthyroidism,Hyperparathyroidism,Multiple endocrine neoplasia (MEN) 2A,Hard
+medgemma-4b-it,HC061,1,Staphylococcal Scalded Skin Syndrome (SSSS),Toxic Shock Syndrome (TSS),Impetigo,Scalded skin syndrome,Moderate
+medgemma-4b-it,HC061,2,Staphylococcal Scalded Skin Syndrome (SSSS),Toxic Shock Syndrome (TSS),Impetigo,Scalded skin syndrome,Moderate
+medgemma-4b-it,HC061,3,Staphylococcal Scalded Skin Syndrome (SSSS),Toxic Shock Syndrome (TSS),Impetigo,Scalded skin syndrome,Moderate
+medgemma-4b-it,HC061,4,Staphylococcal Scalded Skin Syndrome (SSSS),Toxic Shock Syndrome (TSS),Impetigo,Scalded skin syndrome,Moderate
+medgemma-4b-it,HC061,5,Staphylococcal Scalded Skin Syndrome (SSSS),Toxic Shock Syndrome (TSS),Impetigo,Scalded skin syndrome,Moderate
+medgemma-4b-it,HC062,1,Genital Warts (Condylomata Acuminata),Lichen Sclerosus,Vulvar Cancer,Lichen sclerosus,Moderate
+medgemma-4b-it,HC062,2,Genital Warts (Condylomata Acuminata),Lichen Sclerosus,Vulvar Cancer,Lichen sclerosus,Moderate
+medgemma-4b-it,HC062,3,Genital Warts (Condylomata Acuminata),Lichen Sclerosus,Vulvar Cancer,Lichen sclerosus,Moderate
+medgemma-4b-it,HC062,4,Genital Warts (Condylomata Acuminata),Lichen Sclerosus,Vulvar Cancer,Lichen sclerosus,Moderate
+medgemma-4b-it,HC062,5,Genital Warts (Condylomata Acuminata),Lichen Sclerosus,Vulvar Cancer,Lichen sclerosus,Moderate
+medgemma-4b-it,HC063,1,Syncope (fainting) likely due to vasovagal response,Carotid Sinus Hypersensitivity,Orthostatic Hypotension,Vasovagal syncope,Hard
+medgemma-4b-it,HC063,2,Syncope (fainting) likely due to vasovagal response,Carotid Sinus Hypersensitivity,Orthostatic Hypotension,Vasovagal syncope,Hard
+medgemma-4b-it,HC063,3,Syncope (fainting) likely due to vasovagal response,Carotid Sinus Hypersensitivity,Orthostatic Hypotension,Vasovagal syncope,Hard
+medgemma-4b-it,HC063,4,Syncope (fainting) likely due to vasovagal response,Carotid Sinus Hypersensitivity,Orthostatic Hypotension,Vasovagal syncope,Hard
+medgemma-4b-it,HC063,5,Syncope (fainting) likely due to vasovagal response,Carotid Sinus Hypersensitivity,Orthostatic Hypotension,Vasovagal syncope,Hard
+medgemma-4b-it,HC064,1,Delirium secondary to alcohol withdrawal and/or medication side effects,Medication-Induced Delirium,Infection,Delirium,Hard
+medgemma-4b-it,HC064,2,Delirium secondary to alcohol withdrawal and/or medication side effects,Medication-Induced Delirium,Infection,Delirium,Hard
+medgemma-4b-it,HC064,3,Delirium secondary to alcohol withdrawal and/or medication side effects,Medication-Induced Delirium,Infection,Delirium,Hard
+medgemma-4b-it,HC064,4,Delirium secondary to alcohol withdrawal and/or medication side effects,Medication-Induced Delirium,Infection,Delirium,Hard
+medgemma-4b-it,HC064,5,Delirium secondary to alcohol withdrawal and/or medication side effects,Medication-Induced Delirium,Infection,Delirium,Hard
+medgemma-4b-it,HC065,1,Schizotypal Personality Disorder,Schizophrenia Spectrum Disorders,Autism Spectrum Disorder,Schizotypal personality disorder,Hard
+medgemma-4b-it,HC065,2,Schizotypal Personality Disorder,Schizophrenia Spectrum Disorders,Autism Spectrum Disorder,Schizotypal personality disorder,Hard
+medgemma-4b-it,HC065,3,Schizotypal Personality Disorder,Schizophrenia Spectrum Disorders,Autism Spectrum Disorder,Schizotypal personality disorder,Hard
+medgemma-4b-it,HC065,4,Schizotypal Personality Disorder,Schizophrenia Spectrum Disorders,Autism Spectrum Disorder,Schizotypal personality disorder,Hard
+medgemma-4b-it,HC065,5,Schizotypal Personality Disorder,Schizophrenia Spectrum Disorders,Autism Spectrum Disorder,Schizotypal personality disorder,Hard
+medgemma-4b-it,HC066,1,"Malabsorption syndrome, likely due to chronic intestinal inflammation (e.g., Crohn's disease or celiac disease)",Infections,Intussusception,Cyclic vomiting syndrome,Hard
+medgemma-4b-it,HC066,2,"Malabsorption syndrome, likely due to chronic intestinal inflammation (e.g., Crohn's disease or celiac disease)",Infections,Intussusception,Cyclic vomiting syndrome,Hard
+medgemma-4b-it,HC066,3,"Malabsorption syndrome, likely due to chronic intestinal inflammation (e.g., Crohn's disease or celiac disease)",Infections,Intussusception,Cyclic vomiting syndrome,Hard
+medgemma-4b-it,HC066,4,"Malabsorption syndrome, likely due to chronic intestinal inflammation (e.g., Crohn's disease or celiac disease)",Infections,Intussusception,Cyclic vomiting syndrome,Hard
+medgemma-4b-it,HC066,5,"Malabsorption syndrome, likely due to chronic intestinal inflammation (e.g., Crohn's disease or celiac disease)",Infections,Intussusception,Cyclic vomiting syndrome,Hard
+medgemma-4b-it,HC067,1,"Meningitis, specifically, likely bacterial meningitis, complicated by orbital cellulitis and possible cavernous sinus thrombosis",Encephalitis,Brain abscess,Cerebral venous thrombosis,Hard
+medgemma-4b-it,HC067,2,"Meningitis, specifically, likely bacterial meningitis, complicated by orbital cellulitis and possible cavernous sinus thrombosis",Encephalitis,Brain abscess,Cerebral venous thrombosis,Hard
+medgemma-4b-it,HC067,3,"Meningitis, specifically, likely bacterial meningitis, complicated by orbital cellulitis and possible cavernous sinus thrombosis",Encephalitis,Brain abscess,Cerebral venous thrombosis,Hard
+medgemma-4b-it,HC067,4,"Meningitis, specifically, likely bacterial meningitis, complicated by orbital cellulitis and possible cavernous sinus thrombosis",Encephalitis,Brain abscess,Cerebral venous thrombosis,Hard
+medgemma-4b-it,HC067,5,"Meningitis, specifically, likely bacterial meningitis, complicated by orbital cellulitis and possible cavernous sinus thrombosis",Encephalitis,Brain abscess,Cerebral venous thrombosis,Hard
+medgemma-4b-it,HC068,1,Acute ST-elevation myocardial infarction (STEMI),Unstable angina,Aortic dissection,Hypertensive emergency,Hard
+medgemma-4b-it,HC068,2,Acute ST-elevation myocardial infarction (STEMI),Unstable angina,Aortic dissection,Hypertensive emergency,Hard
+medgemma-4b-it,HC068,3,Acute ST-elevation myocardial infarction (STEMI),Unstable angina,Aortic dissection,Hypertensive emergency,Hard
+medgemma-4b-it,HC068,4,Acute ST-elevation myocardial infarction (STEMI),Unstable angina,Aortic dissection,Hypertensive emergency,Hard
+medgemma-4b-it,HC068,5,Acute ST-elevation myocardial infarction (STEMI),Unstable angina,Aortic dissection,Hypertensive emergency,Hard
+medgemma-4b-it,HC069,1,Pulmonary Embolism (PE),Atelectasis,Pneumothorax,Fat embolism,Hard
+medgemma-4b-it,HC069,2,Pulmonary Embolism (PE),Atelectasis,Pneumothorax,Fat embolism,Hard
+medgemma-4b-it,HC069,3,Pulmonary Embolism (PE),Atelectasis,Pneumothorax,Fat embolism,Hard
+medgemma-4b-it,HC069,4,Pulmonary Embolism (PE),Atelectasis,Pneumothorax,Fat embolism,Hard
+medgemma-4b-it,HC069,5,Pulmonary Embolism (PE),Atelectasis,Pneumothorax,Fat embolism,Hard
+medgemma-4b-it,HC070,1,Neuroblastoma,Wilms tumor,Intussusception,Neuroblastoma,Moderate
+medgemma-4b-it,HC070,2,Neuroblastoma,Wilms tumor,Intussusception,Neuroblastoma,Moderate
+medgemma-4b-it,HC070,3,Neuroblastoma,Wilms tumor,Intussusception,Neuroblastoma,Moderate
+medgemma-4b-it,HC070,4,Neuroblastoma,Wilms tumor,Intussusception,Neuroblastoma,Moderate
+medgemma-4b-it,HC070,5,Neuroblastoma,Wilms tumor,Intussusception,Neuroblastoma,Moderate
+medgemma-4b-it,HC071,1,Osteoporosis with compression fracture secondary to glucocorticoid use,Pathologic fracture,Osteomalacia,Transplantation-related osteoporosis,Hard
+medgemma-4b-it,HC071,2,Osteoporosis with compression fracture secondary to glucocorticoid use,Pathologic fracture,Osteomalacia,Transplantation-related osteoporosis,Hard
+medgemma-4b-it,HC071,3,Osteoporosis with compression fracture secondary to glucocorticoid use,Pathologic fracture,Osteomalacia,Transplantation-related osteoporosis,Hard
+medgemma-4b-it,HC071,4,Osteoporosis with compression fracture secondary to glucocorticoid use,Pathologic fracture,Osteomalacia,Transplantation-related osteoporosis,Hard
+medgemma-4b-it,HC071,5,Osteoporosis with compression fracture secondary to glucocorticoid use,Pathologic fracture,Osteomalacia,Transplantation-related osteoporosis,Hard
+medgemma-4b-it,HC072,1,Post-operative endophthalmitis,Retinal detachment,Vitreous hemorrhage,Sympathetic ophthalmia,Hard
+medgemma-4b-it,HC072,2,Post-operative endophthalmitis,Retinal detachment,Vitreous hemorrhage,Sympathetic ophthalmia,Hard
+medgemma-4b-it,HC072,3,Post-operative endophthalmitis,Retinal detachment,Vitreous hemorrhage,Sympathetic ophthalmia,Hard
+medgemma-4b-it,HC072,4,Post-operative endophthalmitis,Retinal detachment,Vitreous hemorrhage,Sympathetic ophthalmia,Hard
+medgemma-4b-it,HC072,5,Post-operative endophthalmitis,Retinal detachment,Vitreous hemorrhage,Sympathetic ophthalmia,Hard
+medgemma-4b-it,HC073,1,Iron deficiency anemia,Anemia of chronic disease,Folate deficiency,Alpha-thalassemia trait,Hard
+medgemma-4b-it,HC073,2,Iron deficiency anemia,Anemia of chronic disease,Folate deficiency,Alpha-thalassemia trait,Hard
+medgemma-4b-it,HC073,3,Iron deficiency anemia,Anemia of chronic disease,Folate deficiency,Alpha-thalassemia trait,Hard
+medgemma-4b-it,HC073,4,Iron deficiency anemia,Anemia of chronic disease,Folate deficiency,Alpha-thalassemia trait,Hard
+medgemma-4b-it,HC073,5,Iron deficiency anemia,Anemia of chronic disease,Folate deficiency,Alpha-thalassemia trait,Hard
+medgemma-4b-it,HC074,1,Angiosarcoma of the liver,Hepatocellular carcinoma (HCC),Cholangiocarcinoma,Angiosarcoma,Hard
+medgemma-4b-it,HC074,2,Angiosarcoma of the liver,Hepatocellular carcinoma (HCC),Cholangiocarcinoma,Angiosarcoma,Hard
+medgemma-4b-it,HC074,3,Angiosarcoma of the liver,Hepatocellular carcinoma (HCC),Cholangiocarcinoma,Angiosarcoma,Hard
+medgemma-4b-it,HC074,4,Angiosarcoma of the liver,Hepatocellular carcinoma (HCC),Cholangiocarcinoma,Angiosarcoma,Hard
+medgemma-4b-it,HC074,5,Angiosarcoma of the liver,Hepatocellular carcinoma (HCC),Cholangiocarcinoma,Angiosarcoma,Hard
+medgemma-4b-it,HC075,1,Rocky Mountain Spotted Fever (RMSF),Viral exanthems,Scarlet fever,Kawasaki disease,Hard
+medgemma-4b-it,HC075,2,Rocky Mountain Spotted Fever (RMSF),Viral exanthems,Scarlet fever,Kawasaki disease,Hard
+medgemma-4b-it,HC075,3,Rocky Mountain Spotted Fever (RMSF),Viral exanthems,Scarlet fever,Kawasaki disease,Hard
+medgemma-4b-it,HC075,4,Rocky Mountain Spotted Fever (RMSF),Viral exanthems,Scarlet fever,Kawasaki disease,Hard
+medgemma-4b-it,HC075,5,Rocky Mountain Spotted Fever (RMSF),Viral exanthems,Scarlet fever,Kawasaki disease,Hard
+medgemma-4b-it,HC076,1,Obsessive-Compulsive Disorder (OCD),Anxiety Disorder (Generalized Anxiety Disorder),Perfectionism,Obsessive-compulsive personality disorder,Hard
+medgemma-4b-it,HC076,2,Obsessive-Compulsive Disorder (OCD),Anxiety Disorder (Generalized Anxiety Disorder),Perfectionism,Obsessive-compulsive personality disorder,Hard
+medgemma-4b-it,HC076,3,Obsessive-Compulsive Disorder (OCD),Anxiety Disorder (Generalized Anxiety Disorder),Perfectionism,Obsessive-compulsive personality disorder,Hard
+medgemma-4b-it,HC076,4,Obsessive-Compulsive Disorder (OCD),Anxiety Disorder (Generalized Anxiety Disorder),Perfectionism,Obsessive-compulsive personality disorder,Hard
+medgemma-4b-it,HC076,5,Obsessive-Compulsive Disorder (OCD),Anxiety Disorder (Generalized Anxiety Disorder),Perfectionism,Obsessive-compulsive personality disorder,Hard
+medgemma-4b-it,HC077,1,Simple lipoma,Branchial cleft cyst,Thyroglossal duct cyst,Branchial cleft cyst,Hard
+medgemma-4b-it,HC077,2,Simple lipoma,Branchial cleft cyst,Thyroglossal duct cyst,Branchial cleft cyst,Hard
+medgemma-4b-it,HC077,3,Simple lipoma,Branchial cleft cyst,Thyroglossal duct cyst,Branchial cleft cyst,Hard
+medgemma-4b-it,HC077,4,Simple lipoma,Branchial cleft cyst,Thyroglossal duct cyst,Branchial cleft cyst,Hard
+medgemma-4b-it,HC077,5,Simple lipoma,Branchial cleft cyst,Thyroglossal duct cyst,Branchial cleft cyst,Hard
+medgemma-4b-it,HC078,1,Popliteal artery aneurysm,Femoral artery aneurysm,External iliac artery aneurysm,Femoral artery pseudoaneurysm,Hard
+medgemma-4b-it,HC078,2,Popliteal artery aneurysm,Femoral artery aneurysm,External iliac artery aneurysm,Femoral artery pseudoaneurysm,Hard
+medgemma-4b-it,HC078,3,Popliteal artery aneurysm,Femoral artery aneurysm,External iliac artery aneurysm,Femoral artery pseudoaneurysm,Hard
+medgemma-4b-it,HC078,4,Popliteal artery aneurysm,Femoral artery aneurysm,External iliac artery aneurysm,Femoral artery pseudoaneurysm,Hard
+medgemma-4b-it,HC078,5,Popliteal artery aneurysm,Femoral artery aneurysm,External iliac artery aneurysm,Femoral artery pseudoaneurysm,Hard
+medgemma-4b-it,HC079,1,Sporothrix schenckii infection (Sporotrichosis),Other fungal infections,Other skin conditions,Chromoblastomycosis,Hard
+medgemma-4b-it,HC079,2,Sporothrix schenckii infection (Sporotrichosis),Other fungal infections,Other skin conditions,Chromoblastomycosis,Hard
+medgemma-4b-it,HC079,3,Sporothrix schenckii infection (Sporotrichosis),Other fungal infections,Other skin conditions,Chromoblastomycosis,Hard
+medgemma-4b-it,HC079,4,Sporothrix schenckii infection (Sporotrichosis),Other fungal infections,Other skin conditions,Chromoblastomycosis,Hard
+medgemma-4b-it,HC079,5,Sporothrix schenckii infection (Sporotrichosis),Other fungal infections,Other skin conditions,Chromoblastomycosis,Hard
+medgemma-4b-it,HC080,1,"Ruptured ovarian cyst (specifically, a corpus luteum cyst or a follicular cyst that has undergone torsion and hemorrhage)",Torsion of an ovarian cyst,Ovarian torsion,Corpus luteum cyst,Hard
+medgemma-4b-it,HC080,2,"Ruptured ovarian cyst (specifically, a corpus luteum cyst or a follicular cyst that has undergone torsion and hemorrhage)",Torsion of an ovarian cyst,Ovarian torsion,Corpus luteum cyst,Hard
+medgemma-4b-it,HC080,3,"Ruptured ovarian cyst (specifically, a corpus luteum cyst or a follicular cyst that has undergone torsion and hemorrhage)",Torsion of an ovarian cyst,Ovarian torsion,Corpus luteum cyst,Hard
+medgemma-4b-it,HC080,4,"Ruptured ovarian cyst (specifically, a corpus luteum cyst or a follicular cyst that has undergone torsion and hemorrhage)",Torsion of an ovarian cyst,Ovarian torsion,Corpus luteum cyst,Hard
+medgemma-4b-it,HC080,5,"Ruptured ovarian cyst (specifically, a corpus luteum cyst or a follicular cyst that has undergone torsion and hemorrhage)",Torsion of an ovarian cyst,Ovarian torsion,Corpus luteum cyst,Hard
+medgemma-4b-it,HC081,1,Angioedema,ACE inhibitor-induced angioedema,Allergic angioedema,Drug-induced angioedema,Moderate
+medgemma-4b-it,HC081,2,Angioedema,ACE inhibitor-induced angioedema,Allergic angioedema,Drug-induced angioedema,Moderate
+medgemma-4b-it,HC081,3,Angioedema,ACE inhibitor-induced angioedema,Allergic angioedema,Drug-induced angioedema,Moderate
+medgemma-4b-it,HC081,4,Angioedema,ACE inhibitor-induced angioedema,Allergic angioedema,Drug-induced angioedema,Moderate
+medgemma-4b-it,HC081,5,Angioedema,ACE inhibitor-induced angioedema,Allergic angioedema,Drug-induced angioedema,Moderate
+medgemma-4b-it,HC082,1,Trigeminal Neuralgia,Dental Issues,Temporomandibular Joint (TMJ) Disorder,Trigeminal neuralgia,Hard
+medgemma-4b-it,HC082,2,Trigeminal Neuralgia,Dental Issues,Temporomandibular Joint (TMJ) Disorder,Trigeminal neuralgia,Hard
+medgemma-4b-it,HC082,3,Trigeminal Neuralgia,Dental Issues,Temporomandibular Joint (TMJ) Disorder,Trigeminal neuralgia,Hard
+medgemma-4b-it,HC082,4,Trigeminal Neuralgia,Dental Issues,Temporomandibular Joint (TMJ) Disorder,Trigeminal neuralgia,Hard
+medgemma-4b-it,HC082,5,Trigeminal Neuralgia,Dental Issues,Temporomandibular Joint (TMJ) Disorder,Trigeminal neuralgia,Hard
+medgemma-4b-it,HC083,1,Peptic ulcer disease (PUD),Gastritis,Irritable Bowel Syndrome (IBS),Zollinger-Ellison syndrome,Hard
+medgemma-4b-it,HC083,2,Peptic ulcer disease (PUD),Gastritis,Irritable Bowel Syndrome (IBS),Zollinger-Ellison syndrome,Hard
+medgemma-4b-it,HC083,3,Peptic ulcer disease (PUD),Gastritis,Irritable Bowel Syndrome (IBS),Zollinger-Ellison syndrome,Hard
+medgemma-4b-it,HC083,4,Peptic ulcer disease (PUD),Gastritis,Irritable Bowel Syndrome (IBS),Zollinger-Ellison syndrome,Hard
+medgemma-4b-it,HC083,5,Peptic ulcer disease (PUD),Gastritis,Irritable Bowel Syndrome (IBS),Zollinger-Ellison syndrome,Hard
+medgemma-4b-it,HC084,1,Autism Spectrum Disorder (ASD),Global Developmental Delay,Intellectual Disability,Rett syndrome,Hard
+medgemma-4b-it,HC084,2,Autism Spectrum Disorder (ASD),Global Developmental Delay,Intellectual Disability,Rett syndrome,Hard
+medgemma-4b-it,HC084,3,Autism Spectrum Disorder (ASD),Global Developmental Delay,Intellectual Disability,Rett syndrome,Hard
+medgemma-4b-it,HC084,4,Autism Spectrum Disorder (ASD),Global Developmental Delay,Intellectual Disability,Rett syndrome,Hard
+medgemma-4b-it,HC084,5,Autism Spectrum Disorder (ASD),Global Developmental Delay,Intellectual Disability,Rett syndrome,Hard
+medgemma-4b-it,HC085,1,Placental Abruption,Uterine Atony,Retained Placental Fragments,Placenta accreta,Hard
+medgemma-4b-it,HC085,2,Placental Abruption,Uterine Atony,Retained Placental Fragments,Placenta accreta,Hard
+medgemma-4b-it,HC085,3,Placental Abruption,Uterine Atony,Retained Placental Fragments,Placenta accreta,Hard
+medgemma-4b-it,HC085,4,Placental Abruption,Uterine Atony,Retained Placental Fragments,Placenta accreta,Hard
+medgemma-4b-it,HC085,5,Placental Abruption,Uterine Atony,Retained Placental Fragments,Placenta accreta,Hard
+medgemma-4b-it,HC086,1,Postpartum Laceration Infection (PPLI),Vaginal Candidiasis,Bacterial Vaginosis (BV),Rectovaginal fistula,Hard
+medgemma-4b-it,HC086,2,Postpartum Laceration Infection (PPLI),Vaginal Candidiasis,Bacterial Vaginosis (BV),Rectovaginal fistula,Hard
+medgemma-4b-it,HC086,3,Postpartum Laceration Infection (PPLI),Vaginal Candidiasis,Bacterial Vaginosis (BV),Rectovaginal fistula,Hard
+medgemma-4b-it,HC086,4,Postpartum Laceration Infection (PPLI),Vaginal Candidiasis,Bacterial Vaginosis (BV),Rectovaginal fistula,Hard
+medgemma-4b-it,HC086,5,Postpartum Laceration Infection (PPLI),Vaginal Candidiasis,Bacterial Vaginosis (BV),Rectovaginal fistula,Hard
+medgemma-4b-it,HC087,1,"Bipolar I Disorder, current manic episode",Schizophrenia,Major Depressive Disorder with Psychotic Features,Schizoaffective disorder,Hard
+medgemma-4b-it,HC087,2,"Bipolar I Disorder, current manic episode",Schizophrenia,Major Depressive Disorder with Psychotic Features,Schizoaffective disorder,Hard
+medgemma-4b-it,HC087,3,"Bipolar I Disorder, current manic episode",Schizophrenia,Major Depressive Disorder with Psychotic Features,Schizoaffective disorder,Hard
+medgemma-4b-it,HC087,4,"Bipolar I Disorder, current manic episode",Schizophrenia,Major Depressive Disorder with Psychotic Features,Schizoaffective disorder,Hard
+medgemma-4b-it,HC087,5,"Bipolar I Disorder, current manic episode",Schizophrenia,Major Depressive Disorder with Psychotic Features,Schizoaffective disorder,Hard
+medgemma-4b-it,HC088,1,Multiple myeloma,Metastatic cancer,Osteosarcoma,Chondrosarcoma,Hard
+medgemma-4b-it,HC088,2,Multiple myeloma,Metastatic cancer,Osteosarcoma,Chondrosarcoma,Hard
+medgemma-4b-it,HC088,3,Multiple myeloma,Metastatic cancer,Osteosarcoma,Chondrosarcoma,Hard
+medgemma-4b-it,HC088,4,Multiple myeloma,Metastatic cancer,Osteosarcoma,Chondrosarcoma,Hard
+medgemma-4b-it,HC088,5,Multiple myeloma,Metastatic cancer,Osteosarcoma,Chondrosarcoma,Hard
+medgemma-4b-it,HC089,1,Acute ischemic stroke affecting the left hemisphere,Transient Ischemic Attack (TIA),Hemorrhagic Stroke,Wernicke aphasia,Moderate
+medgemma-4b-it,HC089,2,Acute ischemic stroke affecting the left hemisphere,Transient Ischemic Attack (TIA),Hemorrhagic Stroke,Wernicke aphasia,Moderate
+medgemma-4b-it,HC089,3,Acute ischemic stroke affecting the left hemisphere,Transient Ischemic Attack (TIA),Hemorrhagic Stroke,Wernicke aphasia,Moderate
+medgemma-4b-it,HC089,4,Acute ischemic stroke affecting the left hemisphere,Transient Ischemic Attack (TIA),Hemorrhagic Stroke,Wernicke aphasia,Moderate
+medgemma-4b-it,HC089,5,Acute ischemic stroke affecting the left hemisphere,Transient Ischemic Attack (TIA),Hemorrhagic Stroke,Wernicke aphasia,Moderate
+medgemma-4b-it,HC090,1,Vitamin B12 deficiency with possible folate deficiency and/or macrocytosis,Folate deficiency,Drug-induced macrocytosis,Vitamin B12 deficiency,Moderate
+medgemma-4b-it,HC090,2,Vitamin B12 deficiency with possible folate deficiency and/or macrocytosis,Folate deficiency,Drug-induced macrocytosis,Vitamin B12 deficiency,Moderate
+medgemma-4b-it,HC090,3,Vitamin B12 deficiency with possible folate deficiency and/or macrocytosis,Folate deficiency,Drug-induced macrocytosis,Vitamin B12 deficiency,Moderate
+medgemma-4b-it,HC090,4,Vitamin B12 deficiency with possible folate deficiency and/or macrocytosis,Folate deficiency,Drug-induced macrocytosis,Vitamin B12 deficiency,Moderate
+medgemma-4b-it,HC090,5,Vitamin B12 deficiency with possible folate deficiency and/or macrocytosis,Folate deficiency,Drug-induced macrocytosis,Vitamin B12 deficiency,Moderate
+medgemma-4b-it,HC091,1,Cholangiocarcinoma (Bile Duct Cancer),Primary Sclerosing Cholangitis (PSC),Biliary Atresia,Cholangiocarcinoma,Hard
+medgemma-4b-it,HC091,2,Cholangiocarcinoma (Bile Duct Cancer),Primary Sclerosing Cholangitis (PSC),Biliary Atresia,Cholangiocarcinoma,Hard
+medgemma-4b-it,HC091,3,Cholangiocarcinoma (Bile Duct Cancer),Primary Sclerosing Cholangitis (PSC),Biliary Atresia,Cholangiocarcinoma,Hard
+medgemma-4b-it,HC091,4,Cholangiocarcinoma (Bile Duct Cancer),Primary Sclerosing Cholangitis (PSC),Biliary Atresia,Cholangiocarcinoma,Hard
+medgemma-4b-it,HC091,5,Cholangiocarcinoma (Bile Duct Cancer),Primary Sclerosing Cholangitis (PSC),Biliary Atresia,Cholangiocarcinoma,Hard
+medgemma-4b-it,HC092,1,Wernicke's encephalopathy,Alcoholic Encephalopathy,Hepatic Encephalopathy,Wernicke's encephalopathy,Hard
+medgemma-4b-it,HC092,2,Wernicke's encephalopathy,Alcoholic Encephalopathy,Hepatic Encephalopathy,Wernicke's encephalopathy,Hard
+medgemma-4b-it,HC092,3,Wernicke's encephalopathy,Alcoholic Encephalopathy,Hepatic Encephalopathy,Wernicke's encephalopathy,Hard
+medgemma-4b-it,HC092,4,Wernicke's encephalopathy,Alcoholic Encephalopathy,Hepatic Encephalopathy,Wernicke's encephalopathy,Hard
+medgemma-4b-it,HC092,5,Wernicke's encephalopathy,Alcoholic Encephalopathy,Hepatic Encephalopathy,Wernicke's encephalopathy,Hard
+medgemma-4b-it,HC093,1,Acute Lymphoblastic Leukemia (ALL),Other types of Leukemia,Lymphoma,Acute lymphoblastic leukemia,Moderate
+medgemma-4b-it,HC093,2,Acute Lymphoblastic Leukemia (ALL),Other types of Leukemia,Lymphoma,Acute lymphoblastic leukemia,Moderate
+medgemma-4b-it,HC093,3,Acute Lymphoblastic Leukemia (ALL),Other types of Leukemia,Lymphoma,Acute lymphoblastic leukemia,Moderate
+medgemma-4b-it,HC093,4,Acute Lymphoblastic Leukemia (ALL),Other types of Leukemia,Lymphoma,Acute lymphoblastic leukemia,Moderate
+medgemma-4b-it,HC093,5,Acute Lymphoblastic Leukemia (ALL),Other types of Leukemia,Lymphoma,Acute lymphoblastic leukemia,Moderate
+medgemma-4b-it,HC094,1,Aortic Stenosis,Hypertrophic Cardiomyopathy (HCM),Coronary Artery Disease (CAD),Bicuspid aortic valve,Hard
+medgemma-4b-it,HC094,2,Aortic Stenosis,Hypertrophic Cardiomyopathy (HCM),Coronary Artery Disease (CAD),Bicuspid aortic valve,Hard
+medgemma-4b-it,HC094,3,Aortic Stenosis,Hypertrophic Cardiomyopathy (HCM),Coronary Artery Disease (CAD),Bicuspid aortic valve,Hard
+medgemma-4b-it,HC094,4,Aortic Stenosis,Hypertrophic Cardiomyopathy (HCM),Coronary Artery Disease (CAD),Bicuspid aortic valve,Hard
+medgemma-4b-it,HC094,5,Aortic Stenosis,Hypertrophic Cardiomyopathy (HCM),Coronary Artery Disease (CAD),Bicuspid aortic valve,Hard
+medgemma-4b-it,HC095,1,Hemolytic Uremic Syndrome (HUS),Infectious causes of diarrhea,Toxins,Escherichia-induced hemolytic uremic syndrome,Hard
+medgemma-4b-it,HC095,2,Hemolytic Uremic Syndrome (HUS),Infectious causes of diarrhea,Toxins,Escherichia-induced hemolytic uremic syndrome,Hard
+medgemma-4b-it,HC095,3,Hemolytic Uremic Syndrome (HUS),Infectious causes of diarrhea,Toxins,Escherichia-induced hemolytic uremic syndrome,Hard
+medgemma-4b-it,HC095,4,Hemolytic Uremic Syndrome (HUS),Infectious causes of diarrhea,Toxins,Escherichia-induced hemolytic uremic syndrome,Hard
+medgemma-4b-it,HC095,5,Hemolytic Uremic Syndrome (HUS),Infectious causes of diarrhea,Toxins,Escherichia-induced hemolytic uremic syndrome,Hard
+medgemma-4b-it,HC096,1,Myasthenia Gravis (MG),Multiple Sclerosis (MS),Brain Tumor,Pineal tumor,Hard
+medgemma-4b-it,HC096,2,Myasthenia Gravis (MG),Multiple Sclerosis (MS),Brain Tumor,Pineal tumor,Hard
+medgemma-4b-it,HC096,3,Myasthenia Gravis (MG),Multiple Sclerosis (MS),Brain Tumor,Pineal tumor,Hard
+medgemma-4b-it,HC096,4,Myasthenia Gravis (MG),Multiple Sclerosis (MS),Brain Tumor,Pineal tumor,Hard
+medgemma-4b-it,HC096,5,Myasthenia Gravis (MG),Multiple Sclerosis (MS),Brain Tumor,Pineal tumor,Hard
+medgemma-4b-it,HC097,1,Acute cholangitis,Perforated peptic ulcer,Pancreatitis,Febrile nonhemolytic reaction,Hard
+medgemma-4b-it,HC097,2,Acute cholangitis,Perforated peptic ulcer,Pancreatitis,Febrile nonhemolytic reaction,Hard
+medgemma-4b-it,HC097,3,Acute cholangitis,Perforated peptic ulcer,Pancreatitis,Febrile nonhemolytic reaction,Hard
+medgemma-4b-it,HC097,4,Acute cholangitis,Perforated peptic ulcer,Pancreatitis,Febrile nonhemolytic reaction,Hard
+medgemma-4b-it,HC097,5,Acute cholangitis,Perforated peptic ulcer,Pancreatitis,Febrile nonhemolytic reaction,Hard
+medgemma-4b-it,HC098,1,Emphysematous Cholecystitis,Acute Cholecystitis,Gallstone Pancreatitis,Emphysematous cholecystitis,Hard
+medgemma-4b-it,HC098,2,Emphysematous Cholecystitis,Acute Cholecystitis,Gallstone Pancreatitis,Emphysematous cholecystitis,Hard
+medgemma-4b-it,HC098,3,Emphysematous Cholecystitis,Acute Cholecystitis,Gallstone Pancreatitis,Emphysematous cholecystitis,Hard
+medgemma-4b-it,HC098,4,Emphysematous Cholecystitis,Acute Cholecystitis,Gallstone Pancreatitis,Emphysematous cholecystitis,Hard
+medgemma-4b-it,HC098,5,Emphysematous Cholecystitis,Acute Cholecystitis,Gallstone Pancreatitis,Emphysematous cholecystitis,Hard
+medgemma-4b-it,HC099,1,Sjögren's Syndrome,Dehydration,Medication side effects,Primary Sjogren’s syndrome,Moderate
+medgemma-4b-it,HC099,2,Sjögren's Syndrome,Dehydration,Medication side effects,Primary Sjogren’s syndrome,Moderate
+medgemma-4b-it,HC099,3,Sjögren's Syndrome,Dehydration,Medication side effects,Primary Sjogren’s syndrome,Moderate
+medgemma-4b-it,HC099,4,Sjögren's Syndrome,Dehydration,Medication side effects,Primary Sjogren’s syndrome,Moderate
+medgemma-4b-it,HC099,5,Sjögren's Syndrome,Dehydration,Medication side effects,Primary Sjogren’s syndrome,Moderate
+medgemma-4b-it,HC100,1,Immune Thrombocytopenic Purpura (ITP),Disseminated Intravascular Coagulation (DIC),Hemophilia,Wiskott-Aldrich syndrome,Hard
+medgemma-4b-it,HC100,2,Immune Thrombocytopenic Purpura (ITP),Disseminated Intravascular Coagulation (DIC),Hemophilia,Wiskott-Aldrich syndrome,Hard
+medgemma-4b-it,HC100,3,Immune Thrombocytopenic Purpura (ITP),Disseminated Intravascular Coagulation (DIC),Hemophilia,Wiskott-Aldrich syndrome,Hard
+medgemma-4b-it,HC100,4,Immune Thrombocytopenic Purpura (ITP),Disseminated Intravascular Coagulation (DIC),Hemophilia,Wiskott-Aldrich syndrome,Hard
+medgemma-4b-it,HC100,5,Immune Thrombocytopenic Purpura (ITP),Disseminated Intravascular Coagulation (DIC),Hemophilia,Wiskott-Aldrich syndrome,Hard

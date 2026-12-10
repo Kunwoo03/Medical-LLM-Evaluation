@@ -1,0 +1,9 @@
+metric,percent_agreement,cohens_kappa
+top1,0.867,0.758
+top1_strict,1.000,1.000
+top1_lenient,0.867,0.659
+top3,0.933,0.867
+top3_strict,1.000,1.000
+top3_lenient,0.933,0.762
+treatment,0.933,0.634
+all_items_pooled,0.911,

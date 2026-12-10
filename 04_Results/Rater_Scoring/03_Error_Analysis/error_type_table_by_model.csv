@@ -1,0 +1,8 @@
+error_type,gemma_3_27b,medgemma_4b,total
+TG - Too generic,3,1,4
+MD - Missed a key detail,5,7,12
+PA - Plausible alternative,0,0,0
+WS - Wrong body system,0,0,0
+PW - Part instead of whole,2,2,4
+OT - Other,0,0,0
+Total,10,10,20

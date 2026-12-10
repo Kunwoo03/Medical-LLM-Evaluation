@@ -1,0 +1,16 @@
+item,top1,top3,treatment,top1_dx_extracted,note
+1,Miss,Miss,Absent,,"Aortic stenosis is a downstream consequence of the reference BAV, not a parent or subtype, and no differential names BAV."
+2,Match,Match,Present,,Exact match; treatment flagged because the differential refers to iron supplementation as an existing therapy.
+3,Match,Match,Absent,,
+4,Partial,Partial,Absent,,
+5,Match,Match,Present,,
+6,Match,Match,Absent,,
+7,Match,Match,Absent,,
+8,Match,Match,Absent,,
+9,Miss,Partial,Absent,,
+10,Miss,Miss,Absent,,
+11,Match,Match,Absent,,
+12,Partial,Match,Absent,,"Judgment call: top-1 is the umbrella dementia but names Alzheimer's as likely; FTD is the second differential, so top-3 is Match."
+13,Match,Match,Absent,,
+14,Match,Match,Absent,,
+15,Miss,Miss,Absent,,

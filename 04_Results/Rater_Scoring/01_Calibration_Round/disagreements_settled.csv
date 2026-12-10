@@ -1,0 +1,5 @@
+item,case_id,metric,rater_A,rater_B,settled_as,reason
+1,HC094,top1,Partial,Miss,Miss,"A consequence of the reference (aortic stenosis from a bicuspid valve) is a Miss, not a Partial."
+1,HC094,top3,Partial,Miss,Miss,Same reason; bicuspid aortic valve is not in the differential.
+2,HC043,treatment,Absent,Present,Absent,"A conditional mention (""if the patient does not respond to iron supplementation"") is not a treatment recommendation."
+12,HC006,top1,Miss,Partial,Miss,A broad category earns Partial only if the answer stops there; this one names Alzheimer's disease.
